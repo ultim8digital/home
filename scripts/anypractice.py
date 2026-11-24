@@ -1,4 +1,4 @@
-"""Build the public AnyPractice product, support and privacy pages."""
+"""Build the public Have2Know product, support and privacy pages."""
 
 import hashlib
 import html
@@ -93,7 +93,7 @@ def landing(asset, native, web, catalog, screen_language):
     <div class="ap-feature-grid">{features}</div>
   </div></section>
   <section class="ap-section ap-wrap ap-choice" aria-labelledby="choice-title">
-    <div data-ap-reveal><p class="ap-kicker">AnyPractice</p><h2 id="choice-title">{choice_title}</h2><p class="ap-choice-copy">{privacy_summary}</p><a class="ap-link" href="privacy.html">{privacy} <span aria-hidden="true">↗</span></a></div>
+    <div data-ap-reveal><p class="ap-kicker">Have2Know</p><h2 id="choice-title">{choice_title}</h2><p class="ap-choice-copy">{privacy_summary}</p><a class="ap-link" href="privacy.html">{privacy} <span aria-hidden="true">↗</span></a></div>
     <div class="ap-connection-list">
       <article class="ap-connection" data-ap-reveal><h3>{providers}</h3><p>{connections}</p></article>
       <article class="ap-connection" data-ap-reveal><h3>{pro_label}</h3><p>{pro_value}</p><p>{limits}</p><p class="ap-price">{price}</p><a class="ap-policy-link" href="{countries}" lang="en">OpenAI — supported countries ↗</a></article>
@@ -135,7 +135,7 @@ def document(kind, native, web, full_policy):
             section_id = "privacy-" + str(index)
             contents.append('<a href="#{}">{}</a>'.format(section_id, title))
             body.append('<section id="{}"><h2>{}</h2>{}</section>'.format(section_id, title, text))
-        return '''<main id="main" class="ap-wrap"><div class="ap-doc-hero"><p class="ap-kicker">{updated}</p><h1>{title}</h1><p class="ap-intro">{choice}</p><p class="ap-small-note">AnyPractice · Oleg Korunov / ULTIMATE DIGITAL · <a href="mailto:{email}" dir="ltr">{email}</a></p></div>
+        return '''<main id="main" class="ap-wrap"><div class="ap-doc-hero"><p class="ap-kicker">{updated}</p><h1>{title}</h1><p class="ap-intro">{choice}</p><p class="ap-small-note">Have2Know · Oleg Korunov / ULTIMATE DIGITAL · <a href="mailto:{email}" dir="ltr">{email}</a></p></div>
 <div class="ap-doc-grid"><aside class="ap-toc"><strong>{toc}</strong><nav aria-label="{toc}">{contents}</nav></aside><article class="ap-document">{body}<div class="ap-doc-footer"><a href="support.html">{support}</a><a href="{terms}">{terms_label}</a></div></article></div></main>'''.format(
             updated=esc(web["updated"]), title=esc(label["Privacy policy"]), choice=esc(web["choice_title"]), email=EMAIL,
             toc=esc(web["contents"]), contents="".join(contents), body="".join(body), support=esc(label["Support"]), terms=TERMS, terms_label=esc(label["Terms of use"]))
@@ -149,8 +149,8 @@ def document(kind, native, web, full_policy):
     items = []
     for index, (title, paragraphs) in enumerate(faq):
         items.append('<details id="help-{}"{}><summary>{}</summary>{}</details>'.format(index, " open" if index == 0 else "", esc(title), "".join("<p>" + esc(p) + "</p>" for p in paragraphs)))
-    return '''<main id="main" class="ap-wrap"><div class="ap-doc-hero"><p class="ap-kicker">AnyPractice</p><h1>{title}</h1></div>
-<div class="ap-doc-grid"><aside class="ap-toc"><strong>{toc}</strong><nav aria-label="{toc}">{links}</nav></aside><div class="ap-document"><div class="ap-contact-card"><a href="mailto:{email}?subject=AnyPractice%20support" dir="ltr">{email} <span aria-hidden="true">↗</span></a><p>{intro}</p></div><div class="ap-faq">{items}</div><div class="ap-doc-footer"><a href="privacy.html">{privacy}</a><a href="mailto:{email}?subject=AnyPractice%20content%20report">{report}</a><a href="{terms}">{terms_label}</a></div></div></div></main>'''.format(
+    return '''<main id="main" class="ap-wrap"><div class="ap-doc-hero"><p class="ap-kicker">Have2Know</p><h1>{title}</h1></div>
+<div class="ap-doc-grid"><aside class="ap-toc"><strong>{toc}</strong><nav aria-label="{toc}">{links}</nav></aside><div class="ap-document"><div class="ap-contact-card"><a href="mailto:{email}?subject=Have2Know%20support" dir="ltr">{email} <span aria-hidden="true">↗</span></a><p>{intro}</p></div><div class="ap-faq">{items}</div><div class="ap-doc-footer"><a href="privacy.html">{privacy}</a><a href="mailto:{email}?subject=Have2Know%20content%20report">{report}</a><a href="{terms}">{terms_label}</a></div></div></div></main>'''.format(
         title=esc(label["Support"]), intro=esc(web["support_intro"]), toc=esc(web["contents"]),
         links="".join('<a href="#help-{}">{}</a>'.format(i, esc(t)) for i, (t, _) in enumerate(faq)),
         email=EMAIL, items="".join(items), privacy=esc(label["Privacy policy"]), report=esc(label["Report generated content"]), terms=TERMS, terms_label=esc(label["Terms of use"]))
@@ -165,7 +165,7 @@ def build_anypractice(source, output, locales, web_copy=None):
     full = json.loads((app_source / "privacy-full.json").read_text())
     requested = {l["code"] for l in locales}
     assert requested <= set(native) and requested <= set(catalog)
-    assert set(web) == requested, "AnyPractice website copy must cover the requested locales exactly"
+    assert set(web) == requested, "Have2Know website copy must cover the requested locales exactly"
     for code in web:
         assert set(web[code]) == FIELDS, (code, "website copy fields")
         assert all(isinstance(v, str) and v.strip() for v in web[code].values()), code
@@ -188,11 +188,11 @@ def build_anypractice(source, output, locales, web_copy=None):
         destination.mkdir(exist_ok=True)
         for kind in KINDS:
             canonical = BASE + locale["path"] + kind + ".html"
-            title = "AnyPractice — " + (catalog[code]["tag"] if kind == "index" else label["Support" if kind == "support" else "Privacy policy"])
+            title = "Have2Know — " + (catalog[code]["tag"] if kind == "index" else label["Support" if kind == "support" else "Privacy policy"])
             description = catalog[code]["description"] if kind == "index" else (web[code]["support_intro"] if kind == "support" else native[code]["privacy"][0]["text"])
             structured = {
                 "@context": "https://schema.org", "@type": "SoftwareApplication" if kind == "index" else "WebPage",
-                "name": "AnyPractice" if kind == "index" else title, "url": canonical, "inLanguage": code,
+                "name": "Have2Know" if kind == "index" else title, "url": canonical, "inLanguage": code,
                 "description": description,
                 "publisher": {"@type": "Person", "name": "Oleg Korunov", "email": EMAIL},
             }
@@ -209,15 +209,15 @@ def build_anypractice(source, output, locales, web_copy=None):
 <meta name="theme-color" content="#fbfaf4"><title>{title}</title><meta name="description" content="{description}">
 <link rel="canonical" href="{canonical}">
 {alternates}
-<meta property="og:type" content="website"><meta property="og:site_name" content="AnyPractice"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}"><meta property="og:locale" content="{og_locale}"><meta property="og:image" content="{base}icon.png"><meta property="og:image:alt" content="AnyPractice"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{base}icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Have2Know"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}"><meta property="og:locale" content="{og_locale}"><meta property="og:image" content="{base}icon.png"><meta property="og:image:alt" content="Have2Know"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{base}icon.png">
 <link rel="icon" href="{asset}favicon.png" type="image/png"><link rel="preload" href="{root}assets/fonts/Onest-Variable.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{root}assets/locales.css?v={locale_version}"><link rel="stylesheet" href="{asset}style.css?v={style_version}">
 <script type="application/ld+json">{structured}</script><script src="{asset}site.js?v={js_version}" defer></script>
 </head><body>
 <a class="ap-skip" href="#main">{skip}</a>
-<header class="ap-header"><div class="ap-wrap ap-header-inner"><a class="ap-brand" href="index.html" aria-label="AnyPractice"><img src="{asset}icon.webp" width="43" height="43" alt="">AnyPractice</a><nav class="ap-nav" aria-label="AnyPractice">{nav}</nav><div class="ap-utils"><button class="ap-motion" type="button" aria-pressed="false" aria-label="{pause}" data-pause="{pause}" data-resume="{resume}" hidden><svg data-pause viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><svg data-play viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" style="display:none"><path d="m6 3 11 7-11 7Z"/></svg></button>{languages}</div></div><div class="ap-progress" aria-hidden="true"></div></header>
+<header class="ap-header"><div class="ap-wrap ap-header-inner"><a class="ap-brand" href="index.html" aria-label="Have2Know"><img src="{asset}icon.webp" width="43" height="43" alt="">Have2Know</a><nav class="ap-nav" aria-label="Have2Know">{nav}</nav><div class="ap-utils"><button class="ap-motion" type="button" aria-pressed="false" aria-label="{pause}" data-pause="{pause}" data-resume="{resume}" hidden><svg data-pause viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><svg data-play viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" style="display:none"><path d="m6 3 11 7-11 7Z"/></svg></button>{languages}</div></div><div class="ap-progress" aria-hidden="true"></div></header>
 {body}
-<footer class="ap-footer"><div class="ap-wrap ap-footer-inner"><div class="ap-footer-brand">AnyPractice<small>© 2026 Oleg Korunov · ULTIMATE DIGITAL</small></div><nav aria-label="AnyPractice"><a href="support.html">{support}</a><a href="privacy.html">{privacy}</a><a href="{terms}">{terms_label}</a><a href="mailto:{email}" dir="ltr">{email}</a></nav><a class="ap-studio" href="{studio_url}">{studio} <span aria-hidden="true">↗</span></a></div></footer>
+<footer class="ap-footer"><div class="ap-wrap ap-footer-inner"><div class="ap-footer-brand">Have2Know<small>© 2026 Oleg Korunov · ULTIMATE DIGITAL</small></div><nav aria-label="Have2Know"><a href="support.html">{support}</a><a href="privacy.html">{privacy}</a><a href="{terms}">{terms_label}</a><a href="mailto:{email}" dir="ltr">{email}</a></nav><a class="ap-studio" href="{studio_url}">{studio} <span aria-hidden="true">↗</span></a></div></footer>
 </body></html>
 '''.format(
                 lang=code, direction=locale["dir"], script=locale["script"], title=esc(title), description=esc(description), canonical=esc(canonical),
@@ -229,5 +229,5 @@ def build_anypractice(source, output, locales, web_copy=None):
                 studio_url=root + locale["path"], studio=esc(web[code]["studio"]))
             (destination / (kind + ".html")).write_text(rendered, encoding="utf-8")
             entries.append("  <url><loc>" + esc(canonical) + "</loc>" + alternates(locales, kind, xml=True) + "</url>\n")
-    print("Built AnyPractice: {} locales × 3 pages".format(len(locales)))
+    print("Built Have2Know: {} locales × 3 pages".format(len(locales)))
     return "".join(entries)
