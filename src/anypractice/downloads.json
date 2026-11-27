@@ -1,0 +1,202 @@
+{
+  "en": {
+    "badge": "app-store-en.svg",
+    "label": "Download on the App Store"
+  },
+  "en-GB": {
+    "badge": "app-store-en.svg",
+    "label": "Download on the App Store"
+  },
+  "en-AU": {
+    "badge": "app-store-en.svg",
+    "label": "Download on the App Store"
+  },
+  "en-CA": {
+    "badge": "app-store-en.svg",
+    "label": "Download on the App Store"
+  },
+  "ru": {
+    "badge": "app-store-ru.svg",
+    "label": "Загрузить в App Store"
+  },
+  "ar": {
+    "badge": "app-store-ar.svg",
+    "label": "حمّل على متجر التطبيقات"
+  },
+  "bn": {
+    "badge": "app-store-bn.svg",
+    "label": "অ্যাপ স্টোর থেকে ডাউনলোড করুন"
+  },
+  "ca": {
+    "badge": "app-store-ca.svg",
+    "label": "Descarrega a l'App Store"
+  },
+  "cs": {
+    "badge": "app-store-cs.svg",
+    "label": "Stáhnout z App Store"
+  },
+  "da": {
+    "badge": "app-store-da.svg",
+    "label": "Download i App Store"
+  },
+  "de": {
+    "badge": "app-store-de.svg",
+    "label": "Im App Store herunterladen"
+  },
+  "el": {
+    "badge": "app-store-el.svg",
+    "label": "Κατεβάστε από το App Store"
+  },
+  "es": {
+    "badge": "app-store-es.svg",
+    "label": "Descargar en la App Store"
+  },
+  "es-419": {
+    "badge": "app-store-es-419.svg",
+    "label": "Descargar en la App Store"
+  },
+  "fi": {
+    "badge": "app-store-fi.svg",
+    "label": "Lataa App Storesta"
+  },
+  "fr": {
+    "badge": "app-store-fr.svg",
+    "label": "Télécharger sur l'App Store"
+  },
+  "fr-CA": {
+    "badge": "app-store-fr-CA.svg",
+    "label": "Télécharger sur l'App Store"
+  },
+  "gu": {
+    "badge": "app-store-gu.svg",
+    "label": "એપ સ્ટોર પરથી ડાઉનલોડ કરો"
+  },
+  "he": {
+    "badge": "app-store-he.svg",
+    "label": "הורדה מה-App Store"
+  },
+  "hi": {
+    "badge": "app-store-en.svg",
+    "label": "ऐप स्टोर से डाउनलोड करें"
+  },
+  "hr": {
+    "badge": "app-store-hr.svg",
+    "label": "Preuzmite iz App Storea"
+  },
+  "hu": {
+    "badge": "app-store-hu.svg",
+    "label": "Letöltés az App Store-ból"
+  },
+  "id": {
+    "badge": "app-store-id.svg",
+    "label": "Unduh di App Store"
+  },
+  "it": {
+    "badge": "app-store-it.svg",
+    "label": "Scarica su App Store"
+  },
+  "ja": {
+    "badge": "app-store-ja.svg",
+    "label": "App Store でダウンロード"
+  },
+  "kn": {
+    "badge": "app-store-kn.svg",
+    "label": "ಆಪ್ ಸ್ಟೋರ್‌ನಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "ko": {
+    "badge": "app-store-ko.svg",
+    "label": "App Store에서 다운로드"
+  },
+  "ml": {
+    "badge": "app-store-ml.svg",
+    "label": "ആപ്പ് സ്റ്റോറിൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "mr": {
+    "badge": "app-store-mr.svg",
+    "label": "ॲप स्टोअरवरून डाउनलोड करा"
+  },
+  "ms": {
+    "badge": "app-store-ms.svg",
+    "label": "Muat turun di App Store"
+  },
+  "nb": {
+    "badge": "app-store-nb.svg",
+    "label": "Last ned fra App Store"
+  },
+  "nl": {
+    "badge": "app-store-nl.svg",
+    "label": "Downloaden in de App Store"
+  },
+  "or": {
+    "badge": "app-store-or.svg",
+    "label": "ଆପ୍ ସ୍ଟୋରରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ"
+  },
+  "pa": {
+    "badge": "app-store-pa.svg",
+    "label": "ਐਪ ਸਟੋਰ ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ"
+  },
+  "pl": {
+    "badge": "app-store-pl.svg",
+    "label": "Pobierz z App Store"
+  },
+  "pt-BR": {
+    "badge": "app-store-pt-BR.svg",
+    "label": "Baixar na App Store"
+  },
+  "pt-PT": {
+    "badge": "app-store-pt-PT.svg",
+    "label": "Descarregar na App Store"
+  },
+  "ro": {
+    "badge": "app-store-ro.svg",
+    "label": "Descarcă din App Store"
+  },
+  "sk": {
+    "badge": "app-store-sk.svg",
+    "label": "Stiahnuť z App Store"
+  },
+  "sl": {
+    "badge": "app-store-sl.svg",
+    "label": "Prenos v App Store"
+  },
+  "sv": {
+    "badge": "app-store-sv.svg",
+    "label": "Ladda ner från App Store"
+  },
+  "ta": {
+    "badge": "app-store-ta.svg",
+    "label": "ஆப் ஸ்டோரில் பதிவிறக்கு"
+  },
+  "te": {
+    "badge": "app-store-te.svg",
+    "label": "యాప్ స్టోర్‌లో డౌన్‌లోడ్ చేయండి"
+  },
+  "th": {
+    "badge": "app-store-th.svg",
+    "label": "ดาวน์โหลดจาก App Store"
+  },
+  "tr": {
+    "badge": "app-store-tr.svg",
+    "label": "App Store'dan indirin"
+  },
+  "uk": {
+    "badge": "app-store-uk.svg",
+    "label": "Завантажити в App Store"
+  },
+  "ur": {
+    "badge": "app-store-en.svg",
+    "label": "ایپ اسٹور سے ڈاؤن لوڈ کریں"
+  },
+  "vi": {
+    "badge": "app-store-vi.svg",
+    "label": "Tải xuống trên App Store"
+  },
+  "zh-Hans": {
+    "badge": "app-store-zh-Hans.svg",
+    "label": "在 App Store 下载"
+  },
+  "zh-Hant": {
+    "badge": "app-store-zh-Hant.svg",
+    "label": "在 App Store 下載"
+  }
+}

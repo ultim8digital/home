@@ -98,7 +98,8 @@ def check_anypractice(locales):
             assert schema["url"] == canonical and schema["inLanguage"] == code
             assert schema["publisher"]["name"] == "Oleg Korunov"
             assert "offers" not in schema and "aggregateRating" not in schema
-            assert not page.find("a", href="https://apps.apple.com/app/id6836826503"), "App is not publicly available yet"
+            store_links = page.find("a", href="https://apps.apple.com/app/id6836826503")
+            assert len(store_links) == (1 if kind == "index" else 0), (code, kind, "Have2Know download link")
             if kind == "index":
                 assert schema["@type"] == "SoftwareApplication"
                 assert schema["operatingSystem"] == "iOS 26, iPadOS 26"
