@@ -69,7 +69,7 @@ def check_anypractice(locales):
         assert set(web[code]) == FIELDS
         assert all(isinstance(v, str) and v.strip() for v in web[code].values())
         limits = ''.join(str(unicodedata.digit(c)) if c.isdigit() else c for c in web[code]["pro_limits"])
-        assert all(re.search(r'(?<!\d)' + n + r'(?!\d)', limits) for n in ["60", "5"]), (code, "personal generation limits")
+        assert all(re.search(r'(?<!\d)' + n + r'(?!\d)', limits) for n in ["30", "60", "10", "50", "5"]), (code, "personal generation limits")
         assert not re.search(r'(?<!\d)20(?!\d)', limits), (code, "retired shared request cap")
         prices = ''.join(str(unicodedata.digit(c)) if c.isdigit() else c for c in web[code]["pro_price"]).replace(",", ".").replace("٫", ".")
         assert all(n in prices for n in ["9.99", "99.99"]), (code, "approved prices")
