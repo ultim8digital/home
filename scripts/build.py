@@ -33,7 +33,7 @@ def make_cards(apps, locale, prefix, copy, localized, tags):
             'style="--app-color:{color}" href="{url}" '
             'aria-label="{label} {name}">'
             '<div class="app-card-top">'
-            '<img class="app-icon" src="{prefix}assets/icons/{id}.jpg" '
+            '<img class="app-icon" src="{prefix}assets/icons/{icon}.jpg" '
             'width="76" height="76" alt="" loading="lazy" decoding="async">'
             '<span class="app-tag">{tag}</span></div>'
             '<h3><bdi>{name}</bdi></h3><p class="app-description">{description}</p>'
@@ -46,6 +46,7 @@ def make_cards(apps, locale, prefix, copy, localized, tags):
                 name=name,
                 prefix=prefix,
                 id=escape(app["id"]),
+                icon=escape(app.get("icon", app["id"])),
                 tag=escape(tags[app["id"]]),
                 description=escape(content["description"]),
                 visit=escape(copy["visit"]),
@@ -131,7 +132,8 @@ def build():
             raise ValueError("Use the published app website's repository slug as its ID")
         if not re.fullmatch(r"#[a-fA-F0-9]{6}", app["color"]):
             raise ValueError("App colors must be hexadecimal colors")
-        if not (SOURCE / "assets" / "icons" / (app["id"] + ".jpg")).is_file():
+        icon = app.get("icon", app["id"])
+        if not re.fullmatch(r"[a-z0-9-]+", icon) or not (SOURCE / "assets" / "icons" / (icon + ".jpg")).is_file():
             raise ValueError("Missing icon for " + app["id"])
 
     for key in ["code", "path", "hreflang"]:

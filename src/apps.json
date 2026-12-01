@@ -12,10 +12,10 @@
     "description": {"en": "Your neighbourhood is your playground. Run loops, claim territory, and make every route an adventure.", "ru": "Превратите пробежку в приключение: замыкайте маршруты, занимайте территории и исследуйте свой город."}
   },
   {
-    "id": "propagate", "category": "everyday", "color": "#f0f2e5",
-    "name": {"en": "Propagate", "ru": "Propagate"},
-    "tag": {"en": "Plants & community", "ru": "Растения и общение"},
-    "description": {"en": "Meet your local plant people. Share a cutting, swap a seedling, and grow something together.", "ru": "Находите любителей растений рядом. Обменивайтесь черенками, семенами и саженцами — и растите вместе."}
+    "id": "propagate", "icon": "lootswap-b6ec619df82a", "category": "everyday", "color": "#f0f2e5",
+    "name": {"en": "LootSwap", "ru": "LootSwap"},
+    "tag": {"en": "Swap things and services", "ru": "Обмен вещами и услугами"},
+    "description": {"en": "Swap things, skills and services without money. Offer what you have and say what you’d like in return.", "ru": "Обменивайтесь вещами, навыками и услугами без денег. Предложите то, что у вас есть или что вы умеете, и укажите, что хотите взамен."}
   },
   {
     "id": "im-bored", "category": "everyday", "color": "#f5edde",
