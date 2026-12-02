@@ -128,6 +128,7 @@ def check_anypractice(locales):
 def check():
     locales = json.loads((ROOT / "src/locales.json").read_text())
     apps = json.loads((ROOT / "src/apps.json").read_text())
+    apps = [app for app in apps if app.get("listed", True)]
     app_ids = {a["id"] for a in apps}
     expected = {l["hreflang"]: BASE + l["path"] for l in locales}
     expected["x-default"] = BASE
@@ -151,7 +152,9 @@ def check():
             app.get("website", f'https://ultim8digital.github.io/{app["id"]}/') + locale["path"]
             for app in apps
         }
+        assert [a["data-app-id"] for a in cards] == [app["id"] for app in apps]
         assert len(cards) == len(app_ids)
+        assert f'<span class="small-count">{len(apps)}</span>' in raw
         assert page.find("a", **{"data-app-id": "anypractice"})[0]["href"] == APP_BASE + locale["path"]
         assert page.find("img", **{"class": "orbit-icon orbit-8"})
         chapters = [a for a in page.find("article") if a.get("class") == "story-chapter"]

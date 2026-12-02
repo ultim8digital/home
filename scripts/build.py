@@ -153,8 +153,20 @@ def build():
             if set(content) != {"name", "description"} or not all(isinstance(v, str) and v.strip() for v in content.values()):
                 raise ValueError("Incomplete app translation: " + code)
 
+    # Keep translations and their positional category tags intact for unlisted apps.
+    listed = [app for app in apps if app.get("listed", True)]
+    icon_dir = SOURCE / "assets" / "icons"
+    published_icons = {app.get("icon", app["id"]) + ".jpg" for app in listed}
+    unlisted_icons = {name + ".jpg" for app in apps if not app.get("listed", True)
+                      for name in (app["id"], app.get("icon", app["id"]))} - published_icons
+
+    def ignore_unlisted(directory, names):
+        return unlisted_icons.intersection(names) if Path(directory) == icon_dir else set()
+
     OUTPUT.mkdir(exist_ok=True)
-    shutil.copytree(SOURCE / "assets", OUTPUT / "assets", dirs_exist_ok=True)
+    shutil.copytree(SOURCE / "assets", OUTPUT / "assets", dirs_exist_ok=True, ignore=ignore_unlisted)
+    for name in unlisted_icons:
+        (OUTPUT / "assets" / "icons" / name).unlink(missing_ok=True)
     for locale in locales:
         language = locale["code"]
         copy, tags = load_copy(SOURCE, locale, apps)
@@ -181,8 +193,8 @@ def build():
             "language_picker": make_languages(locales, locale, prefix, copy),
             "alternate_links": make_alternates(locales),
             "og_locale": locale["og_locale"],
-            "app_count": str(len(apps)),
-            "app_cards": make_cards(apps, locale, prefix, copy, localized, tags),
+            "app_count": str(len(listed)),
+            "app_cards": make_cards(listed, locale, prefix, copy, localized, tags),
             "story_chapters": chapters,
             "story_scenes": scenes,
             "motion_css_version": hashlib.sha256((SOURCE / "assets/motion.css").read_bytes()).hexdigest()[:10],
@@ -228,7 +240,7 @@ def build():
 <div class="hero-actions"><a class="button button-primary" href="/home/">Back to home ↗</a>
 <a class="text-link" href="/home/ru/" lang="ru">На главную →</a></div></main></body></html>'''
     (OUTPUT / "404.html").write_text(not_found, encoding="utf-8")
-    print("Ready: {} apps, {} locales".format(len(apps), len(locales)))
+    print("Ready: {} apps, {} locales".format(len(listed), len(locales)))
 
 
 if __name__ == "__main__":

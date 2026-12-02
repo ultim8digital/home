@@ -1,7 +1,7 @@
 {
   "en": {
     "title": "Ultimate Digital — Thoughtful apps for everyday life",
-    "description": "An independent app studio. Explore apps for learning, movement, plants, and play — all from Ultimate Digital.",
+    "description": "An independent app studio. Explore apps for learning, movement, and play — all from Ultimate Digital.",
     "skip": "Skip to content", "nav_apps": "Our apps", "nav_studio": "The studio", "nav_contact": "Say hello",
     "language_label": "Language", "other_language": "Русский", "other_lang": "ru", "other_path": "ru/",
     "eyebrow": "INDEPENDENT APP STUDIO",
@@ -32,7 +32,7 @@
   },
   "ru": {
     "title": "Ultimate Digital — Приложения для жизни с интересом",
-    "description": "Независимая студия приложений. Учёба, движение, растения и игры — знакомьтесь с приложениями Ultimate Digital.",
+    "description": "Независимая студия приложений. Учёба, движение и игры — знакомьтесь с приложениями Ultimate Digital.",
     "skip": "Перейти к содержимому", "nav_apps": "Приложения", "nav_studio": "О студии", "nav_contact": "Написать нам",
     "language_label": "Язык", "other_language": "English", "other_lang": "en", "other_path": "../",
     "eyebrow": "НЕЗАВИСИМАЯ СТУДИЯ ПРИЛОЖЕНИЙ",
