@@ -83,5 +83,23 @@
     "name": {"en": "Geography Handbook", "ru": "География"},
     "tag": {"en": "Geography", "ru": "География"},
     "description": {"en": "Put your curiosity on the map. Get to know the world through its countries, flags, and capitals.", "ru": "Любопытство ведёт по карте. Узнавайте мир через страны, флаги, столицы и атлас."}
+  },
+  {
+    "id": "computer-science",
+    "category": "learning",
+    "color": "#eeeaf6",
+    "website": "https://ultim8digital.github.io/home/computer-science/",
+    "name": {
+      "en": "Computer Science Handbook",
+      "ru": "Справочник по информатике"
+    },
+    "tag": {
+      "en": "Coming soon",
+      "ru": "Скоро в App Store"
+    },
+    "description": {
+      "en": "Trace a Python loop, compare two search algorithms and explore a small database with read-only SQL queries.",
+      "ru": "Проследите, как выполняется цикл Python, сравните два алгоритма поиска и исследуйте базу данных с помощью запросов SQL на чтение."
+    }
   }
 ]

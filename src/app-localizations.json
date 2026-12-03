@@ -47,6 +47,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Turn your photos, PDFs and notes into lessons, flashcards and practice quizzes. Review drafts and learn at your own pace."
+    },
+    "computer-science": {
+      "name": "Computer Science Handbook",
+      "description": "Trace a Python loop, compare two search algorithms and explore a small database with read-only SQL queries."
     }
   },
   "en-GB": {
@@ -97,6 +101,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Turn your photos, PDFs and notes into lessons, flashcards and practice quizzes. Review drafts and learn at your own pace."
+    },
+    "computer-science": {
+      "name": "Computer Science Handbook",
+      "description": "Follow a Python loop line by line, compare linear and binary search, and explore a database with read-only SQL queries."
     }
   },
   "en-AU": {
@@ -147,6 +155,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Turn your photos, PDFs and notes into lessons, flashcards and practice quizzes. Review drafts and learn at your own pace."
+    },
+    "computer-science": {
+      "name": "Computer Science Handbook",
+      "description": "Work through a Python loop, compare two ways to search a list and explore a small database with read-only SQL queries."
     }
   },
   "en-CA": {
@@ -197,6 +209,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Turn your photos, PDFs and notes into lessons, flashcards and practice quizzes. Review drafts and learn at your own pace."
+    },
+    "computer-science": {
+      "name": "Computer Science Handbook",
+      "description": "Walk through a Python loop, compare linear and binary search, and try read-only SQL queries on a small database."
     }
   },
   "ru": {
@@ -247,6 +263,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Превращайте фотографии, PDF и заметки в уроки, карточки и тренировочные тесты. Проверяйте черновики и учитесь в своём темпе."
+    },
+    "computer-science": {
+      "name": "Справочник по информатике",
+      "description": "Проследите, как выполняется цикл Python, сравните два алгоритма поиска и исследуйте базу данных с помощью запросов SQL на чтение."
     }
   },
   "ar": {
@@ -297,6 +317,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "حوّل صورك وملفات PDF وملاحظاتك إلى دروس وبطاقات تعليمية واختبارات تدريبية. راجع المسودات وتعلّم بالوتيرة التي تناسبك."
+    },
+    "computer-science": {
+      "name": "دليل علوم الحاسوب",
+      "description": "تتبّع حلقة Python خطوة بخطوة، وقارن بين طريقتين للبحث واستكشف قاعدة بيانات باستخدام استعلامات SQL للقراءة فقط."
     }
   },
   "bn": {
@@ -347,6 +371,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "আপনার ছবি, PDF ও নোট থেকে পাঠ, ফ্ল্যাশকার্ড ও অনুশীলনের কুইজ তৈরি করুন। খসড়াগুলো যাচাই করে নিজের গতিতে শিখুন।"
+    },
+    "computer-science": {
+      "name": "কম্পিউটার বিজ্ঞানের সহায়িকা",
+      "description": "ধাপে ধাপে Python লুপের কাজ দেখুন, অনুসন্ধানের দুটি পদ্ধতি তুলনা করুন এবং শুধু পড়ার SQL কোয়েরি দিয়ে ডেটাবেস ঘুরে দেখুন।"
     }
   },
   "ca": {
@@ -397,6 +425,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transforma les teves fotos, PDF i apunts en lliçons, targetes d'estudi i qüestionaris de pràctica. Revisa els esborranys i aprèn al teu ritme."
+    },
+    "computer-science": {
+      "name": "Manual d’informàtica",
+      "description": "Segueix un bucle de Python pas a pas, compara dos mètodes de cerca i explora una base de dades amb consultes SQL de només lectura."
     }
   },
   "cs": {
@@ -447,6 +479,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Proměňte své fotografie, PDF a poznámky v lekce, kartičky a procvičovací kvízy. Zkontrolujte návrhy a učte se vlastním tempem."
+    },
+    "computer-science": {
+      "name": "Příručka informatiky",
+      "description": "Projděte krok za krokem cyklus v Pythonu, porovnejte dvě metody vyhledávání a prozkoumejte databázi pomocí SQL dotazů pouze pro čtení."
     }
   },
   "da": {
@@ -497,6 +533,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Lav dine fotos, PDF-filer og noter om til lektioner, læringskort og øvelsesquizzer. Gennemgå udkastene, og lær i dit eget tempo."
+    },
+    "computer-science": {
+      "name": "Håndbog i datalogi",
+      "description": "Følg en Python-løkke trin for trin, sammenlign to søgemetoder, og udforsk en database med SQL-forespørgsler, der kun læser data."
     }
   },
   "de": {
@@ -547,6 +587,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Verwandle deine Fotos, PDFs und Notizen in Lektionen, Lernkarten und Übungsquizze. Prüfe die Entwürfe und lerne in deinem eigenen Tempo."
+    },
+    "computer-science": {
+      "name": "Informatik-Handbuch",
+      "description": "Verfolge eine Python-Schleife Schritt für Schritt, vergleiche zwei Suchverfahren und erkunde eine Datenbank mit lesenden SQL-Abfragen."
     }
   },
   "el": {
@@ -597,6 +641,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Μετέτρεψε τις φωτογραφίες, τα PDF και τις σημειώσεις σου σε μαθήματα, κάρτες μελέτης και κουίζ εξάσκησης. Έλεγξε τα προσχέδια και μάθε με τον δικό σου ρυθμό."
+    },
+    "computer-science": {
+      "name": "Εγχειρίδιο πληροφορικής",
+      "description": "Παρακολούθησε έναν βρόχο Python βήμα βήμα, σύγκρινε δύο μεθόδους αναζήτησης και εξερεύνησε μια βάση δεδομένων με ερωτήματα SQL μόνο για ανάγνωση."
     }
   },
   "es": {
@@ -647,6 +695,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Convierte tus fotos, PDF y apuntes en lecciones, tarjetas de estudio y cuestionarios de práctica. Revisa los borradores y aprende a tu ritmo."
+    },
+    "computer-science": {
+      "name": "Manual de informática",
+      "description": "Sigue paso a paso un bucle de Python, compara dos métodos de búsqueda y explora una base de datos con consultas SQL de solo lectura."
     }
   },
   "es-419": {
@@ -697,6 +749,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Convierte tus fotos, PDF y notas en lecciones, tarjetas de estudio y cuestionarios de práctica. Revisa los borradores y aprende a tu ritmo."
+    },
+    "computer-science": {
+      "name": "Manual de computación",
+      "description": "Sigue un ciclo de Python paso a paso, compara dos métodos de búsqueda y explora una base de datos con consultas SQL de solo lectura."
     }
   },
   "fi": {
@@ -747,6 +803,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Muuta kuvasi, PDF-tiedostosi ja muistiinpanosi oppitunneiksi, muistikorteiksi ja harjoitusvisoiksi. Tarkista luonnokset ja opiskele omaan tahtiisi."
+    },
+    "computer-science": {
+      "name": "Tietojenkäsittelyn käsikirja",
+      "description": "Seuraa Python-silmukan suoritusta, vertaa kahta hakumenetelmää ja tutki tietokantaa vain lukuun tarkoitetuilla SQL-kyselyillä."
     }
   },
   "fr": {
@@ -797,6 +857,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transformez vos photos, PDF et notes en leçons, cartes de révision et quiz d'entraînement. Vérifiez les brouillons et apprenez à votre rythme."
+    },
+    "computer-science": {
+      "name": "Manuel d’informatique",
+      "description": "Suivez une boucle Python pas à pas, comparez deux méthodes de recherche et explorez une base de données avec des requêtes SQL en lecture seule."
     }
   },
   "fr-CA": {
@@ -847,6 +911,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transformez vos photos, PDF et notes en leçons, cartes de révision et questionnaires de pratique. Vérifiez les brouillons et apprenez à votre rythme."
+    },
+    "computer-science": {
+      "name": "Manuel d’informatique",
+      "description": "Suivez une boucle Python pas à pas, comparez deux méthodes de recherche et explorez une base de données avec des requêtes SQL en lecture seule."
     }
   },
   "gu": {
@@ -897,6 +965,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "તમારા ફોટા, PDF અને નોંધોમાંથી પાઠ, ફ્લૅશકાર્ડ અને અભ્યાસ માટેની ક્વિઝ બનાવો. તૈયાર થયેલા ડ્રાફ્ટ તપાસો અને તમારી પોતાની ગતિએ શીખો."
+    },
+    "computer-science": {
+      "name": "કમ્પ્યુટર વિજ્ઞાન માર્ગદર્શિકા",
+      "description": "Python લૂપ એક પછી એક પગલે જુઓ, શોધની બે પદ્ધતિઓ સરખાવો અને ફક્ત વાંચવા માટેની SQL ક્વેરી વડે ડેટાબેઝ તપાસો."
     }
   },
   "he": {
@@ -947,6 +1019,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "הפכו תמונות, קובצי PDF והערות לשיעורים, כרטיסיות לימוד וחידוני תרגול. בדקו את הטיוטות ולמדו בקצב שלכם."
+    },
+    "computer-science": {
+      "name": "מדריך למדעי המחשב",
+      "description": "אפשר לעקוב שלב אחר שלב אחר לולאה ב־Python, להשוות בין שתי שיטות חיפוש ולחקור מסד נתונים בעזרת שאילתות SQL לקריאה בלבד."
     }
   },
   "hi": {
@@ -997,6 +1073,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "अपनी तस्वीरों, PDF और नोट्स से पाठ, फ़्लैशकार्ड और अभ्यास क्विज़ बनाएं। मसौदों की जाँच करें और अपनी गति से सीखें।"
+    },
+    "computer-science": {
+      "name": "कंप्यूटर विज्ञान मार्गदर्शिका",
+      "description": "Python लूप को चरण दर चरण समझें, खोज के दो तरीकों की तुलना करें और केवल पढ़ने वाली SQL क्वेरी से डेटाबेस देखें।"
     }
   },
   "hr": {
@@ -1047,6 +1127,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Pretvorite fotografije, PDF-ove i bilješke u lekcije, kartice za učenje i kvizove za vježbu. Provjerite nacrte i učite vlastitim tempom."
+    },
+    "computer-science": {
+      "name": "Priručnik iz informatike",
+      "description": "Pratite petlju u Pythonu korak po korak, usporedite dva načina pretraživanja i istražite bazu podataka SQL upitima samo za čitanje."
     }
   },
   "hu": {
@@ -1097,6 +1181,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Alakítsd fotóidat, PDF-jeidet és jegyzeteidet leckékké, tanulókártyákká és gyakorló kvízekké. Ellenőrizd a vázlatokat, és tanulj a saját tempódban."
+    },
+    "computer-science": {
+      "name": "Informatikai kézikönyv",
+      "description": "Kövesd végig egy Python-ciklus lépéseit, hasonlíts össze két keresési módszert, és vizsgálj meg egy adatbázist csak olvasható SQL-lekérdezésekkel."
     }
   },
   "id": {
@@ -1147,6 +1235,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Ubah foto, PDF, dan catatanmu menjadi pelajaran, kartu belajar, dan kuis latihan. Tinjau drafnya dan belajar sesuai kecepatanmu sendiri."
+    },
+    "computer-science": {
+      "name": "Panduan Ilmu Komputer",
+      "description": "Ikuti perulangan Python langkah demi langkah, bandingkan dua cara pencarian, dan jelajahi basis data dengan kueri SQL hanya baca."
     }
   },
   "it": {
@@ -1197,6 +1289,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Trasforma foto, PDF e appunti in lezioni, schede di ripasso e quiz di esercitazione. Controlla le bozze e impara al tuo ritmo."
+    },
+    "computer-science": {
+      "name": "Manuale di informatica",
+      "description": "Segui un ciclo Python passo dopo passo, confronta due metodi di ricerca ed esplora un database con query SQL in sola lettura."
     }
   },
   "ja": {
@@ -1247,6 +1343,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "写真、PDF、ノートからレッスン、暗記カード、練習クイズを作成。下書きを確認しながら、自分のペースで学べます。"
+    },
+    "computer-science": {
+      "name": "コンピュータ科学ハンドブック",
+      "description": "Pythonのループを一行ずつ追い、2つの探索手法を比較。読み取り専用のSQLクエリでデータベースの中身を調べられます。"
     }
   },
   "kn": {
@@ -1297,6 +1397,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "ನಿಮ್ಮ ಫೋಟೋಗಳು, PDF ಮತ್ತು ಟಿಪ್ಪಣಿಗಳಿಂದ ಪಾಠಗಳು, ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಅಭ್ಯಾಸ ರಸಪ್ರಶ್ನೆಗಳನ್ನು ರಚಿಸಿ. ಕರಡುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ನಿಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಕಲಿಯಿರಿ."
+    },
+    "computer-science": {
+      "name": "ಗಣಕ ವಿಜ್ಞಾನ ಕೈಪಿಡಿ",
+      "description": "Python ಲೂಪ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಹಂತ ಹಂತವಾಗಿ ನೋಡಿ, ಎರಡು ಹುಡುಕಾಟ ವಿಧಾನಗಳನ್ನು ಹೋಲಿಸಿ ಮತ್ತು ಓದಲು ಮಾತ್ರ ಬಳಸುವ SQL ಕ್ವೆರಿಗಳಿಂದ ಡೇಟಾಬೇಸ್ ಪರಿಶೀಲಿಸಿ."
     }
   },
   "ko": {
@@ -1347,6 +1451,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "사진, PDF, 노트로 수업, 암기 카드, 연습 퀴즈를 만들어 보세요. 초안을 검토하고 자신의 속도에 맞춰 학습하세요."
+    },
+    "computer-science": {
+      "name": "컴퓨터 과학 핸드북",
+      "description": "Python 반복문을 단계별로 따라가고 두 가지 검색 방법을 비교해 보세요. 읽기 전용 SQL 쿼리로 데이터베이스도 살펴볼 수 있습니다."
     }
   },
   "ml": {
@@ -1397,6 +1505,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "നിങ്ങളുടെ ഫോട്ടോകൾ, PDF-കൾ, കുറിപ്പുകൾ എന്നിവയിൽ നിന്ന് പാഠങ്ങൾ, ഫ്ലാഷ്‌കാർഡുകൾ, പരിശീലന ക്വിസുകൾ എന്നിവ തയ്യാറാക്കൂ. കരടുകൾ പരിശോധിച്ച് നിങ്ങളുടെ വേഗത്തിൽ പഠിക്കൂ."
+    },
+    "computer-science": {
+      "name": "കമ്പ്യൂട്ടർ ശാസ്ത്ര ഗൈഡ്",
+      "description": "Python ലൂപ്പ് ഘട്ടം ഘട്ടമായി പിന്തുടരുക, രണ്ട് തിരയൽ രീതികൾ താരതമ്യം ചെയ്യുക, വായിക്കാൻ മാത്രമുള്ള SQL ക്വറികൾ ഉപയോഗിച്ച് ഡാറ്റാബേസ് പരിശോധിക്കുക."
     }
   },
   "mr": {
@@ -1447,6 +1559,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "तुमचे फोटो, PDF आणि नोट्स यांपासून धडे, फ्लॅशकार्ड आणि सराव प्रश्नमंजुषा तयार करा. मसुदे तपासा आणि तुमच्या गतीने शिका."
+    },
+    "computer-science": {
+      "name": "संगणकशास्त्र मार्गदर्शिका",
+      "description": "Python लूपची अंमलबजावणी टप्प्याटप्प्याने पाहा, शोधाच्या दोन पद्धतींची तुलना करा आणि केवळ वाचनासाठी असलेल्या SQL क्वेरींनी डेटाबेस तपासा."
     }
   },
   "ms": {
@@ -1497,6 +1613,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Jadikan foto, PDF dan nota anda sebagai pelajaran, kad imbas dan kuiz latihan. Semak draf dan belajar mengikut rentak anda sendiri."
+    },
+    "computer-science": {
+      "name": "Panduan Sains Komputer",
+      "description": "Ikuti gelung Python langkah demi langkah, bandingkan dua kaedah carian dan terokai pangkalan data dengan pertanyaan SQL baca sahaja."
     }
   },
   "nb": {
@@ -1547,6 +1667,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Gjør bilder, PDF-er og notater om til leksjoner, læringskort og øvingsquizer. Se gjennom utkastene og lær i ditt eget tempo."
+    },
+    "computer-science": {
+      "name": "Håndbok i informatikk",
+      "description": "Følg en Python-løkke trinn for trinn, sammenlign to søkemetoder og utforsk en database med SQL-spørringer som bare leser data."
     }
   },
   "nl": {
@@ -1597,6 +1721,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Maak van je foto's, pdf's en notities lessen, leerkaartjes en oefenquizzen. Controleer de concepten en leer in je eigen tempo."
+    },
+    "computer-science": {
+      "name": "Handboek informatica",
+      "description": "Volg een Python-lus stap voor stap, vergelijk twee zoekmethoden en verken een database met SQL-query’s die alleen gegevens lezen."
     }
   },
   "or": {
@@ -1647,6 +1775,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "ଆପଣଙ୍କ ଫଟୋ, PDF ଓ ନୋଟ୍‌ରୁ ପାଠ, ଫ୍ଲାଶ୍‌କାର୍ଡ ଓ ଅଭ୍ୟାସ କୁଇଜ୍ ତିଆରି କରନ୍ତୁ। ଖସଡ଼ାଗୁଡ଼ିକ ଯାଞ୍ଚ କରି ନିଜ ଗତିରେ ଶିଖନ୍ତୁ।"
+    },
+    "computer-science": {
+      "name": "କମ୍ପ୍ୟୁଟର ବିଜ୍ଞାନ ହାତବହି",
+      "description": "Python ଲୁପ୍‌ର ପ୍ରତିଟି ପଦକ୍ଷେପ ଦେଖନ୍ତୁ, ଦୁଇଟି ସନ୍ଧାନ ପଦ୍ଧତି ତୁଳନା କରନ୍ତୁ ଏବଂ କେବଳ ପଢ଼ିବା ପାଇଁ SQL କ୍ୱେରି ବ୍ୟବହାର କରି ଡାଟାବେସ୍ ଅନୁଧ୍ୟାନ କରନ୍ତୁ।"
     }
   },
   "pa": {
@@ -1697,6 +1829,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "ਆਪਣੀਆਂ ਫ਼ੋਟੋਆਂ, PDF ਅਤੇ ਨੋਟਸ ਤੋਂ ਪਾਠ, ਫਲੈਸ਼ਕਾਰਡ ਅਤੇ ਅਭਿਆਸ ਕਵਿਜ਼ ਬਣਾਓ। ਖਰੜਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਆਪਣੀ ਰਫ਼ਤਾਰ ਨਾਲ ਸਿੱਖੋ।"
+    },
+    "computer-science": {
+      "name": "ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ ਗਾਈਡ",
+      "description": "Python ਲੂਪ ਨੂੰ ਕਦਮ ਦਰ ਕਦਮ ਸਮਝੋ, ਖੋਜ ਦੇ ਦੋ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਵਾਲੀਆਂ SQL ਕੁਐਰੀਆਂ ਨਾਲ ਡਾਟਾਬੇਸ ਦੀ ਪੜਚੋਲ ਕਰੋ।"
     }
   },
   "pl": {
@@ -1747,6 +1883,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Zamień zdjęcia, pliki PDF i notatki w lekcje, fiszki i quizy do ćwiczeń. Sprawdź wersje robocze i ucz się we własnym tempie."
+    },
+    "computer-science": {
+      "name": "Podręcznik informatyki",
+      "description": "Prześledź pętlę w Pythonie, porównaj dwie metody wyszukiwania i poznaj bazę danych za pomocą zapytań SQL tylko do odczytu."
     }
   },
   "pt-BR": {
@@ -1797,6 +1937,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transforme suas fotos, PDFs e anotações em aulas, cartões de estudo e testes de prática. Revise os rascunhos e aprenda no seu ritmo."
+    },
+    "computer-science": {
+      "name": "Manual de computação",
+      "description": "Acompanhe um laço em Python, compare dois algoritmos de busca e explore um banco de dados com consultas SQL de somente leitura."
     }
   },
   "pt-PT": {
@@ -1847,6 +1991,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transforme as suas fotografias, PDF e apontamentos em lições, cartões de estudo e testes de prática. Reveja os rascunhos e aprenda ao seu ritmo."
+    },
+    "computer-science": {
+      "name": "Manual de informática",
+      "description": "Acompanhe um ciclo em Python, compare dois algoritmos de pesquisa e explore uma base de dados com consultas SQL de leitura."
     }
   },
   "ro": {
@@ -1897,6 +2045,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Transformă fotografiile, PDF-urile și notițele în lecții, fișe de memorare și teste de antrenament. Verifică ciornele și învață în ritmul tău."
+    },
+    "computer-science": {
+      "name": "Ghid de informatică",
+      "description": "Urmărește o buclă Python pas cu pas, compară două metode de căutare și explorează o bază de date cu interogări SQL doar pentru citire."
     }
   },
   "sk": {
@@ -1947,6 +2099,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Premeňte svoje fotografie, PDF a poznámky na lekcie, kartičky a cvičné kvízy. Skontrolujte návrhy a učte sa vlastným tempom."
+    },
+    "computer-science": {
+      "name": "Príručka informatiky",
+      "description": "Sledujte cyklus v Pythone krok za krokom, porovnajte dva spôsoby vyhľadávania a preskúmajte databázu pomocou SQL dotazov iba na čítanie."
     }
   },
   "sl": {
@@ -1997,6 +2153,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Spremenite fotografije, datoteke PDF in zapiske v lekcije, učne kartice in kvize za vajo. Preglejte osnutke in se učite v svojem tempu."
+    },
+    "computer-science": {
+      "name": "Priročnik za računalništvo",
+      "description": "Sledite zanki v Pythonu korak za korakom, primerjajte dva načina iskanja in raziščite podatkovno zbirko s poizvedbami SQL samo za branje."
     }
   },
   "sv": {
@@ -2047,6 +2207,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Gör dina foton, PDF-filer och anteckningar till lektioner, minneskort och övningsquiz. Granska utkasten och lär dig i din egen takt."
+    },
+    "computer-science": {
+      "name": "Handbok i datavetenskap",
+      "description": "Följ en Python-loop steg för steg, jämför två sökmetoder och utforska en databas med SQL-frågor som bara läser data."
     }
   },
   "ta": {
@@ -2097,6 +2261,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "உங்கள் புகைப்படங்கள், PDF மற்றும் குறிப்புகளிலிருந்து பாடங்கள், நினைவட்டைகள், பயிற்சி வினாடி வினாக்களை உருவாக்குங்கள். வரைவுகளைச் சரிபார்த்து, உங்கள் வேகத்தில் கற்றுக்கொள்ளுங்கள்."
+    },
+    "computer-science": {
+      "name": "கணினி அறிவியல் கையேடு",
+      "description": "Python சுழற்சியின் ஒவ்வொரு படியையும் பார்க்கவும். இரண்டு தேடல் முறைகளை ஒப்பிட்டு, படிக்க மட்டும் உதவும் SQL வினவல்களால் தரவுத்தளத்தை ஆராயவும்."
     }
   },
   "te": {
@@ -2147,6 +2315,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "మీ ఫోటోలు, PDFలు, నోట్స్ నుంచి పాఠాలు, ఫ్లాష్‌కార్డులు, సాధన క్విజ్‌లు రూపొందించండి. ముసాయిదాలను తనిఖీ చేసి, మీకు అనుకూలమైన వేగంతో నేర్చుకోండి."
+    },
+    "computer-science": {
+      "name": "కంప్యూటర్ సైన్స్ హ్యాండ్‌బుక్",
+      "description": "Python లూప్ ఎలా పనిచేస్తుందో దశలవారీగా చూడండి. రెండు శోధన పద్ధతులను పోల్చి, చదవడానికి మాత్రమే ఉపయోగించే SQL క్వెరీలతో డేటాబేస్‌ను పరిశీలించండి."
     }
   },
   "th": {
@@ -2197,6 +2369,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "เปลี่ยนรูปภาพ PDF และโน้ตของคุณเป็นบทเรียน บัตรคำ และแบบทดสอบฝึกหัด ตรวจทานฉบับร่างแล้วเรียนรู้ตามจังหวะของตัวเอง"
+    },
+    "computer-science": {
+      "name": "คู่มือวิทยาการคอมพิวเตอร์",
+      "description": "ติดตามการทำงานของลูป Python ทีละขั้น เปรียบเทียบวิธีค้นหาสองแบบ และสำรวจฐานข้อมูลด้วยคำสั่ง SQL แบบอ่านอย่างเดียว"
     }
   },
   "tr": {
@@ -2247,6 +2423,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Fotoğraflarınızı, PDF'lerinizi ve notlarınızı derslere, bilgi kartlarına ve alıştırma testlerine dönüştürün. Taslakları gözden geçirin ve kendi hızınızda öğrenin."
+    },
+    "computer-science": {
+      "name": "Bilgisayar Bilimi El Kitabı",
+      "description": "Bir Python döngüsünü adım adım izleyin, iki arama yöntemini karşılaştırın ve salt okunur SQL sorgularıyla bir veritabanını inceleyin."
     }
   },
   "uk": {
@@ -2297,6 +2477,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Перетворюйте фотографії, PDF і нотатки на уроки, картки та тренувальні тести. Перевіряйте чернетки й навчайтеся у власному темпі."
+    },
+    "computer-science": {
+      "name": "Довідник з інформатики",
+      "description": "Простежте виконання циклу в Python, порівняйте два способи пошуку та дослідіть базу даних за допомогою SQL-запитів на читання."
     }
   },
   "ur": {
@@ -2347,6 +2531,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "اپنی تصاویر، PDF اور نوٹس سے اسباق، فلیش کارڈز اور مشق کے کوئز بنائیں۔ مسودوں کی جانچ کریں اور اپنی رفتار سے سیکھیں۔"
+    },
+    "computer-science": {
+      "name": "کمپیوٹر سائنس کی رہنما کتاب",
+      "description": "Python لوپ کو قدم بہ قدم دیکھیں، تلاش کے دو طریقوں کا موازنہ کریں اور صرف پڑھنے والی SQL کوئریز سے ڈیٹابیس کا جائزہ لیں۔"
     }
   },
   "vi": {
@@ -2397,6 +2585,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "Biến ảnh, PDF và ghi chú của bạn thành bài học, thẻ ghi nhớ và câu hỏi luyện tập. Kiểm tra bản nháp và học theo nhịp độ riêng."
+    },
+    "computer-science": {
+      "name": "Cẩm nang khoa học máy tính",
+      "description": "Theo dõi từng bước của vòng lặp Python, so sánh hai cách tìm kiếm và khám phá cơ sở dữ liệu bằng truy vấn SQL chỉ đọc."
     }
   },
   "zh-Hans": {
@@ -2447,6 +2639,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "将照片、PDF 和笔记转化为课程、记忆卡和练习测验。检查草稿，按自己的节奏学习。"
+    },
+    "computer-science": {
+      "name": "计算机科学手册",
+      "description": "逐步跟踪 Python 循环，比较两种查找算法，再用只读 SQL 查询探索数据库。"
     }
   },
   "zh-Hant": {
@@ -2497,6 +2693,10 @@
     "anypractice": {
       "name": "Have2Know",
       "description": "將照片、PDF 和筆記轉化為課程、記憶卡和練習測驗。檢查草稿，依自己的步調學習。"
+    },
+    "computer-science": {
+      "name": "電腦科學手冊",
+      "description": "逐步追蹤 Python 迴圈的執行過程，比較兩種搜尋方法，再用唯讀的 SQL 查詢探索資料庫。"
     }
   }
 }

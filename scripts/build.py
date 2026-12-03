@@ -112,9 +112,9 @@ def make_languages(locales, locale, prefix, copy):
                 code=locale["code"], short=escape(locale["code"].upper()), links="".join(links))
 
 
-def make_alternates(locales, xml=False):
+def make_alternates(locales, xml=False, base=BASE_URL, suffix=""):
     tag = "xhtml:link" if xml else "link"
-    entries = [(l["hreflang"], BASE_URL + l["path"]) for l in locales] + [("x-default", BASE_URL)]
+    entries = [(l["hreflang"], base + l["path"] + suffix) for l in locales] + [("x-default", base + suffix)]
     return "\n".join('<{tag} rel="alternate" hreflang="{lang}" href="{url}"{end}>'.format(
         tag=tag, lang=lang, url=escape(url), end="/" if xml else "") for lang, url in entries)
 
@@ -226,6 +226,13 @@ def build():
         sitemap += '  <url><loc>' + BASE_URL + locale["path"] + '</loc>'
         sitemap += make_alternates(locales, xml=True) + '</url>\n'
     sitemap += anypractice_entries
+    shutil.copytree(SOURCE / "computer-science", OUTPUT / "computer-science", dirs_exist_ok=True)
+    section = BASE_URL + "computer-science/"
+    for suffix in ["", "support/", "privacy/"]:
+        alternates = make_alternates(locales, xml=True, base=section, suffix=suffix)
+        for locale in locales:
+            url = section + locale["path"] + suffix
+            sitemap += "  <url><loc>" + url + "</loc>" + alternates + "</url>\n"
     sitemap += '</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
 

@@ -167,17 +167,34 @@ def check():
             for english in ["Skip to content", "Find your next app", "Pause animations", "Back to top"]:
                 assert english not in raw, (locale["code"], "untranslated", english)
     app_expected = check_anypractice(locales)
+    cs_base = BASE + "computer-science/"
+    computer_science = {}
+    for suffix in ("", "support/", "privacy/"):
+        translations = {l["hreflang"]: cs_base + l["path"] + suffix for l in locales}
+        translations["x-default"] = cs_base + suffix
+        for locale in locales:
+            url = translations[locale["hreflang"]]
+            path = ROOT / "docs/computer-science" / locale["path"] / suffix / "index.html"
+            page = Page()
+            page.feed(path.read_text())
+            assert page.find("link", rel="canonical")[0]["href"] == url, path
+            assert {a["hreflang"]: a["href"] for a in page.find("link", rel="alternate")} == translations, path
+            assert not any(urlsplit(a.get("href", "")).hostname == "apps.apple.com" for a in page.find("a")), path
+            check_references(page, path, url)
+            computer_science[url] = translations
+    child_sitemap = ET.parse(ROOT / "docs/computer-science/sitemap.xml")
+    assert {el.text for el in child_sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")} == set(computer_science)
     sitemap = ET.parse(ROOT / "docs/sitemap.xml").getroot()
-    assert len(sitemap) == len(locales) * 4
+    assert len(sitemap) == len(locales) * 7
     locations = [e.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text for e in sitemap]
     assert len(locations) == len(set(locations))
-    assert set(locations) == set(expected.values()) | {v for group in app_expected.values() for v in group.values()}
+    assert set(locations) == set(expected.values()) | set(computer_science) | {v for group in app_expected.values() for v in group.values()}
     for entry in sitemap:
         location = entry.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text
-        alternate_expected = app_expected[location.rsplit("/", 1)[-1].removesuffix(".html")] if location.startswith(APP_BASE) else expected
+        alternate_expected = app_expected[location.rsplit("/", 1)[-1].removesuffix(".html")] if location.startswith(APP_BASE) else computer_science.get(location, expected)
         links = entry.findall("{http://www.w3.org/1999/xhtml}link")
         assert {l.attrib["hreflang"]: l.attrib["href"] for l in links} == alternate_expected
-    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} AnyPractice pages, privacy facts, local assets, RTL, language navigation and {len(sitemap)} sitemap entries')
+    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} AnyPractice pages, {len(computer_science)} Computer Science prelaunch pages, privacy facts, local assets, RTL, language navigation and {len(sitemap)} sitemap entries')
 
 
 if __name__ == "__main__":
