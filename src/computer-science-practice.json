@@ -1,0 +1,202 @@
+{
+  "en": {
+    "practice": "Practice",
+    "question": "A circle was drawn, then a square. Which does the undo stack remove first?"
+  },
+  "en-GB": {
+    "practice": "Practice",
+    "question": "A circle was drawn, then a square. Which does the undo stack remove first?"
+  },
+  "en-AU": {
+    "practice": "Practice",
+    "question": "A circle was drawn, then a square. Which does the undo stack remove first?"
+  },
+  "en-CA": {
+    "practice": "Practice",
+    "question": "A circle was drawn, then a square. Which does the undo stack remove first?"
+  },
+  "ru": {
+    "practice": "Практика",
+    "question": "Сначала нарисовали круг, затем квадрат. Что первым отменит стек истории?"
+  },
+  "ar": {
+    "practice": "تدريب",
+    "question": "تم رسم دائرة ثم مربع. ما الذي يقوم التراجع عن المكدس بإزالته أولاً؟"
+  },
+  "bn": {
+    "practice": "অনুশীলন",
+    "question": "প্রথমে একটি বৃত্ত আঁকা হয়েছিল, তারপর একটি বর্গ। Undo স্ট্যাক প্রথমে কোনটি সরাবে?"
+  },
+  "ca": {
+    "practice": "Pràctica",
+    "question": "S'ha dibuixat un cercle i després un quadrat. Quin elimina primer la pila de desfer?"
+  },
+  "cs": {
+    "practice": "Procvičování",
+    "question": "Byl nakreslen kruh a potom čtverec. Který z nich zásobník vrácení zpět odstraní jako první?"
+  },
+  "da": {
+    "practice": "Øvelse",
+    "question": "En cirkel blev tegnet, derefter en firkant. Hvilken fjerner fortryd-stakken først?"
+  },
+  "de": {
+    "practice": "Üben",
+    "question": "Ein Kreis wurde gezeichnet, dann ein Quadrat. Was wird beim Rückgängig-Stapel zuerst entfernt?"
+  },
+  "el": {
+    "practice": "Εξάσκηση",
+    "question": "Σχεδιάστηκε ένας κύκλος και μετά ένα τετράγωνο. Ποιο αφαιρεί πρώτο η στοίβα αναίρεσης;"
+  },
+  "es": {
+    "practice": "Práctica",
+    "question": "Se dibujó un círculo, luego un cuadrado. ¿Cuál elimina primero la pila de deshacer?"
+  },
+  "es-419": {
+    "practice": "Práctica",
+    "question": "Se dibujó un círculo y luego un cuadrado. ¿Cuál elimina primero la pila de deshacer?"
+  },
+  "fi": {
+    "practice": "Harjoittele",
+    "question": "Piirrettiin ympyrä ja sitten neliö. Kumman kumoamispino poistaa ensin?"
+  },
+  "fr": {
+    "practice": "Pratique",
+    "question": "Un cercle a été dessiné, puis un carré. Qu'est-ce que la pile d'annulation supprime en premier ?"
+  },
+  "fr-CA": {
+    "practice": "Pratique",
+    "question": "Un cercle a été dessiné, puis un carré. Lequel la pile d’annulation retire-t-elle en premier?"
+  },
+  "gu": {
+    "practice": "અભ્યાસ",
+    "question": "પહેલાં વર્તુળ દોર્યું, પછી ચોરસ. અનડૂ સ્ટૅક પહેલાં કયું દૂર કરશે?"
+  },
+  "he": {
+    "practice": "תרגול",
+    "question": "צויר עיגול ואחריו ריבוע. מה מחסנית הביטול מסירה קודם?"
+  },
+  "hi": {
+    "practice": "अभ्यास",
+    "question": "एक वृत्त खींचा गया, फिर एक वर्ग। पूर्ववत स्टैक सबसे पहले कौन सा हटाता है?"
+  },
+  "hr": {
+    "practice": "Vježbanje",
+    "question": "Nacrtan je krug, a zatim kvadrat. Koji će prvi ukloniti stog poništavanja?"
+  },
+  "hu": {
+    "practice": "Gyakorlás",
+    "question": "Egy kör után egy négyzetet rajzoltunk. Mit távolít el először a visszavonási verem?"
+  },
+  "id": {
+    "practice": "Latihan",
+    "question": "Sebuah lingkaran digambar, lalu sebuah persegi. Mana yang lebih dulu dihapus oleh tumpukan undo?"
+  },
+  "it": {
+    "practice": "Pratica",
+    "question": "È stato disegnato un cerchio, poi un quadrato. Quale viene rimosso per primo dallo stack di annullamento?"
+  },
+  "ja": {
+    "practice": "練習",
+    "question": "円が描画され、その後正方形が描画されました。元に戻すスタックはどれを最初に削除しますか?"
+  },
+  "kn": {
+    "practice": "ಅಭ್ಯಾಸ",
+    "question": "ವೃತ್ತವನ್ನು ಚಿತ್ರಿಸಿದ ನಂತರ ಚೌಕವನ್ನು ಚಿತ್ರಿಸಲಾಯಿತು. undo stack ಮೊದಲು ಯಾವುದನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ?"
+  },
+  "ko": {
+    "practice": "연습",
+    "question": "원이 그려지고 정사각형이 그려졌습니다. 실행 취소 스택은 어느 것을 먼저 제거합니까?"
+  },
+  "ml": {
+    "practice": "പരിശീലനം",
+    "question": "ആദ്യം ഒരു വൃത്തവും പിന്നെ ഒരു ചതുരവും വരച്ചു. അൺഡോ സ്റ്റാക്ക് ആദ്യം ഏതാണ് നീക്കുക?"
+  },
+  "mr": {
+    "practice": "सराव",
+    "question": "प्रथम वर्तुळ आणि नंतर चौकोन काढला. undo stack आधी कोणते काढेल?"
+  },
+  "ms": {
+    "practice": "Latihan",
+    "question": "Satu bulatan dilukis, kemudian satu segi empat sama. Yang manakah dipadamkan dahulu oleh tindanan buat asal?"
+  },
+  "nb": {
+    "practice": "Øvelse",
+    "question": "Du tegner først en sirkel og deretter et kvadrat. Hvilken figur fjernes først når du angrer?"
+  },
+  "nl": {
+    "practice": "Oefenen",
+    "question": "Je tekent eerst een cirkel en daarna een vierkant. Welke vorm wordt als eerste verwijderd als je de laatste actie ongedaan maakt?"
+  },
+  "or": {
+    "practice": "ଅଭ୍ୟାସ",
+    "question": "ଏକ ବୃତ୍ତ ଅଙ୍କାଗଲା, ତାପରେ ଏକ ବର୍ଗ। ଅଣ୍ଡୁ ଷ୍ଟାକ୍ ପ୍ରଥମେ କେଉଁଟି ହଟାଏ?"
+  },
+  "pa": {
+    "practice": "ਅਭਿਆਸ",
+    "question": "ਇੱਕ ਚੱਕਰ ਬਣਾਇਆ ਗਿਆ, ਫਿਰ ਇੱਕ ਵਰਗ। ਅਨਡੂ ਸਟੈਕ ਪਹਿਲਾਂ ਕਿਹੜਾ ਹਟਾਉਂਦਾ ਹੈ?"
+  },
+  "pl": {
+    "practice": "Ćwiczenia",
+    "question": "Narysowano okrąg, a następnie kwadrat. Co najpierw usunie stos cofania?"
+  },
+  "pt-BR": {
+    "practice": "Prática",
+    "question": "Um círculo foi desenhado e depois um quadrado. O que a pilha de desfazer remove primeiro?"
+  },
+  "pt-PT": {
+    "practice": "Prática",
+    "question": "Foi desenhado um círculo e, depois, um quadrado. Qual é removido primeiro pela pilha de anulação?"
+  },
+  "ro": {
+    "practice": "Exercițiu",
+    "question": "A fost desenat un cerc, apoi un pătrat. Ce elimină mai întâi stiva de anulare?"
+  },
+  "sk": {
+    "practice": "Precvičovanie",
+    "question": "Nakreslil sa kruh a potom štvorec. Ktorý z nich zásobník vrátenia zmien odstráni ako prvý?"
+  },
+  "sl": {
+    "practice": "Vaja",
+    "question": "Najprej je bil narisan krog, nato kvadrat. Kaj sklad za razveljavitev odstrani najprej?"
+  },
+  "sv": {
+    "practice": "Träning",
+    "question": "En cirkel ritades, sedan en kvadrat. Vilken tar bort ångrastacken först?"
+  },
+  "ta": {
+    "practice": "பயிற்சி",
+    "question": "ஒரு வட்டம் வரையப்பட்டது; அதன் பின் ஒரு சதுரம் வரையப்பட்டது. செயல்தவிர்ப்பு அடுக்கு முதலில் எதை நீக்கும்?"
+  },
+  "te": {
+    "practice": "అభ్యాసం",
+    "question": "ఒక వృత్తం గీసి, ఆ తర్వాత చతురస్రం గీశారు. అన్‌డూ స్టాక్‌లో ముందుగా దేనిని తొలగిస్తుంది?"
+  },
+  "th": {
+    "practice": "ฝึกฝน",
+    "question": "วงกลมถูกวาด จากนั้นก็เป็นสี่เหลี่ยมจัตุรัส Undo Stack อันไหนจะถูกลบออกก่อน?"
+  },
+  "tr": {
+    "practice": "Pratik",
+    "question": "Önce bir daire, sonra bir kare çizildi. Geri alma yığını ilk önce hangisini kaldırır?"
+  },
+  "uk": {
+    "practice": "Практика",
+    "question": "Спочатку намалювали коло, потім квадрат. Що стек скасування прибере першим?"
+  },
+  "ur": {
+    "practice": "مشق",
+    "question": "ایک دائرہ بنایا گیا، پھر ایک مربع۔ واپس لینے والی اسٹیک پہلے کس کو ہٹاتی ہے؟"
+  },
+  "vi": {
+    "practice": "Luyện tập",
+    "question": "Vẽ một hình tròn, sau đó là hình vuông. Ngăn xếp hoàn tác sẽ loại bỏ cái nào đầu tiên?"
+  },
+  "zh-Hans": {
+    "practice": "练习",
+    "question": "先绘制一个圆,再绘制一个正方形。撤销栈首先删除哪个?"
+  },
+  "zh-Hant": {
+    "practice": "練習",
+    "question": "繪製了一個圓形，然後繪製了一個正方形。撤銷堆棧首先移除哪個？"
+  }
+}

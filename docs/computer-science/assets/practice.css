@@ -1,0 +1,53 @@
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.practice-card {
+  min-width: 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  padding: clamp(1rem, 2.5vw, 1.45rem);
+  scroll-margin-block-start: 1rem;
+  overflow-wrap: anywhere;
+}
+.practice-card h3 { margin: .15rem 0 .7rem; }
+.practice-card h3 a { color: var(--ink); text-decoration-color: var(--line); }
+.practice-card h3 a:hover { color: var(--accent); }
+.practice-card p { margin: .5rem 0 .9rem; }
+.practice-topic { color: var(--muted); font-size: .87rem; }
+.practice-options { display: grid; gap: .4rem; list-style: none; padding: 0; }
+.practice-options > li { min-width: 0; }
+.practice-options button {
+  display: block; width: 100%; min-height: 44px;
+  padding: .6rem .8rem; font: inherit; line-height: 1.35; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--line); border-radius: .4rem;
+  text-align: start; cursor: pointer; overflow-wrap: anywhere;
+}
+.practice-options button:hover { border-color: var(--accent); }
+.practice button:focus-visible, .practice-start:focus-visible, .practice-store:focus-visible {
+  outline: 3px solid #925008; outline-offset: 3px;
+}
+.practice-options button[data-result="retry"] { border-color: #a24919; background: #fff4ea; }
+.practice-options button[data-result="correct"] { border-color: #05634f; background: #eaf9f2; }
+.practice-feedback:not(:empty) { margin-block: .85rem; border-inline-start: 3px solid #05634f; padding-inline-start: .75rem; }
+.practice-feedback[data-result="retry"] { border-color: #a24919; }
+.practice-reset {
+  min-height: 44px; padding: .4rem .7rem; font: inherit; color: var(--accent);
+  background: transparent; border: 1px solid var(--line); border-radius: .4rem; cursor: pointer;
+}
+.practice-solution { margin-block-start: .8rem; border-block-start: 1px solid var(--line); }
+.practice-solution summary { cursor: pointer; min-height: 44px; padding-block-start: .6rem; color: var(--accent); }
+.practice-card code { font-size: .93em; }
+.practice-start, .practice-store {
+  display: inline-block; padding: .65rem 1rem; margin: .3rem .15rem .3rem 0;
+  border-radius: .45rem; font-weight: 650; text-decoration: none; line-height: 1.45;
+}
+.practice-start { border: 1px solid var(--accent); color: var(--accent); }
+.practice-store { background: var(--accent); color: white; }
+.practice-directions { margin-block: 1.5rem .25rem; max-width: 58rem; }
+.practice-directions li { margin-block: .6rem; overflow-wrap: anywhere; }
+.practice-directions ul { padding-inline-start: 1.35rem; }
+.practice [id] { scroll-margin-block-start: 1rem; }

@@ -157,6 +157,12 @@ def check():
         assert f'<span class="small-count">{len(apps)}</span>' in raw
         assert page.find("a", **{"data-app-id": "anypractice"})[0]["href"] == APP_BASE + locale["path"]
         assert page.find("img", **{"class": "orbit-icon orbit-8"})
+        if "computer-science" in app_ids:
+            practice_url = BASE + "computer-science/" + locale["path"] + "#practice"
+            orbit_link, = page.find("a", **{"class": "orbit-icon orbit-9"})
+            exercise_link, = page.find("a", **{"class": "practice-link"})
+            assert orbit_link["href"] == practice_url and orbit_link["aria-label"]
+            assert exercise_link["href"] == practice_url + "-v-stack"
         chapters = [a for a in page.find("article") if a.get("class") == "story-chapter"]
         assert len(chapters) == 3
         assert len(page.find("button")) == 1, "Catalog must have no filtering controls"
@@ -168,6 +174,8 @@ def check():
                 assert english not in raw, (locale["code"], "untranslated", english)
     app_expected = check_anypractice(locales)
     cs_base = BASE + "computer-science/"
+    cs_store = json.loads((ROOT / "src/computer-science-store.json").read_text())
+    assert cs_store["state"] in {"prelaunch", "public"}
     computer_science = {}
     for suffix in ("", "support/", "privacy/"):
         translations = {l["hreflang"]: cs_base + l["path"] + suffix for l in locales}
@@ -179,7 +187,17 @@ def check():
             page.feed(path.read_text())
             assert page.find("link", rel="canonical")[0]["href"] == url, path
             assert {a["hreflang"]: a["href"] for a in page.find("link", rel="alternate")} == translations, path
-            assert not any(urlsplit(a.get("href", "")).hostname == "apps.apple.com" for a in page.find("a")), path
+            store_links = [a for a in page.find("a") if urlsplit(a.get("href", "")).hostname == "apps.apple.com"]
+            if suffix == "":
+                assert page.find("body")[0].get("data-store-state") == cs_store["state"], path
+                assert page.find("meta", name="apple-itunes-app", content="app-id=6841535204"), path
+                for anchor in ["practice", "practice-v-stack", "practice-curriculum-hex-color", "practice-curriculum-grid-boundary"]:
+                    assert page.ids.count(anchor) == 1, (path, anchor)
+            if suffix == "" and cs_store["state"] == "public":
+                assert len(store_links) == 5 and all(a["href"] == cs_store["appStoreURL"] and
+                                                     "data-cs-store-link" in a for a in store_links), path
+            else:
+                assert not store_links, path
             check_references(page, path, url)
             computer_science[url] = translations
     child_sitemap = ET.parse(ROOT / "docs/computer-science/sitemap.xml")
@@ -194,7 +212,7 @@ def check():
         alternate_expected = app_expected[location.rsplit("/", 1)[-1].removesuffix(".html")] if location.startswith(APP_BASE) else computer_science.get(location, expected)
         links = entry.findall("{http://www.w3.org/1999/xhtml}link")
         assert {l.attrib["hreflang"]: l.attrib["href"] for l in links} == alternate_expected
-    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} AnyPractice pages, {len(computer_science)} Computer Science prelaunch pages, privacy facts, local assets, RTL, language navigation and {len(sitemap)} sitemap entries')
+    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} AnyPractice pages, {len(computer_science)} Computer Science pages, privacy facts, local assets, RTL, language navigation and {len(sitemap)} sitemap entries')
 
 
 if __name__ == "__main__":

@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 from localization import load_copy
 from anypractice import build_anypractice
+from computer_science import build_computer_science
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "src"
@@ -20,15 +21,16 @@ def escape(value):
     return html.escape(str(value), quote=True)
 
 
-def make_cards(apps, locale, prefix, copy, localized, tags):
+def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     cards = []
+    practice_orbit = ""
     language = locale["code"]
     for app in apps:
         website = app.get("website", "https://ultim8digital.github.io/{}/".format(app["id"])) + locale["path"]
         content = ({key: app[key][language] for key in ["name", "description"]}
                    if language in ["en", "ru"] else localized[language][app["id"]])
         name = escape(content["name"])
-        cards.append(
+        card = (
             '<a class="app-card" data-reveal data-app-category="{category}" data-app-id="{id}" '
             'style="--app-color:{color}" href="{url}" '
             'aria-label="{label} {name}">'
@@ -52,7 +54,23 @@ def make_cards(apps, locale, prefix, copy, localized, tags):
                 visit=escape(copy["visit"]),
             )
         )
-    return "\n".join(cards)
+        if app["id"] == "computer-science":
+            practice_url = escape(website + "#practice")
+            exercise_url = escape(website + "#practice-v-stack")
+            question = escape(practice["question"])
+            section = escape(practice["practice"])
+            practice_orbit = (
+                f'<a class="orbit-icon orbit-9" href="{practice_url}" aria-label="{name} — {section}">'
+                f'<img src="{prefix}assets/icons/{escape(app.get("icon", app["id"]))}.jpg" '
+                'width="100" height="100" alt=""></a>'
+            )
+            card = (
+                f'<article class="card-with-practice">{card}'
+                f'<a class="practice-link" href="{exercise_url}">'
+                f'<span>{question}</span><span aria-hidden="true">↗</span></a></article>'
+            )
+        cards.append(card)
+    return "\n".join(cards), practice_orbit
 
 
 def make_story(locale, prefix, copy):
@@ -123,6 +141,7 @@ def build():
     apps = json.loads((SOURCE / "apps.json").read_text(encoding="utf-8"))
     locales = json.loads((SOURCE / "locales.json").read_text(encoding="utf-8"))
     localized = json.loads((SOURCE / "app-localizations.json").read_text(encoding="utf-8"))
+    practice_copy = json.loads((SOURCE / "computer-science-practice.json").read_text(encoding="utf-8"))
     template = (SOURCE / "index.template.html").read_text(encoding="utf-8")
     ids = [app["id"] for app in apps]
     if len(ids) != len(set(ids)):
@@ -183,6 +202,7 @@ def build():
             "sameAs": ["https://github.com/ultim8digital"],
         }
         chapters, scenes = make_story(locale, prefix, copy)
+        cards, practice_orbit = make_cards(listed, locale, prefix, copy, localized, tags, practice_copy[language])
         values.update({
             "lang": language,
             "direction": locale["dir"],
@@ -194,7 +214,8 @@ def build():
             "alternate_links": make_alternates(locales),
             "og_locale": locale["og_locale"],
             "app_count": str(len(listed)),
-            "app_cards": make_cards(listed, locale, prefix, copy, localized, tags),
+            "app_cards": cards,
+            "practice_orbit": practice_orbit,
             "story_chapters": chapters,
             "story_scenes": scenes,
             "motion_css_version": hashlib.sha256((SOURCE / "assets/motion.css").read_bytes()).hexdigest()[:10],
@@ -226,7 +247,7 @@ def build():
         sitemap += '  <url><loc>' + BASE_URL + locale["path"] + '</loc>'
         sitemap += make_alternates(locales, xml=True) + '</url>\n'
     sitemap += anypractice_entries
-    shutil.copytree(SOURCE / "computer-science", OUTPUT / "computer-science", dirs_exist_ok=True)
+    build_computer_science(SOURCE, OUTPUT, locales)
     section = BASE_URL + "computer-science/"
     for suffix in ["", "support/", "privacy/"]:
         alternates = make_alternates(locales, xml=True, base=section, suffix=suffix)
