@@ -47,7 +47,4 @@
 }
 .practice-start { border: 1px solid var(--accent); color: var(--accent); }
 .practice-store { background: var(--accent); color: white; }
-.practice-directions { margin-block: 1.5rem .25rem; max-width: 58rem; }
-.practice-directions li { margin-block: .6rem; overflow-wrap: anywhere; }
-.practice-directions ul { padding-inline-start: 1.35rem; }
 .practice [id] { scroll-margin-block-start: 1rem; }

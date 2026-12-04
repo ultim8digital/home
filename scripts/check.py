@@ -194,7 +194,7 @@ def check():
                 for anchor in ["practice", "practice-v-stack", "practice-curriculum-hex-color", "practice-curriculum-grid-boundary"]:
                     assert page.ids.count(anchor) == 1, (path, anchor)
             if suffix == "" and cs_store["state"] == "public":
-                assert len(store_links) == 5 and all(a["href"] == cs_store["appStoreURL"] and
+                assert len(store_links) == 4 and all(a["href"] == cs_store["appStoreURL"] and
                                                      "data-cs-store-link" in a for a in store_links), path
             else:
                 assert not store_links, path

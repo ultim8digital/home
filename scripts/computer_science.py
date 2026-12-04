@@ -26,7 +26,7 @@ def build_computer_science(source: Path, output: Path, locales):
             raise ValueError(f"Missing source availability marker in {page}")
         store_label = html.escape(html.unescape(label[1]))
         cta = f'<a class="practice-store" data-cs-store-link href="{settings["appStoreURL"]}">{store_label}</a>'
-        content, count = re.subn(r'<!-- cs-store:(?:hero|card|practice) -->.*?<!-- /cs-store -->', lambda _: cta, content, flags=re.S)
-        if count != 5:
-            raise ValueError(f"Expected five store placements in {page}")
+        content, count = re.subn(r'<!-- cs-store:(?:hero|card) -->.*?<!-- /cs-store -->', lambda _: cta, content, flags=re.S)
+        if count != 4:
+            raise ValueError(f"Expected four store placements in {page}")
         page.write_text(content.replace('data-store-state="prelaunch"', 'data-store-state="public"'))
