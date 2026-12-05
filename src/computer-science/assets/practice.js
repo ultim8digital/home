@@ -19,12 +19,12 @@ document.querySelectorAll('[data-practice]').forEach((exercise) => {
       feedback.replaceChildren();
       const title = document.createElement('strong');
       title.textContent = correct ? exercise.dataset.correct : exercise.dataset.retry;
-      feedback.append(title, document.createElement('br'));
+      feedback.append(title);
       if (correct) {
-        feedback.append(solution.querySelector('[data-explanation]').cloneNode(true));
+        solution.open = true;
       } else {
-        const hint = exercise.querySelector('template[data-hint]');
-        feedback.append(hint.content.cloneNode(true));
+        const hint = exercise.querySelector(`template[data-hint="${index}"]`) || exercise.querySelector('template[data-hint]');
+        feedback.append(document.createElement('br'), hint.content.cloneNode(true));
       }
       feedback.dataset.result = button.dataset.result;
       reset.hidden = false;

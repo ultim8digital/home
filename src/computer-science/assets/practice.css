@@ -48,3 +48,69 @@
 .practice-start { border: 1px solid var(--accent); color: var(--accent); }
 .practice-store { background: var(--accent); color: white; }
 .practice [id] { scroll-margin-block-start: 1rem; }
+.practice-solution ol {
+  margin: .75rem 0;
+  padding-inline-start: 1.55rem;
+}
+.practice-solution li { padding-inline-start: .2rem; margin-block: .5rem; }
+.practice-solution li::marker { color: var(--accent); font-weight: 650; }
+.practice-diagram {
+  margin-block: .4rem .8rem;
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--paper);
+}
+.stack-trace, .rgb-pairs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+}
+.stack-state {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .18rem;
+  width: 3rem;
+  height: 2.85rem;
+  padding-bottom: .2rem;
+  border-bottom: 2px solid var(--muted);
+}
+.stack-state i {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #92631c;
+  background: #fbe6c5;
+}
+.stack-state .circle { border-radius: 50%; border-color: #176654; background: #d3efe6; }
+.rgb-pairs span {
+  display: grid;
+  justify-items: center;
+  min-width: 2.8rem;
+  padding: .15rem .45rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: white;
+  font-family: ui-monospace, monospace;
+}
+.rgb-pairs small { color: var(--muted); }
+.rgb-pairs .blue, .grid-map .target {
+  border: 2px solid var(--accent);
+  background: #e3ebff;
+  color: var(--accent);
+}
+.grid-map {
+  display: grid;
+  grid-template-columns: 1.2rem repeat(5, minmax(0,2rem));
+  justify-content: center;
+  gap: .15rem;
+  text-align: center;
+  align-items: center;
+  font: .8rem/1.4 ui-monospace, monospace;
+}
+.grid-map i { display: block; height: 1.25rem; border: 1px solid var(--line); background: white; border-radius: .15rem; }
+.grid-map .selected-row { background: #eef3ff; }
+.practice-card .practice-reset:not([hidden]) { margin-block-start: .6rem; }

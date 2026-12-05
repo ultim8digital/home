@@ -193,6 +193,10 @@ def check():
                 assert page.find("meta", name="apple-itunes-app", content="app-id=6841535204"), path
                 for anchor in ["practice", "practice-v-stack", "practice-curriculum-hex-color", "practice-curriculum-grid-boundary"]:
                     assert page.ids.count(anchor) == 1, (path, anchor)
+                assert len(page.find("details", **{"class": "practice-solution"})) == 3, path
+                assert sum("data-explanation" in attrs for attrs in page.find("ol")) == 3, path
+                hint_indices = [attrs["data-hint"] for attrs in page.find("template") if "data-hint" in attrs]
+                assert hint_indices == ["1", "2", "0", "1", "1", "2"], (path, hint_indices)
             if suffix == "" and cs_store["state"] == "public":
                 assert len(store_links) == 4 and all(a["href"] == cs_store["appStoreURL"] and
                                                      "data-cs-store-link" in a for a in store_links), path
