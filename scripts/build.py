@@ -248,6 +248,7 @@ def build():
         sitemap += make_alternates(locales, xml=True) + '</url>\n'
     sitemap += anypractice_entries
     build_computer_science(SOURCE, OUTPUT, locales)
+    shutil.copytree(SOURCE / "economics", OUTPUT / "economics", dirs_exist_ok=True)
     section = BASE_URL + "computer-science/"
     for suffix in ["", "support/", "privacy/"]:
         alternates = make_alternates(locales, xml=True, base=section, suffix=suffix)
