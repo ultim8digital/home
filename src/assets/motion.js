@@ -8,7 +8,12 @@
     const languages = document.querySelectorAll('link[rel="alternate"][hreflang]');
     const samePage = Array.from(languages).some((link) =>
       link.href === next.origin + next.pathname);
-    if (!samePage) event.viewTransition.skipTransition();
+    if (samePage) return;
+    // An intentional skip rejects this transition's ready promise in WebKit.
+    event.viewTransition.ready.catch((error) => {
+      if (error.name !== 'AbortError') throw error;
+    });
+    event.viewTransition.skipTransition();
   });
 
   const root = document.documentElement;
