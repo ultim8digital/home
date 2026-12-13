@@ -8,6 +8,7 @@ import shutil
 from pathlib import Path
 
 from localization import load_copy
+import learning
 
 BASE = "https://ultim8digital.github.io/home/anypractice/"
 EMAIL = "ultim8digital@gmail.com"
@@ -61,7 +62,7 @@ def phone(asset, lang, image, label, class_name="", lazy=True):
         class_name, asset, lang, image, esc(label), lang, 'loading="lazy"' if lazy else 'fetchpriority="high"')
 
 
-def landing(asset, native, web, catalog, screen_language, download):
+def landing(asset, native, web, catalog, screen_language, download, code):
     label = native["labels"]
     book = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-4-3-8-2-10-1v15c3-2 7-2 10 0 3-2 7-2 10 0V5c-3-1-6-2-10 1Zm0 0v14"/></svg>'
     sheet = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h12v18H5V3h2Zm1 5h8M8 12h8M8 16h5"/></svg>'
@@ -79,7 +80,7 @@ def landing(asset, native, web, catalog, screen_language, download):
     <div class="ap-hero-copy">
       <p class="ap-kicker"><span class="ap-dot" aria-hidden="true"></span>{kicker}</p>
       <h1 id="hero-title">{title}</h1><p class="ap-intro">{intro}</p>
-      <div class="ap-actions"><a class="ap-store-link" href="https://apps.apple.com/app/id6836826503" aria-label="{download_label}: Have2Know"><img src="{asset}badges/{badge}" width="172" height="57" alt="{download_label}"></a><a class="ap-link" href="#tour">{cta} <span aria-hidden="true">↓</span></a><a class="ap-link" href="support.html">{support} <span aria-hidden="true">↗</span></a></div>
+      <div class="ap-actions"><a class="ap-store-link" href="https://apps.apple.com/app/id6836826503" aria-label="{download_label}: Have2Know"><img src="{asset}badges/{badge}" width="172" height="57" alt="{download_label}"></a><a class="ap-link" href="#tour">{cta} <span aria-hidden="true">↓</span></a><a class="ap-link" href="#practice">{try_label} <span aria-hidden="true">↓</span></a><a class="ap-link" href="support.html">{support} <span aria-hidden="true">↗</span></a></div>
       <p class="ap-availability"><svg viewBox="0 0 20 24" fill="currentColor" aria-hidden="true"><path d="M14 0c.3 2.4-1.4 4.5-3.5 4.8C10.1 2.6 11.7.4 14 0ZM17.8 17.7c-.8 1.8-2.2 4.8-4.2 4.9-1.2 0-1.7-.8-3.2-.8-1.6 0-2.2.8-3.4.8-2-.1-3.5-2.9-4.3-4.7C.3 12.6 2 6.5 6.1 6.2c1.5-.1 2.9.9 3.8.9.9 0 2.6-1.1 4.4-.9 1 .1 3 .5 4.2 2.4-3.7 2-3.1 7.2-.7 9.1Z"/></svg><span>iPhone &amp; iPad · iOS / iPadOS 26+ · {launch}</span></p>
     </div>
     <figure class="ap-visual" aria-label="{screen_note}" data-screenshot-lang="{screen_language}"><div class="ap-art">
@@ -92,6 +93,7 @@ def landing(asset, native, web, catalog, screen_language, download):
     <div class="ap-section-heading"><h2 id="tour-title">{features_title}</h2><p class="ap-small-note">{screen_note}</p></div>
     <div class="ap-feature-grid">{features}</div>
   </div></section>
+  {sample}
   <section class="ap-section ap-wrap ap-choice" aria-labelledby="choice-title">
     <div data-ap-reveal><p class="ap-kicker">Have2Know</p><h2 id="choice-title">{choice_title}</h2><p class="ap-choice-copy">{privacy_summary}</p><a class="ap-link" href="privacy.html">{privacy} <span aria-hidden="true">↗</span></a></div>
     <div class="ap-connection-list">
@@ -108,7 +110,9 @@ def landing(asset, native, web, catalog, screen_language, download):
         main_phone=phone(asset, screen_language, "lesson", label["Lesson"], "ap-phone-main", False),
         side_phone=phone(asset, screen_language, "practice", label["Practice"], "ap-phone-side", False),
         book=book, sheet=sheet, check=check, lesson=esc(label["Lesson"]), cheat=esc(label["Cheat sheet"]), practice=esc(label["Practice"]),
-        features_title=esc(web["features_title"]), features="".join(features), choice_title=esc(web["choice_title"]),
+        features_title=esc(web["features_title"]), features="".join(features),
+        sample=learning.study_example(code, download["label"]), try_label=esc(learning.CATALOG[code]["intro"]),
+        choice_title=esc(web["choice_title"]),
         privacy_summary=esc(native["privacy"][1]["text"]), privacy=esc(label["Privacy policy"]), providers=esc(label["AI generation"]),
         connections=esc(web["connections"]), pro_label=esc(web["pro_label"]), pro_value=esc(web["pro_value"]), limits=esc(web["pro_limits"]), price=esc(web["pro_price"]), countries=COUNTRIES,
         contact_title=esc(label["Contact support"]))
@@ -201,10 +205,14 @@ def build_anypractice(source, output, locales, web_copy=None):
             }
             if kind == "index":
                 structured.update(applicationCategory="EducationalApplication", operatingSystem="iOS 26, iPadOS 26", image=BASE + "icon.png")
+                listing = learning.CATALOG[code]["cards"]["anypractice"]
+                title = listing["name"] + " — " + listing["subtitle"]
+                structured["name"] = listing["name"]
+                structured["downloadUrl"] = "https://apps.apple.com/app/id" + learning.STUDY
             nav = []
             for file, text in [("index", label["About"]), ("support", label["Support"]), ("privacy", label["Privacy policy"])]:
                 nav.append('<a href="{}.html"{}>{}</a>'.format(file, ' aria-current="page"' if file == kind else "", esc(text)))
-            body = landing(asset, native[code], web[code], catalog[code], screen_language, downloads[code]) if kind == "index" else document(kind, native[code], web[code], full.get(code) if kind == "privacy" else None)
+            body = landing(asset, native[code], web[code], catalog[code], screen_language, downloads[code], code) if kind == "index" else document(kind, native[code], web[code], full.get(code) if kind == "privacy" else None)
             rendered = '''<!doctype html>
 <html class="ap-site" lang="{lang}" dir="{direction}" data-script="{script}">
 <head>
@@ -230,6 +238,13 @@ def build_anypractice(source, output, locales, web_copy=None):
                 pause=esc(shared["motion_pause"]), resume=esc(shared["motion_resume"]), languages=language_picker(locales, locale, kind, label["Language"]), body=body,
                 support=esc(label["Support"]), privacy=esc(label["Privacy policy"]), terms=TERMS, terms_label=esc(label["Terms of use"]), email=EMAIL,
                 studio_url=root + locale["path"], studio=esc(web[code]["studio"]))
+            if kind == "index":
+                extra = (
+                    f'<meta name="apple-itunes-app" content="app-id={learning.STUDY}">\n'
+                    f'<link rel="stylesheet" href="{root}assets/learning.css?v={version(source / "assets/learning.css")}">\n'
+                    f'<script src="{root}assets/learning.js?v={version(source / "assets/learning.js")}" defer></script>\n'
+                )
+                rendered = rendered.replace("</head>", extra + "</head>")
             (destination / (kind + ".html")).write_text(rendered, encoding="utf-8")
             entries.append("  <url><loc>" + esc(canonical) + "</loc>" + alternates(locales, kind, xml=True) + "</url>\n")
     print("Built Have2Know: {} locales × 3 pages".format(len(locales)))

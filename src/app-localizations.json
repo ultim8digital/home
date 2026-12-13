@@ -17,7 +17,7 @@
       "description": "More than 60 games for a quiet moment or a room full of friends. Party games, board games, arcade favourites and the idea dice — together, offline."
     },
     "periodic-table": {
-      "name": "Periodic Table",
+      "name": "Chemistry: Elements & Solvers",
       "description": "Get to know all 118 elements. Explore their properties, understand reactions and follow calculations from formula to answer."
     },
     "physics": {
@@ -51,6 +51,10 @@
     "computer-science": {
       "name": "Computer Science Handbook",
       "description": "Trace a Python loop, compare two search algorithms and explore a small database with read-only SQL queries."
+    },
+    "economics": {
+      "name": "Economics Handbook",
+      "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
     }
   },
   "en-GB": {
@@ -71,7 +75,7 @@
       "description": "More than 60 games for a quiet moment or a room full of friends. Party games, board games, arcade favourites and the idea dice — together, offline."
     },
     "periodic-table": {
-      "name": "Periodic Table",
+      "name": "Chemistry Handbook",
       "description": "Get to know all 118 elements. Explore their properties, understand reactions and follow calculations from formula to answer."
     },
     "physics": {
@@ -105,6 +109,10 @@
     "computer-science": {
       "name": "Computer Science Handbook",
       "description": "Follow a Python loop line by line, compare linear and binary search, and explore a database with read-only SQL queries."
+    },
+    "economics": {
+      "name": "Economics Handbook",
+      "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
     }
   },
   "en-AU": {
@@ -125,7 +133,7 @@
       "description": "More than 60 games for a quiet moment or a room full of friends. Party games, board games, arcade favourites and the idea dice — together, offline."
     },
     "periodic-table": {
-      "name": "Periodic Table",
+      "name": "Chemistry Handbook",
       "description": "Get to know all 118 elements. Explore their properties, understand reactions and follow calculations from formula to answer."
     },
     "physics": {
@@ -159,6 +167,10 @@
     "computer-science": {
       "name": "Computer Science Handbook",
       "description": "Work through a Python loop, compare two ways to search a list and explore a small database with read-only SQL queries."
+    },
+    "economics": {
+      "name": "Economics Handbook",
+      "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
     }
   },
   "en-CA": {
@@ -179,7 +191,7 @@
       "description": "More than 60 games for a quiet moment or a room full of friends. Party games, board games, arcade favourites and the idea dice — together, offline."
     },
     "periodic-table": {
-      "name": "Periodic Table",
+      "name": "Chemistry Handbook",
       "description": "Get to know all 118 elements. Explore their properties, understand reactions and follow calculations from formula to answer."
     },
     "physics": {
@@ -213,6 +225,10 @@
     "computer-science": {
       "name": "Computer Science Handbook",
       "description": "Walk through a Python loop, compare linear and binary search, and try read-only SQL queries on a small database."
+    },
+    "economics": {
+      "name": "Economics Handbook",
+      "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
     }
   },
   "ru": {
@@ -267,6 +283,10 @@
     "computer-science": {
       "name": "Справочник по информатике",
       "description": "Проследите, как выполняется цикл Python, сравните два алгоритма поиска и исследуйте базу данных с помощью запросов SQL на чтение."
+    },
+    "economics": {
+      "name": "Справочник по экономике",
+      "description": "Печь свободна 24 часа. На пирог уходит 4 часа, на буханку хлеба — 2. Выберите, сколько испечь пирогов. На сколько буханок хватит оставшегося времени?"
     }
   },
   "ar": {
@@ -321,6 +341,10 @@
     "computer-science": {
       "name": "دليل علوم الحاسوب",
       "description": "تتبّع حلقة Python خطوة بخطوة، وقارن بين طريقتين للبحث واستكشف قاعدة بيانات باستخدام استعلامات SQL للقراءة فقط."
+    },
+    "economics": {
+      "name": "دليل علم الاقتصاد",
+      "description": "الفرن متاح لمدة 24 ساعة. تحتاج الفطيرة إلى 4 ساعات والرغيف إلى ساعتين. اختر عدد الفطائر. كم رغيفًا يمكنك خبزه في الوقت المتبقي؟"
     }
   },
   "bn": {
@@ -375,6 +399,10 @@
     "computer-science": {
       "name": "কম্পিউটার বিজ্ঞানের সহায়িকা",
       "description": "ধাপে ধাপে Python লুপের কাজ দেখুন, অনুসন্ধানের দুটি পদ্ধতি তুলনা করুন এবং শুধু পড়ার SQL কোয়েরি দিয়ে ডেটাবেস ঘুরে দেখুন।"
+    },
+    "economics": {
+      "name": "অর্থনীতির সহায়িকা",
+      "description": "ওভেনটি 24 ঘণ্টা ব্যবহার করা যায়। একটি পাই বানাতে 4 ঘণ্টা আর একটি পাউরুটি বানাতে 2 ঘণ্টা লাগে। পাইয়ের সংখ্যা বেছে নিন। বাকি সময়ে কতটি পাউরুটি বানানো যাবে?"
     }
   },
   "ca": {
@@ -429,6 +457,10 @@
     "computer-science": {
       "name": "Manual d’informàtica",
       "description": "Segueix un bucle de Python pas a pas, compara dos mètodes de cerca i explora una base de dades amb consultes SQL de només lectura."
+    },
+    "economics": {
+      "name": "Manual d’economia",
+      "description": "El forn està disponible durant 24 hores. Un pastís tarda 4 hores a coure’s i una barra de pa, 2. Tria quants pastissos vols fer. Per a quantes barres queda temps?"
     }
   },
   "cs": {
@@ -483,6 +515,10 @@
     "computer-science": {
       "name": "Příručka informatiky",
       "description": "Projděte krok za krokem cyklus v Pythonu, porovnejte dvě metody vyhledávání a prozkoumejte databázi pomocí SQL dotazů pouze pro čtení."
+    },
+    "economics": {
+      "name": "Příručka ekonomie",
+      "description": "Pec je k dispozici 24 hodin. Koláč se peče 4 hodiny a bochník chleba 2 hodiny. Zvolte počet koláčů. Na kolik bochníků ještě zbude čas?"
     }
   },
   "da": {
@@ -537,6 +573,10 @@
     "computer-science": {
       "name": "Håndbog i datalogi",
       "description": "Følg en Python-løkke trin for trin, sammenlign to søgemetoder, og udforsk en database med SQL-forespørgsler, der kun læser data."
+    },
+    "economics": {
+      "name": "Håndbog i økonomi",
+      "description": "Ovnen er ledig i 24 timer. En tærte tager 4 timer og et brød tager 2. Vælg antallet af tærter. Hvor mange brød er der stadig tid til at bage?"
     }
   },
   "de": {
@@ -591,6 +631,10 @@
     "computer-science": {
       "name": "Informatik-Handbuch",
       "description": "Verfolge eine Python-Schleife Schritt für Schritt, vergleiche zwei Suchverfahren und erkunde eine Datenbank mit lesenden SQL-Abfragen."
+    },
+    "economics": {
+      "name": "Handbuch der Ökonomie",
+      "description": "Der Ofen steht 24 Stunden zur Verfügung. Ein Kuchen braucht 4 Stunden, ein Brot 2. Wähle die Anzahl der Kuchen. Für wie viele Brote reicht die Zeit noch?"
     }
   },
   "el": {
@@ -645,6 +689,10 @@
     "computer-science": {
       "name": "Εγχειρίδιο πληροφορικής",
       "description": "Παρακολούθησε έναν βρόχο Python βήμα βήμα, σύγκρινε δύο μεθόδους αναζήτησης και εξερεύνησε μια βάση δεδομένων με ερωτήματα SQL μόνο για ανάγνωση."
+    },
+    "economics": {
+      "name": "Εγχειρίδιο οικονομικών",
+      "description": "Ο φούρνος είναι διαθέσιμος για 24 ώρες. Μια πίτα χρειάζεται 4 ώρες και μια φραντζόλα ψωμί 2 ώρες. Διαλέξτε πόσες πίτες θα ψήσετε. Για πόσες φραντζόλες μένει χρόνος;"
     }
   },
   "es": {
@@ -699,6 +747,10 @@
     "computer-science": {
       "name": "Manual de informática",
       "description": "Sigue paso a paso un bucle de Python, compara dos métodos de búsqueda y explora una base de datos con consultas SQL de solo lectura."
+    },
+    "economics": {
+      "name": "Manual de economía",
+      "description": "El horno está disponible durante 24 horas. Una tarta tarda 4 horas y una barra de pan, 2. Elige cuántas tartas preparar. ¿Para cuántas barras queda tiempo?"
     }
   },
   "es-419": {
@@ -753,6 +805,10 @@
     "computer-science": {
       "name": "Manual de computación",
       "description": "Sigue un ciclo de Python paso a paso, compara dos métodos de búsqueda y explora una base de datos con consultas SQL de solo lectura."
+    },
+    "economics": {
+      "name": "Manual de economía",
+      "description": "El horno está disponible durante 24 horas. Una tarta tarda 4 horas y un pan, 2. Elige cuántas tartas preparar. ¿Para cuántos panes queda tiempo?"
     }
   },
   "fi": {
@@ -807,6 +863,10 @@
     "computer-science": {
       "name": "Tietojenkäsittelyn käsikirja",
       "description": "Seuraa Python-silmukan suoritusta, vertaa kahta hakumenetelmää ja tutki tietokantaa vain lukuun tarkoitetuilla SQL-kyselyillä."
+    },
+    "economics": {
+      "name": "Taloustieteen käsikirja",
+      "description": "Uuni on käytössä 24 tuntia. Piirakan paistaminen vie 4 tuntia ja leivän 2 tuntia. Valitse piirakoiden määrä. Kuinka monta leipää ehdit vielä paistaa?"
     }
   },
   "fr": {
@@ -861,6 +921,10 @@
     "computer-science": {
       "name": "Manuel d’informatique",
       "description": "Suivez une boucle Python pas à pas, comparez deux méthodes de recherche et explorez une base de données avec des requêtes SQL en lecture seule."
+    },
+    "economics": {
+      "name": "Manuel d’économie",
+      "description": "Le four est disponible pendant 24 heures. Il faut 4 heures pour cuire une tarte et 2 heures pour un pain. Choisissez le nombre de tartes. Combien de pains pouvez-vous encore cuire ?"
     }
   },
   "fr-CA": {
@@ -915,6 +979,10 @@
     "computer-science": {
       "name": "Manuel d’informatique",
       "description": "Suivez une boucle Python pas à pas, comparez deux méthodes de recherche et explorez une base de données avec des requêtes SQL en lecture seule."
+    },
+    "economics": {
+      "name": "Manuel d’économie",
+      "description": "Le four est disponible pendant 24 heures. Il faut 4 heures pour cuire une tarte et 2 heures pour un pain. Choisissez le nombre de tartes. Combien de pains pouvez-vous encore cuire ?"
     }
   },
   "gu": {
@@ -969,6 +1037,10 @@
     "computer-science": {
       "name": "કમ્પ્યુટર વિજ્ઞાન માર્ગદર્શિકા",
       "description": "Python લૂપ એક પછી એક પગલે જુઓ, શોધની બે પદ્ધતિઓ સરખાવો અને ફક્ત વાંચવા માટેની SQL ક્વેરી વડે ડેટાબેઝ તપાસો."
+    },
+    "economics": {
+      "name": "અર્થશાસ્ત્ર માર્ગદર્શિકા",
+      "description": "ઓવન 24 કલાક માટે ઉપલબ્ધ છે. એક પાઈ પકાવવામાં 4 કલાક અને એક બ્રેડ પકાવવામાં 2 કલાક લાગે છે. પાઈની સંખ્યા પસંદ કરો. બાકીના સમયમાં કેટલી બ્રેડ પકાવી શકાશે?"
     }
   },
   "he": {
@@ -1023,6 +1095,10 @@
     "computer-science": {
       "name": "מדריך למדעי המחשב",
       "description": "אפשר לעקוב שלב אחר שלב אחר לולאה ב־Python, להשוות בין שתי שיטות חיפוש ולחקור מסד נתונים בעזרת שאילתות SQL לקריאה בלבד."
+    },
+    "economics": {
+      "name": "המדריך לכלכלה",
+      "description": "התנור זמין למשך 24 שעות. אפיית פאי נמשכת 4 שעות ואפיית כיכר לחם נמשכת שעתיים. בחרו כמה עוגות פאי לאפות. לכמה כיכרות יישאר זמן?"
     }
   },
   "hi": {
@@ -1077,6 +1153,10 @@
     "computer-science": {
       "name": "कंप्यूटर विज्ञान मार्गदर्शिका",
       "description": "Python लूप को चरण दर चरण समझें, खोज के दो तरीकों की तुलना करें और केवल पढ़ने वाली SQL क्वेरी से डेटाबेस देखें।"
+    },
+    "economics": {
+      "name": "अर्थशास्त्र की पुस्तिका",
+      "description": "ओवन 24 घंटे उपलब्ध है। एक पाई बनाने में 4 घंटे और एक पावरोटी बनाने में 2 घंटे लगते हैं। पाई की संख्या चुनें। बचे समय में कितनी पावरोटियाँ बनेंगी?"
     }
   },
   "hr": {
@@ -1131,6 +1211,10 @@
     "computer-science": {
       "name": "Priručnik iz informatike",
       "description": "Pratite petlju u Pythonu korak po korak, usporedite dva načina pretraživanja i istražite bazu podataka SQL upitima samo za čitanje."
+    },
+    "economics": {
+      "name": "Priručnik iz ekonomije",
+      "description": "Pećnica je dostupna 24 sata. Za pitu trebaju 4 sata, a za štrucu kruha 2 sata. Odaberite broj pita. Za koliko štruca još ostaje vremena?"
     }
   },
   "hu": {
@@ -1185,6 +1269,10 @@
     "computer-science": {
       "name": "Informatikai kézikönyv",
       "description": "Kövesd végig egy Python-ciklus lépéseit, hasonlíts össze két keresési módszert, és vizsgálj meg egy adatbázist csak olvasható SQL-lekérdezésekkel."
+    },
+    "economics": {
+      "name": "Közgazdasági kézikönyv",
+      "description": "A sütő 24 órán át használható. Egy pite sütése 4 óra, egy kenyéré 2 óra. Válaszd ki, hány pitét sütsz. Hány kenyérre marad idő?"
     }
   },
   "id": {
@@ -1239,6 +1327,10 @@
     "computer-science": {
       "name": "Panduan Ilmu Komputer",
       "description": "Ikuti perulangan Python langkah demi langkah, bandingkan dua cara pencarian, dan jelajahi basis data dengan kueri SQL hanya baca."
+    },
+    "economics": {
+      "name": "Buku Saku Ekonomi",
+      "description": "Oven dapat digunakan selama 24 jam. Satu pai perlu 4 jam dan satu roti perlu 2 jam. Pilih jumlah pai. Berapa roti yang masih bisa dipanggang?"
     }
   },
   "it": {
@@ -1293,6 +1385,10 @@
     "computer-science": {
       "name": "Manuale di informatica",
       "description": "Segui un ciclo Python passo dopo passo, confronta due metodi di ricerca ed esplora un database con query SQL in sola lettura."
+    },
+    "economics": {
+      "name": "Manuale di economia",
+      "description": "Il forno è disponibile per 24 ore. Una torta richiede 4 ore e una pagnotta 2. Scegli quante torte cuocere. Per quante pagnotte resta tempo?"
     }
   },
   "ja": {
@@ -1347,6 +1443,10 @@
     "computer-science": {
       "name": "コンピュータ科学ハンドブック",
       "description": "Pythonのループを一行ずつ追い、2つの探索手法を比較。読み取り専用のSQLクエリでデータベースの中身を調べられます。"
+    },
+    "economics": {
+      "name": "経済学ハンドブック",
+      "description": "オーブンを使えるのは24時間です。パイ1個に4時間、パン1斤に2時間かかります。焼くパイの数を選ぶと、残りの時間でパンを何斤焼けるでしょうか。"
     }
   },
   "kn": {
@@ -1401,6 +1501,10 @@
     "computer-science": {
       "name": "ಗಣಕ ವಿಜ್ಞಾನ ಕೈಪಿಡಿ",
       "description": "Python ಲೂಪ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಹಂತ ಹಂತವಾಗಿ ನೋಡಿ, ಎರಡು ಹುಡುಕಾಟ ವಿಧಾನಗಳನ್ನು ಹೋಲಿಸಿ ಮತ್ತು ಓದಲು ಮಾತ್ರ ಬಳಸುವ SQL ಕ್ವೆರಿಗಳಿಂದ ಡೇಟಾಬೇಸ್ ಪರಿಶೀಲಿಸಿ."
+    },
+    "economics": {
+      "name": "ಅರ್ಥಶಾಸ್ತ್ರ ಕೈಪಿಡಿ",
+      "description": "ಒಲೆ 24 ಗಂಟೆ ಲಭ್ಯವಿದೆ. ಒಂದು ಪೈ ತಯಾರಿಸಲು 4 ಗಂಟೆ ಮತ್ತು ಒಂದು ಬ್ರೆಡ್ ತಯಾರಿಸಲು 2 ಗಂಟೆ ಬೇಕು. ಪೈಗಳ ಸಂಖ್ಯೆಯನ್ನು ಆರಿಸಿ. ಉಳಿದ ಸಮಯದಲ್ಲಿ ಎಷ್ಟು ಬ್ರೆಡ್ ತಯಾರಿಸಬಹುದು?"
     }
   },
   "ko": {
@@ -1455,6 +1559,10 @@
     "computer-science": {
       "name": "컴퓨터 과학 핸드북",
       "description": "Python 반복문을 단계별로 따라가고 두 가지 검색 방법을 비교해 보세요. 읽기 전용 SQL 쿼리로 데이터베이스도 살펴볼 수 있습니다."
+    },
+    "economics": {
+      "name": "경제학 핸드북",
+      "description": "오븐을 24시간 쓸 수 있습니다. 파이 한 개를 굽는 데 4시간, 식빵 한 덩이를 굽는 데 2시간이 걸립니다. 파이 수를 골라 보세요. 남은 시간에 식빵을 몇 덩이 구울 수 있을까요?"
     }
   },
   "ml": {
@@ -1509,6 +1617,10 @@
     "computer-science": {
       "name": "കമ്പ്യൂട്ടർ ശാസ്ത്ര ഗൈഡ്",
       "description": "Python ലൂപ്പ് ഘട്ടം ഘട്ടമായി പിന്തുടരുക, രണ്ട് തിരയൽ രീതികൾ താരതമ്യം ചെയ്യുക, വായിക്കാൻ മാത്രമുള്ള SQL ക്വറികൾ ഉപയോഗിച്ച് ഡാറ്റാബേസ് പരിശോധിക്കുക."
+    },
+    "economics": {
+      "name": "സാമ്പത്തികശാസ്ത്ര കൈപ്പുസ്തകം",
+      "description": "ഓവൻ 24 മണിക്കൂർ ഉപയോഗിക്കാം. ഒരു പൈ ചുടാൻ 4 മണിക്കൂറും ഒരു റൊട്ടി ചുടാൻ 2 മണിക്കൂറും വേണം. എത്ര പൈ ചുടണമെന്ന് തിരഞ്ഞെടുക്കുക. ബാക്കി സമയത്ത് എത്ര റൊട്ടി ചുടാം?"
     }
   },
   "mr": {
@@ -1563,6 +1675,10 @@
     "computer-science": {
       "name": "संगणकशास्त्र मार्गदर्शिका",
       "description": "Python लूपची अंमलबजावणी टप्प्याटप्प्याने पाहा, शोधाच्या दोन पद्धतींची तुलना करा आणि केवळ वाचनासाठी असलेल्या SQL क्वेरींनी डेटाबेस तपासा."
+    },
+    "economics": {
+      "name": "अर्थशास्त्र मार्गदर्शिका",
+      "description": "ओव्हन 24 तास उपलब्ध आहे. एक पाय भाजायला 4 तास आणि पावाची एक लादी भाजायला 2 तास लागतात. पायची संख्या निवडा. उरलेल्या वेळेत पावाच्या किती लाद्या भाजता येतील?"
     }
   },
   "ms": {
@@ -1617,6 +1733,10 @@
     "computer-science": {
       "name": "Panduan Sains Komputer",
       "description": "Ikuti gelung Python langkah demi langkah, bandingkan dua kaedah carian dan terokai pangkalan data dengan pertanyaan SQL baca sahaja."
+    },
+    "economics": {
+      "name": "Buku Panduan Ekonomi",
+      "description": "Ketuhar boleh digunakan selama 24 jam. Sebiji pai mengambil masa 4 jam dan sebuku roti mengambil masa 2 jam. Pilih bilangan pai. Berapa buku roti lagi yang sempat dibakar?"
     }
   },
   "nb": {
@@ -1671,6 +1791,10 @@
     "computer-science": {
       "name": "Håndbok i informatikk",
       "description": "Følg en Python-løkke trinn for trinn, sammenlign to søkemetoder og utforsk en database med SQL-spørringer som bare leser data."
+    },
+    "economics": {
+      "name": "Håndbok i økonomi",
+      "description": "Ovnen er ledig i 24 timer. En pai tar 4 timer og et brød tar 2. Velg hvor mange paier du vil bake. Hvor mange brød er det fortsatt tid til?"
     }
   },
   "nl": {
@@ -1725,6 +1849,10 @@
     "computer-science": {
       "name": "Handboek informatica",
       "description": "Volg een Python-lus stap voor stap, vergelijk twee zoekmethoden en verken een database met SQL-query’s die alleen gegevens lezen."
+    },
+    "economics": {
+      "name": "Handboek economie",
+      "description": "De oven is 24 uur beschikbaar. Een taart bakken kost 4 uur en een brood 2 uur. Kies het aantal taarten. Hoeveel broden passen nog in de resterende tijd?"
     }
   },
   "or": {
@@ -1779,6 +1907,10 @@
     "computer-science": {
       "name": "କମ୍ପ୍ୟୁଟର ବିଜ୍ଞାନ ହାତବହି",
       "description": "Python ଲୁପ୍‌ର ପ୍ରତିଟି ପଦକ୍ଷେପ ଦେଖନ୍ତୁ, ଦୁଇଟି ସନ୍ଧାନ ପଦ୍ଧତି ତୁଳନା କରନ୍ତୁ ଏବଂ କେବଳ ପଢ଼ିବା ପାଇଁ SQL କ୍ୱେରି ବ୍ୟବହାର କରି ଡାଟାବେସ୍ ଅନୁଧ୍ୟାନ କରନ୍ତୁ।"
+    },
+    "economics": {
+      "name": "ଅର୍ଥନୀତି ହସ୍ତପୁସ୍ତିକା",
+      "description": "ଓଭେନ୍ 24 ଘଣ୍ଟା ପାଇଁ ଉପଲବ୍ଧ। ଗୋଟିଏ ପାଇ ପାଇଁ 4 ଘଣ୍ଟା ଓ ଗୋଟିଏ ପାଉଁରୁଟି ପାଇଁ 2 ଘଣ୍ଟା ଲାଗେ। ପାଇ ସଂଖ୍ୟା ବାଛନ୍ତୁ। ବାକି ସମୟରେ କେତୋଟି ପାଉଁରୁଟି ତିଆରି କରିହେବ?"
     }
   },
   "pa": {
@@ -1833,6 +1965,10 @@
     "computer-science": {
       "name": "ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ ਗਾਈਡ",
       "description": "Python ਲੂਪ ਨੂੰ ਕਦਮ ਦਰ ਕਦਮ ਸਮਝੋ, ਖੋਜ ਦੇ ਦੋ ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਵਾਲੀਆਂ SQL ਕੁਐਰੀਆਂ ਨਾਲ ਡਾਟਾਬੇਸ ਦੀ ਪੜਚੋਲ ਕਰੋ।"
+    },
+    "economics": {
+      "name": "ਅਰਥਸ਼ਾਸਤਰ ਦੀ ਹੱਥਪੁਸਤਕ",
+      "description": "ਓਵਨ 24 ਘੰਟੇ ਲਈ ਉਪਲਬਧ ਹੈ। ਇੱਕ ਪਾਈ ਪਕਾਉਣ ਵਿੱਚ 4 ਘੰਟੇ ਅਤੇ ਇੱਕ ਬਰੈੱਡ ਪਕਾਉਣ ਵਿੱਚ 2 ਘੰਟੇ ਲੱਗਦੇ ਹਨ। ਪਾਈਆਂ ਦੀ ਗਿਣਤੀ ਚੁਣੋ। ਬਾਕੀ ਸਮੇਂ ਵਿੱਚ ਕਿੰਨੀਆਂ ਬਰੈੱਡਾਂ ਪੱਕ ਸਕਦੀਆਂ ਹਨ?"
     }
   },
   "pl": {
@@ -1887,6 +2023,10 @@
     "computer-science": {
       "name": "Podręcznik informatyki",
       "description": "Prześledź pętlę w Pythonie, porównaj dwie metody wyszukiwania i poznaj bazę danych za pomocą zapytań SQL tylko do odczytu."
+    },
+    "economics": {
+      "name": "Podręcznik ekonomii",
+      "description": "Piec jest dostępny przez 24 godziny. Upieczenie tarty zajmuje 4 godziny, a bochenka chleba 2 godziny. Wybierz liczbę tart. Na ile bochenków wystarczy pozostały czas?"
     }
   },
   "pt-BR": {
@@ -1941,6 +2081,10 @@
     "computer-science": {
       "name": "Manual de computação",
       "description": "Acompanhe um laço em Python, compare dois algoritmos de busca e explore um banco de dados com consultas SQL de somente leitura."
+    },
+    "economics": {
+      "name": "Manual de economia",
+      "description": "O forno está disponível por 24 horas. Uma torta leva 4 horas para assar e um pão leva 2. Escolha quantas tortas fazer. Quantos pães ainda dá para assar?"
     }
   },
   "pt-PT": {
@@ -1995,6 +2139,10 @@
     "computer-science": {
       "name": "Manual de informática",
       "description": "Acompanhe um ciclo em Python, compare dois algoritmos de pesquisa e explore uma base de dados com consultas SQL de leitura."
+    },
+    "economics": {
+      "name": "Manual de economia",
+      "description": "O forno está disponível durante 24 horas. Uma tarte demora 4 horas a cozer e um pão demora 2. Escolha o número de tartes. Quantos pães ainda pode cozer?"
     }
   },
   "ro": {
@@ -2049,6 +2197,10 @@
     "computer-science": {
       "name": "Ghid de informatică",
       "description": "Urmărește o buclă Python pas cu pas, compară două metode de căutare și explorează o bază de date cu interogări SQL doar pentru citire."
+    },
+    "economics": {
+      "name": "Ghid de economie",
+      "description": "Cuptorul este disponibil 24 de ore. O plăcintă se coace în 4 ore, iar o pâine în 2 ore. Alege numărul de plăcinte. Câte pâini mai poți coace?"
     }
   },
   "sk": {
@@ -2103,6 +2255,10 @@
     "computer-science": {
       "name": "Príručka informatiky",
       "description": "Sledujte cyklus v Pythone krok za krokom, porovnajte dva spôsoby vyhľadávania a preskúmajte databázu pomocou SQL dotazov iba na čítanie."
+    },
+    "economics": {
+      "name": "Príručka ekonómie",
+      "description": "Pec je k dispozícii 24 hodín. Koláč sa pečie 4 hodiny a bochník chleba 2 hodiny. Vyberte počet koláčov. Na koľko bochníkov ešte zostane čas?"
     }
   },
   "sl": {
@@ -2157,6 +2313,10 @@
     "computer-science": {
       "name": "Priročnik za računalništvo",
       "description": "Sledite zanki v Pythonu korak za korakom, primerjajte dva načina iskanja in raziščite podatkovno zbirko s poizvedbami SQL samo za branje."
+    },
+    "economics": {
+      "name": "Priročnik za ekonomijo",
+      "description": "Peč je na voljo 24 ur. Pita se peče 4 ure, hlebec kruha pa 2 uri. Izberite število pit. Za koliko hlebcev še ostane časa?"
     }
   },
   "sv": {
@@ -2211,6 +2371,10 @@
     "computer-science": {
       "name": "Handbok i datavetenskap",
       "description": "Följ en Python-loop steg för steg, jämför två sökmetoder och utforska en databas med SQL-frågor som bara läser data."
+    },
+    "economics": {
+      "name": "Handbok i ekonomi",
+      "description": "Ugnen är tillgänglig i 24 timmar. En paj tar 4 timmar och en limpa tar 2. Välj hur många pajer du vill baka. Hur många limpor hinner du också baka?"
     }
   },
   "ta": {
@@ -2265,6 +2429,10 @@
     "computer-science": {
       "name": "கணினி அறிவியல் கையேடு",
       "description": "Python சுழற்சியின் ஒவ்வொரு படியையும் பார்க்கவும். இரண்டு தேடல் முறைகளை ஒப்பிட்டு, படிக்க மட்டும் உதவும் SQL வினவல்களால் தரவுத்தளத்தை ஆராயவும்."
+    },
+    "economics": {
+      "name": "பொருளாதாரக் கையேடு",
+      "description": "அடுப்பை 24 மணி நேரம் பயன்படுத்தலாம். ஒரு பை வகைப் பலகாரம் சுட 4 மணி நேரமும் ஒரு ரொட்டி சுட 2 மணி நேரமும் தேவை. எத்தனை பைகள் சுடுவது என்று தேர்ந்தெடுங்கள். மீதமுள்ள நேரத்தில் எத்தனை ரொட்டிகள் சுடலாம்?"
     }
   },
   "te": {
@@ -2319,6 +2487,10 @@
     "computer-science": {
       "name": "కంప్యూటర్ సైన్స్ హ్యాండ్‌బుక్",
       "description": "Python లూప్ ఎలా పనిచేస్తుందో దశలవారీగా చూడండి. రెండు శోధన పద్ధతులను పోల్చి, చదవడానికి మాత్రమే ఉపయోగించే SQL క్వెరీలతో డేటాబేస్‌ను పరిశీలించండి."
+    },
+    "economics": {
+      "name": "అర్థశాస్త్ర కరదీపిక",
+      "description": "ఓవెన్‌ను 24 గంటలు వాడవచ్చు. ఒక పై వండటానికి 4 గంటలు, ఒక బ్రెడ్ వండటానికి 2 గంటలు పడుతుంది. ఎన్ని పైలు చేయాలో ఎంచుకోండి. మిగిలిన సమయంలో ఎన్ని బ్రెడ్లు చేయవచ్చు?"
     }
   },
   "th": {
@@ -2373,6 +2545,10 @@
     "computer-science": {
       "name": "คู่มือวิทยาการคอมพิวเตอร์",
       "description": "ติดตามการทำงานของลูป Python ทีละขั้น เปรียบเทียบวิธีค้นหาสองแบบ และสำรวจฐานข้อมูลด้วยคำสั่ง SQL แบบอ่านอย่างเดียว"
+    },
+    "economics": {
+      "name": "คู่มือเศรษฐศาสตร์",
+      "description": "เตาอบใช้งานได้ 24 ชั่วโมง พายหนึ่งชิ้นใช้เวลา 4 ชั่วโมง ขนมปังหนึ่งแถวใช้เวลา 2 ชั่วโมง ลองเลือกจำนวนพาย แล้วดูว่ายังอบขนมปังได้กี่แถว"
     }
   },
   "tr": {
@@ -2427,6 +2603,10 @@
     "computer-science": {
       "name": "Bilgisayar Bilimi El Kitabı",
       "description": "Bir Python döngüsünü adım adım izleyin, iki arama yöntemini karşılaştırın ve salt okunur SQL sorgularıyla bir veritabanını inceleyin."
+    },
+    "economics": {
+      "name": "Ekonomi El Kitabı",
+      "description": "Fırın 24 saat kullanılabilir. Bir turta 4 saatte, bir somun ekmek 2 saatte pişer. Turta sayısını seçin. Kalan sürede kaç somun pişirebilirsiniz?"
     }
   },
   "uk": {
@@ -2481,6 +2661,10 @@
     "computer-science": {
       "name": "Довідник з інформатики",
       "description": "Простежте виконання циклу в Python, порівняйте два способи пошуку та дослідіть базу даних за допомогою SQL-запитів на читання."
+    },
+    "economics": {
+      "name": "Довідник з економіки",
+      "description": "Піч доступна 24 години. На пиріг потрібно 4 години, а на хлібину — 2. Виберіть кількість пирогів. Скільки хлібин можна спекти за решту часу?"
     }
   },
   "ur": {
@@ -2535,6 +2719,10 @@
     "computer-science": {
       "name": "کمپیوٹر سائنس کی رہنما کتاب",
       "description": "Python لوپ کو قدم بہ قدم دیکھیں، تلاش کے دو طریقوں کا موازنہ کریں اور صرف پڑھنے والی SQL کوئریز سے ڈیٹابیس کا جائزہ لیں۔"
+    },
+    "economics": {
+      "name": "معاشیات کی رہنما کتاب",
+      "description": "اوون 24 گھنٹے دستیاب ہے۔ ایک پائی پکانے میں 4 گھنٹے اور ایک ڈبل روٹی پکانے میں 2 گھنٹے لگتے ہیں۔ پائی کی تعداد چنیں۔ باقی وقت میں کتنی ڈبل روٹیاں پک سکتی ہیں؟"
     }
   },
   "vi": {
@@ -2589,6 +2777,10 @@
     "computer-science": {
       "name": "Cẩm nang khoa học máy tính",
       "description": "Theo dõi từng bước của vòng lặp Python, so sánh hai cách tìm kiếm và khám phá cơ sở dữ liệu bằng truy vấn SQL chỉ đọc."
+    },
+    "economics": {
+      "name": "Sổ tay kinh tế học",
+      "description": "Lò nướng có thể hoạt động trong 24 giờ. Một chiếc bánh pie cần 4 giờ, một ổ bánh mì cần 2 giờ. Hãy chọn số bánh pie. Thời gian còn lại đủ nướng bao nhiêu ổ bánh mì?"
     }
   },
   "zh-Hans": {
@@ -2643,6 +2835,10 @@
     "computer-science": {
       "name": "计算机科学手册",
       "description": "逐步跟踪 Python 循环，比较两种查找算法，再用只读 SQL 查询探索数据库。"
+    },
+    "economics": {
+      "name": "经济学手册",
+      "description": "烤箱可以使用24小时。烤一个派需要4小时，烤一条面包需要2小时。选择要烤的派的数量，看看剩下的时间还能烤多少条面包。"
     }
   },
   "zh-Hant": {
@@ -2697,6 +2893,10 @@
     "computer-science": {
       "name": "電腦科學手冊",
       "description": "逐步追蹤 Python 迴圈的執行過程，比較兩種搜尋方法，再用唯讀的 SQL 查詢探索資料庫。"
+    },
+    "economics": {
+      "name": "經濟學手冊",
+      "description": "烤箱可以使用24小時。烤一個派需要4小時，烤一條麵包需要2小時。選擇要烤幾個派，看看剩下的時間還能烤幾條麵包。"
     }
   }
 }

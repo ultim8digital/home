@@ -27,6 +27,8 @@
   <link rel="stylesheet" href="@@asset_prefix@@assets/site.css?v=@@site_css_version@@">
   <link rel="stylesheet" href="@@asset_prefix@@assets/motion.css?v=@@motion_css_version@@">
   <link rel="stylesheet" href="@@asset_prefix@@assets/locales.css?v=@@locale_css_version@@">
+  <link rel="stylesheet" href="@@asset_prefix@@assets/learning.css?v=@@learning_css_version@@">
+  <script src="@@asset_prefix@@assets/learning.js?v=@@learning_js_version@@" defer></script>
   <script src="@@asset_prefix@@assets/motion.js?v=@@motion_js_version@@" defer></script>
   <script src="@@asset_prefix@@assets/locales.js?v=@@locale_js_version@@" defer></script>
   <script type="application/ld+json">@@structured_data@@</script>
@@ -65,7 +67,10 @@
           <a class="button button-primary" href="#apps">@@hero_cta@@ <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#discover">@@hero_secondary@@ <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hero-note">@@hero_note@@</p>
+        <a class="learn-jump" href="#learn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1ZM12 6v14"/></svg>
+          @@exercise_label@@ <span aria-hidden="true">↓</span>
+        </a>
       </div>
 
       <div class="hero-art">
@@ -81,13 +86,13 @@
           <span>ULTIMATE<span>DIGITAL</span></span>
         </div>
         <img class="orbit-icon orbit-1" src="@@asset_prefix@@assets/icons/unlocky.jpg" width="100" height="100" alt="" fetchpriority="high">
-        <img class="orbit-icon orbit-2" src="@@asset_prefix@@assets/icons/periodic-table.jpg" width="100" height="100" alt="">
-        <img class="orbit-icon orbit-3" src="@@asset_prefix@@assets/icons/geography.jpg" width="100" height="100" alt="">
-        <img class="orbit-icon orbit-4" src="@@asset_prefix@@assets/icons/biology.jpg" width="100" height="100" alt="">
+        <a class="orbit-icon orbit-2" href="#try-periodic-table" aria-label="@@sample_periodic_table@@"><img src="@@asset_prefix@@assets/icons/periodic-table.jpg" width="100" height="100" alt=""></a>
+        <a class="orbit-icon orbit-3" href="#try-geography" aria-label="@@sample_geography@@"><img src="@@asset_prefix@@assets/icons/geography.jpg" width="100" height="100" alt=""></a>
+        <a class="orbit-icon orbit-4" href="#try-biology" aria-label="@@sample_biology@@"><img src="@@asset_prefix@@assets/icons/biology.jpg" width="100" height="100" alt=""></a>
         <img class="orbit-icon orbit-5" src="@@asset_prefix@@assets/icons/im-bored.jpg" width="100" height="100" alt="">
-        <img class="orbit-icon orbit-6" src="@@asset_prefix@@assets/icons/geometry.jpg" width="100" height="100" alt="">
+        <a class="orbit-icon orbit-6" href="#try-geometry" aria-label="@@sample_geometry@@"><img src="@@asset_prefix@@assets/icons/geometry.jpg" width="100" height="100" alt=""></a>
         <img class="orbit-icon orbit-7" src="@@asset_prefix@@assets/icons/heartwood.jpg" width="100" height="100" alt="">
-        <img class="orbit-icon orbit-8" src="@@asset_prefix@@assets/icons/anypractice.jpg" width="100" height="100" alt="">
+        <a class="orbit-icon orbit-8" href="#try-anypractice" aria-label="@@sample_anypractice@@"><img src="@@asset_prefix@@assets/icons/anypractice.jpg" width="100" height="100" alt=""></a>
         @@practice_orbit@@
       </div>
     </section>

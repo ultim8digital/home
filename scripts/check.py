@@ -7,7 +7,8 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, unquote
+from urllib.parse import urljoin, urlsplit, unquote, parse_qs
+from learning import CATALOG, store_link, STUDY
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://ultim8digital.github.io/home/"
@@ -102,6 +103,11 @@ def check_anypractice(locales):
             assert len(store_links) == (1 if kind == "index" else 0), (code, kind, "Have2Know download link")
             if kind == "index":
                 assert schema["@type"] == "SoftwareApplication"
+                assert schema["downloadUrl"] == "https://apps.apple.com/app/id" + STUDY
+                assert page.find("meta", name="apple-itunes-app", content="app-id=" + STUDY)
+                assert page.find("a", href=store_link(STUDY, "StudyTour"))
+                assert page.find("section", id="practice") and page.find("details", id="solution-study")
+                assert CATALOG[code]["study"]["question"] in ''.join(page.text)
                 assert schema["operatingSystem"] == "iOS 26, iPadOS 26"
                 screen_images = [a for a in page.find("img") if "data-screen-language" in a]
                 assert len(screen_images) == 5
@@ -150,13 +156,46 @@ def check():
         cards = [a for a in page.find("a") if a.get("class") == "app-card"]
         assert {a["href"] for a in cards} == {
             app.get("website", f'https://ultim8digital.github.io/{app["id"]}/') + locale["path"]
-            for app in apps
+            + ("index.html" if app["id"] == "anypractice" else "") for app in apps
         }
         assert [a["data-app-id"] for a in cards] == [app["id"] for app in apps]
         assert len(cards) == len(app_ids)
         assert f'<span class="small-count">{len(apps)}</span>' in raw
-        assert page.find("a", **{"data-app-id": "anypractice"})[0]["href"] == APP_BASE + locale["path"]
-        assert page.find("img", **{"class": "orbit-icon orbit-8"})
+        assert page.find("a", **{"data-app-id": "anypractice"})[0]["href"] == APP_BASE + locale["path"] + "index.html"
+        assert page.find("a", **{"class": "orbit-icon orbit-8", "href": "#try-anypractice"})
+        assert page.find("a", href="#learn")
+        samples = CATALOG[locale["code"]]["cards"]
+        assert list(samples) == [a["id"] for a in apps if a["category"] == "learning"]
+        links = [a for a in page.find("a") if urlsplit(a.get("href","")).netloc == "apps.apple.com"]
+        released = {a["id"]: a["storeId"] for a in apps if a.get("storeId")}
+        assert len(links) == len(released) == 7
+        assert len(set(released.values())) == len(released)
+        assert set(samples) - set(released) == {"economics","computer-science"}
+        assert "�" not in raw
+        for key, sample in samples.items():
+            assert page.find("article", id="try-" + key)
+            target, = page.find("a", **{"data-practice-url": key})
+            info, = page.find("a", **{"data-app-id": key})
+            assert target["href"] == info["href"] + sample["path"]
+            assert sample["question"] in ''.join(page.text)
+            assert page.find("details", id="solution-" + key)
+            if key == "economics":
+                assert page.find("input", id="pies", type="range", min="0", max="6")
+            else:
+                assert sample["answer"] and all(sample["choices"])
+            if key in released:
+                store, = page.find("a", **{"data-store":key})
+                assert store["href"] == store_link(released[key], "HomeCatalog")
+                assert store["data-practised"] == store_link(released[key], "HomePractice")
+                assert sample["name"] in store["aria-label"]
+                assert parse_qs(urlsplit(store["href"]).query)["pt"] == ["129444097"]
+            else:
+                assert not page.find("a", **{"data-store":key})
+        org, group = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',raw,re.S)[1])
+        assert org["@type"] == "Organization" and group["@type"] == "ItemList"
+        assert group["numberOfItems"] == len(samples)
+        assert [item["url"] for item in group["itemListElement"]] == [a["href"] for a in page.find("a") if "data-practice-url" in a]
+        assert [item["name"] for item in group["itemListElement"]] == [sample["name"] for sample in samples.values()]
         if "computer-science" in app_ids:
             practice_url = BASE + "computer-science/" + locale["path"] + "#practice"
             orbit_link, = page.find("a", **{"class": "orbit-icon orbit-9"})
@@ -165,6 +204,9 @@ def check():
             assert exercise_link["href"] == practice_url + "-v-stack"
         chapters = [a for a in page.find("article") if a.get("class") == "story-chapter"]
         assert len(chapters) == 3
+        image_key = json.loads((ROOT / "src/chemistry-previews.json").read_text())[locale["code"]]
+        assert len(page.find("img", src=("../" if locale["path"] else "") + image_key)) == 2
+        assert page.find("a", href="#try-periodic-table", **{"class": "chapter-link try-chapter"})
         assert len(page.find("button")) == 1, "Catalog must have no filtering controls"
         assert page.find("a", **{"class": "contact-email"})[0]["dir"] == "ltr"
         assert page.find("meta", **{"property": "og:locale"})[0]["content"] == locale["og_locale"]
@@ -207,16 +249,44 @@ def check():
     child_sitemap = ET.parse(ROOT / "docs/computer-science/sitemap.xml")
     assert {el.text for el in child_sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")} == set(computer_science)
     sitemap = ET.parse(ROOT / "docs/sitemap.xml").getroot()
-    assert len(sitemap) == len(locales) * 7
+    economics = {}
+    eco_base = BASE + "economics/"
+    for part in ["", "lessons/opportunity-cost/", "privacy/", "support/"]:
+        variants = {}
+        group_urls = []
+        for locale in locales:
+            p = ROOT / "docs/economics" / locale["path"] / part / "index.html"
+            doc = Page()
+            doc.feed(p.read_text())
+            url = eco_base + locale["path"] + part
+            group_urls.append(url)
+            assert doc.find("link", rel="canonical", href=url)
+            assert not any(urlsplit(a["href"]).hostname == "apps.apple.com" for a in doc.find("a"))
+            variants[doc.find("html")[0]["lang"]] = url
+            if not part:
+                assert doc.find("p", **{"class":"availability"})
+                assert doc.find("a", href=url+"lessons/opportunity-cost/")
+                assert CATALOG[locale["code"]]["cards"]["economics"]["topic"] in doc.find("meta", name="description")[0]["content"]
+            if part.startswith("lessons"):
+                assert doc.find("input", id="pies", min="0", max="6")
+            check_references(doc, p, url)
+        variants["x-default"] = eco_base + part
+        assert len(variants) == len(locales) + 1
+        for url in group_urls:
+            economics[url] = variants
+    assert set(economics) == {el.text for el in ET.parse(ROOT / "docs/economics/sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+    assert len(sitemap) == len(locales) * 11
     locations = [e.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text for e in sitemap]
     assert len(locations) == len(set(locations))
-    assert set(locations) == set(expected.values()) | set(computer_science) | {v for group in app_expected.values() for v in group.values()}
+    assert set(locations) == set(expected.values()) | set(computer_science) | set(economics) | {v for group in app_expected.values() for v in group.values()}
     for entry in sitemap:
         location = entry.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text
         alternate_expected = app_expected[location.rsplit("/", 1)[-1].removesuffix(".html")] if location.startswith(APP_BASE) else computer_science.get(location, expected)
+        if location in economics:
+            alternate_expected = economics[location]
         links = entry.findall("{http://www.w3.org/1999/xhtml}link")
         assert {l.attrib["hreflang"]: l.attrib["href"] for l in links} == alternate_expected
-    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} AnyPractice pages, {len(computer_science)} Computer Science pages, privacy facts, local assets, RTL, language navigation and {len(sitemap)} sitemap entries')
+    print(f'PASS: {len(locales)} Home locales, {len(locales) * len(app_ids)} app links, {len(locales) * 3} Have2Know pages, {len(computer_science)} Computer Science pages, {len(economics)} Economics pages, practice, store routes, privacy, assets, RTL, languages and {len(sitemap)} sitemap entries')
 
 
 if __name__ == "__main__":

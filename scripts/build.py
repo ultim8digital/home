@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 from localization import load_copy
 from anypractice import build_anypractice
+import learning
 from computer_science import build_computer_science
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,8 +26,27 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     cards = []
     practice_orbit = ""
     language = locale["code"]
+    samples = learning.CATALOG[language]
+    download = json.loads((SOURCE / "anypractice/downloads.json").read_text())[language]["label"]
+    introduced = False
     for app in apps:
         website = app.get("website", "https://ultim8digital.github.io/{}/".format(app["id"])) + locale["path"]
+        if app["category"] == "learning":
+            if not introduced:
+                cards.append('<div class="learn-intro" id="learn">'
+                             f'<p class="eyebrow">{escape(tags["anypractice"])}</p>'
+                             f'<h2>{escape(samples["intro"])}</h2></div>')
+                introduced = True
+            if app["id"] == "anypractice":
+                website += "index.html"
+            cards.append(learning.card(app, locale, prefix, copy, website, tags[app["id"]], download))
+            if app["id"] == "computer-science":
+                label = escape(samples["cards"][app["id"]]["name"] + " — " + practice["practice"])
+                practice_orbit = (
+                    f'<a class="orbit-icon orbit-9" href="{escape(website)}#practice" aria-label="{label}">'
+                    f'<img src="{prefix}assets/icons/computer-science.jpg" width="100" height="100" alt=""></a>'
+                )
+            continue
         content = ({key: app[key][language] for key in ["name", "description"]}
                    if language in ["en", "ru"] else localized[language][app["id"]])
         name = escape(content["name"])
@@ -54,21 +74,6 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
                 visit=escape(copy["visit"]),
             )
         )
-        if app["id"] == "computer-science":
-            practice_url = escape(website + "#practice")
-            exercise_url = escape(website + "#practice-v-stack")
-            question = escape(practice["question"])
-            section = escape(practice["practice"])
-            practice_orbit = (
-                f'<a class="orbit-icon orbit-9" href="{practice_url}" aria-label="{name} — {section}">'
-                f'<img src="{prefix}assets/icons/{escape(app.get("icon", app["id"]))}.jpg" '
-                'width="100" height="100" alt=""></a>'
-            )
-            card = (
-                f'<article class="card-with-practice">{card}'
-                f'<a class="practice-link" href="{exercise_url}">'
-                f'<span>{question}</span><span aria-hidden="true">↗</span></a></article>'
-            )
         cards.append(card)
     return "\n".join(cards), practice_orbit
 
@@ -76,18 +81,27 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
 def make_story(locale, prefix, copy):
     chapters, scenes = [], []
     language = locale["code"]
-    # Product screens are unmodified source assets. Other editions reuse English
-    # screens, while the surrounding story and links use the selected language.
+    # Chemistry uses the original image published in each language's gallery.
+    previews = json.loads((SOURCE / "chemistry-previews.json").read_text(encoding="utf-8"))
     preview_language = "ru" if language == "ru" else "en"
     for index, (topic, app) in enumerate([
         ("learn", "periodic-table"),
         ("move", "unlocky"),
         ("play", "im-bored"),
     ]):
-        images = list((SOURCE / "assets" / "story").glob(topic + "-" + preview_language + ".*"))
-        if len(images) != 1:
-            raise ValueError("Expected one product preview for " + topic + " / " + language)
-        image = escape(prefix + "assets/story/" + images[0].name)
+        exercise = ""
+        if topic == "learn":
+            path = SOURCE / previews[language]
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()[:16] != path.stem:
+                raise ValueError("Chemistry preview not found or changed: " + language)
+            image = escape(prefix + previews[language])
+            label = escape(learning.CATALOG[language]["intro"])
+            exercise = f' <a class="chapter-link try-chapter" href="#try-periodic-table">{label} <span aria-hidden="true">↓</span></a>'
+        else:
+            images = list((SOURCE / "assets" / "story").glob(topic + "-" + preview_language + ".*"))
+            if len(images) != 1:
+                raise ValueError("Expected one product preview for " + topic + " / " + language)
+            image = escape(prefix + "assets/story/" + images[0].name)
         url = "https://ultim8digital.github.io/{}/{}".format(app, locale["path"])
         field = lambda suffix: escape(copy["story_" + topic + "_" + suffix]).replace("\n", "<br>")
         device = '<div class="story-device"><img src="{}" width="600" height="1300" alt="{}" loading="lazy" decoding="async"></div>'
@@ -95,11 +109,11 @@ def make_story(locale, prefix, copy):
             '<article class="story-chapter" data-chapter="{index}" data-reveal>'
             '<div class="chapter-copy"><p class="chapter-label">{label}</p>'
             '<h3>{title}</h3><p class="chapter-description">{description}</p>'
-            '<a class="chapter-link" href="{url}">{link} <span aria-hidden="true">↗</span></a></div>'
+            '<a class="chapter-link" href="{url}">{link} <span aria-hidden="true">↗</span></a>{exercise}</div>'
             '<figure class="chapter-preview">{device}</figure></article>'.format(
                 index=index, label=field("label"), title=field("title"),
                 description=field("description"), url=escape(url), link=field("link"),
-                device=device.format(image, field("alt")),
+                device=device.format(image, field("alt")), exercise=exercise,
             )
         )
         scenes.append(
@@ -152,7 +166,10 @@ def build():
         if not re.fullmatch(r"#[a-fA-F0-9]{6}", app["color"]):
             raise ValueError("App colors must be hexadecimal colors")
         icon = app.get("icon", app["id"])
-        if not re.fullmatch(r"[a-z0-9-]+", icon) or not (SOURCE / "assets" / "icons" / (icon + ".jpg")).is_file():
+        if app.get("image") == "economics/icon.png" and app["id"] == "economics":
+            if not (SOURCE / app["image"]).is_file():
+                raise ValueError("Economics icon is missing")
+        elif not re.fullmatch(r"[a-z0-9-]+", icon) or not (SOURCE / "assets" / "icons" / (icon + ".jpg")).is_file():
             raise ValueError("Missing icon for " + app["id"])
 
     for key in ["code", "path", "hreflang"]:
@@ -201,6 +218,8 @@ def build():
             "email": "ultim8digital@gmail.com",
             "sameAs": ["https://github.com/ultim8digital"],
         }
+        samples = learning.CATALOG[language]
+        structured_data = [structured_data, learning.collection_schema(locale)]
         chapters, scenes = make_story(locale, prefix, copy)
         cards, practice_orbit = make_cards(listed, locale, prefix, copy, localized, tags, practice_copy[language])
         values.update({
@@ -215,6 +234,11 @@ def build():
             "og_locale": locale["og_locale"],
             "app_count": str(len(listed)),
             "app_cards": cards,
+            "exercise_label": escape(samples["intro"]),
+            "learning_css_version": hashlib.sha256((SOURCE / "assets/learning.css").read_bytes()).hexdigest()[:10],
+            "learning_js_version": hashlib.sha256((SOURCE / "assets/learning.js").read_bytes()).hexdigest()[:10],
+            **{"sample_" + key.replace("-", "_"): escape(info["name"] + " — " + info["topic"])
+               for key, info in samples["cards"].items()},
             "practice_orbit": practice_orbit,
             "story_chapters": chapters,
             "story_scenes": scenes,
@@ -252,6 +276,18 @@ def build():
     section = BASE_URL + "computer-science/"
     for suffix in ["", "support/", "privacy/"]:
         alternates = make_alternates(locales, xml=True, base=section, suffix=suffix)
+        for locale in locales:
+            url = section + locale["path"] + suffix
+            sitemap += "  <url><loc>" + url + "</loc>" + alternates + "</url>\n"
+    # Economics uses full regional language codes in its existing HTML.
+    section = BASE_URL + "economics/"
+    editions = []
+    for locale in locales:
+        page = (SOURCE / "economics" / locale["path"] / "index.html").read_text(encoding="utf-8")
+        code = re.search(r'<html lang="([A-Za-z-]+)"', page)[1]
+        editions.append(dict(locale, hreflang=code))
+    for suffix in ["", "lessons/opportunity-cost/", "support/", "privacy/"]:
+        alternates = make_alternates(editions, xml=True, base=section, suffix=suffix)
         for locale in locales:
             url = section + locale["path"] + suffix
             sitemap += "  <url><loc>" + url + "</loc>" + alternates + "</url>\n"
