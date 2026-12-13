@@ -106,7 +106,6 @@
 @keyframes studio-turn { from { rotate: -17deg; scale: .92; } to { rotate: 22deg; scale: 1.03; } }
 @keyframes contact-turn { from { rotate: -12deg; } to { rotate: 35deg; } }
 
-@view-transition { navigation: auto; }
 ::view-transition-old(root) { animation-duration: .22s; }
 ::view-transition-new(root) { animation-duration: .32s; }
 html:not(.motion-enabled)::view-transition-group(*), html:not(.motion-enabled)::view-transition-old(*), html:not(.motion-enabled)::view-transition-new(*) { animation: none; }

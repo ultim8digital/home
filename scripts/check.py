@@ -108,6 +108,10 @@ def check_anypractice(locales):
                 assert page.find("a", href=store_link(STUDY, "StudyTour"))
                 assert page.find("section", id="practice") and page.find("details", id="solution-study")
                 assert CATALOG[code]["study"]["question"] in ''.join(page.text)
+                notice = CATALOG[code]["cards"]["anypractice"].get("marketNote")
+                if notice:
+                    assert raw.count(notice) == 2 and web[code]["launch"] not in raw
+                    assert page.find("a", **{"aria-describedby": "market-note", "data-store": "anypractice"})
                 assert schema["operatingSystem"] == "iOS 26, iPadOS 26"
                 screen_images = [a for a in page.find("img") if "data-screen-language" in a]
                 assert len(screen_images) == 5
@@ -188,6 +192,10 @@ def check():
                 assert store["href"] == store_link(released[key], "HomeCatalog")
                 assert store["data-practised"] == store_link(released[key], "HomePractice")
                 assert sample["name"] in store["aria-label"]
+                expected_note = key == "anypractice" and locale["code"] in ("zh-Hans", "zh-Hant")
+                assert bool(sample.get("marketNote")) == expected_note
+                if expected_note:
+                    assert store["aria-describedby"] == "market-note" and raw.count(sample["marketNote"]) == 1
                 assert parse_qs(urlsplit(store["href"]).query)["pt"] == ["129444097"]
             else:
                 assert not page.find("a", **{"data-store":key})

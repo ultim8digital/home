@@ -105,7 +105,7 @@ def landing(asset, native, web, catalog, screen_language, download, code):
 </main>'''.format(
         kicker=esc(label["A LITTLE PRACTICE, EVERY DAY"]), title=esc(web["hero_title"]), intro=esc(catalog["description"]),
         asset=asset, badge=esc(download["badge"]), download_label=esc(download["label"]),
-        cta=esc(web["hero_action"]), support=esc(label["Support"]), launch=esc(web["launch"]),
+        cta=esc(web["hero_action"]), support=esc(label["Support"]), launch=esc(learning.CATALOG[code]["cards"]["anypractice"].get("marketNote", web["launch"])),
         screen_note=esc(web["screen_note"]), screen_language=screen_language,
         main_phone=phone(asset, screen_language, "lesson", label["Lesson"], "ap-phone-main", False),
         side_phone=phone(asset, screen_language, "practice", label["Practice"], "ap-phone-side", False),

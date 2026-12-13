@@ -56,11 +56,14 @@ def exercise(key, labels, data):
     )
 
 
-def store_action(key, apple_id, name, download, source="HomeCatalog"):
+def store_action(key, apple_id, name, download, source="HomeCatalog", note=None):
     initial = escape(store_link(apple_id, source))
     alternate = ' data-practised="' + escape(store_link(apple_id, "HomePractice")) + '"' if source == "HomeCatalog" else ""
+    message = (f'<small id="market-note" style="display:block;margin:0 20px 12px;line-height:1.5">'
+               f'{escape(note)}</small>') if note else ""
+    reference = ' aria-describedby="market-note"' if note else ""
     return (
-        f'<a href="{initial}" class="try-store" data-store="{key}"{alternate} '
+        f'{message}<a href="{initial}" class="try-store" data-store="{key}"{alternate}{reference} '
         f'aria-label="{escape(download)} — {escape(name)}" dir="ltr">'
         '<span lang="en">App Store</span><span aria-hidden="true">↗</span></a>'
     )
@@ -75,7 +78,7 @@ def card(app, locale, prefix, copy, website, tag, download):
     icon = prefix + (app.get("image") or f"assets/icons/{key}.jpg")
     subject = escape(website + sample["path"])
     released = app.get("storeId")
-    store = store_action(key, released, sample["name"], download) if released else ""
+    store = store_action(key, released, sample["name"], download, note=sample.get("marketNote")) if released else ""
     visit = escape(copy["visit_label"])
     link_class = "practice-link" if key == "computer-science" else "try-link"
     return (
@@ -101,7 +104,7 @@ def study_example(code, download):
         '<div class="try-card" data-sample="study">'
         f'<h2 id="study-title">{escape(sample["topic"])}</h2>'
         f'{exercise("study", labels, sample)}'
-        f'{store_action("anypractice", STUDY, "Have2Know", download, "StudyTour")}'
+        f'{store_action("anypractice", STUDY, "Have2Know", download, "StudyTour", labels["cards"]["anypractice"].get("marketNote"))}'
         '</div></section>'
     )
 
