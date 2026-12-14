@@ -135,6 +135,17 @@ def check_anypractice(locales):
     return expected
 
 
+def check_headings(path):
+    """Check separately displayed title lines, including the three Home slogans."""
+    source = path.read_text(encoding="utf-8")
+    blocks = re.findall(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", source, re.S)
+    blocks += re.findall(r'<div class="container strip-inner">(.*?)</div>', source, re.S)
+    for block in blocks:
+        for line in re.split(r"<br\s*/?>|</?span\b[^>]*>", block):
+            visible = re.sub(r"<[^>]*>", "", line).rstrip()
+            assert not re.search(r"(?<!\.)[.。．।۔｡]$", visible), (path, visible)
+
+
 def check():
     locales = json.loads((ROOT / "src/locales.json").read_text())
     apps = json.loads((ROOT / "src/apps.json").read_text())
@@ -222,6 +233,8 @@ def check():
         if locale.get("copy", locale["code"]) != "en":
             for english in ["Skip to content", "Find your next app", "Pause animations", "Back to top"]:
                 assert english not in raw, (locale["code"], "untranslated", english)
+    for path in (ROOT / "docs").rglob("index.html"):
+        check_headings(path)
     app_expected = check_anypractice(locales)
     cs_base = BASE + "computer-science/"
     cs_store = json.loads((ROOT / "src/computer-science-store.json").read_text())

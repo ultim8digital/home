@@ -7,7 +7,7 @@ import re
 import shutil
 from pathlib import Path
 
-from localization import load_copy
+from localization import heading_text, load_copy
 import learning
 
 BASE = "https://ultim8digital.github.io/home/anypractice/"
@@ -28,6 +28,10 @@ FIELDS = {
 
 def esc(text):
     return html.escape(str(text), quote=True)
+
+
+def slogan(value):
+    return esc(heading_text(value, phrases=True)).replace("\n", " <br>")
 
 
 def version(path):
@@ -103,16 +107,16 @@ def landing(asset, native, web, catalog, screen_language, download, code):
   </section>
   <section class="ap-bottom"><div class="ap-wrap ap-bottom-inner"><h2>{contact_title}</h2><a class="ap-button" href="support.html">{support} <span aria-hidden="true">↗</span></a></div></section>
 </main>'''.format(
-        kicker=esc(label["A LITTLE PRACTICE, EVERY DAY"]), title=esc(web["hero_title"]), intro=esc(catalog["description"]),
+        kicker=esc(label["A LITTLE PRACTICE, EVERY DAY"]), title=esc(heading_text(web["hero_title"])), intro=esc(catalog["description"]),
         asset=asset, badge=esc(download["badge"]), download_label=esc(download["label"]),
         cta=esc(web["hero_action"]), support=esc(label["Support"]), launch=esc(learning.CATALOG[code]["cards"]["anypractice"].get("marketNote", web["launch"])),
         screen_note=esc(web["screen_note"]), screen_language=screen_language,
         main_phone=phone(asset, screen_language, "lesson", label["Lesson"], "ap-phone-main", False),
         side_phone=phone(asset, screen_language, "practice", label["Practice"], "ap-phone-side", False),
         book=book, sheet=sheet, check=check, lesson=esc(label["Lesson"]), cheat=esc(label["Cheat sheet"]), practice=esc(label["Practice"]),
-        features_title=esc(web["features_title"]), features="".join(features),
+        features_title=slogan(web["features_title"]), features="".join(features),
         sample=learning.study_example(code, download["label"]), try_label=esc(learning.CATALOG[code]["intro"]),
-        choice_title=esc(web["choice_title"]),
+        choice_title=slogan(web["choice_title"]),
         privacy_summary=esc(native["privacy"][1]["text"]), privacy=esc(label["Privacy policy"]), providers=esc(label["AI generation"]),
         connections=esc(web["connections"]), pro_label=esc(web["pro_label"]), pro_value=esc(web["pro_value"]), limits=esc(web["pro_limits"]), price=esc(web["pro_price"]), countries=COUNTRIES,
         contact_title=esc(label["Contact support"]))

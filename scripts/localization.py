@@ -1,6 +1,7 @@
 """Validated locale copy groups. Regional editions share an explicit base translation."""
 
 import json
+import re
 
 GROUPS = {
     "navigation": ["skip", "nav_apps", "nav_studio", "nav_contact", "language_label"],
@@ -16,6 +17,14 @@ GROUPS = {
     "contact": ["contact_title", "contact_description", "contact_email", "github", "back_to_top", "footer_note"],
     "screenshot": ["screenshot_label"],
 }
+
+
+def heading_text(value, *, phrases=False):
+    """Keep punctuation in prose, questions, decimal values and ellipses."""
+    if phrases:
+        # The short slogans have separate clauses even in languages without word spaces.
+        value = re.sub(r"(?<!\.)(?:[.।۔](?= )|。) *(?=\S)", "\n", value)
+    return re.sub(r"(?<!\.)[.。．।۔｡](?=[ \t]*$)", "", value, flags=re.MULTILINE)
 
 
 def load_copy(source, locale, apps):
@@ -58,4 +67,7 @@ def load_copy(source, locale, apps):
             copy["strip_" + str(index)] = copy["story_" + topic + "_title"].replace("\n", " ")
     # The social image is the studio's English wordmark, not translated artwork.
     copy["social_alt"] = "Ultimate Digital"
+    for key in copy:
+        if key.startswith(("hero_line_", "strip_")) or key.endswith("_title"):
+            copy[key] = heading_text(copy[key])
     return copy, tags
