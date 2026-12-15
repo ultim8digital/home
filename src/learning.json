@@ -93,7 +93,7 @@
         ],
         "correct": 1,
         "name": "Algebra Handbook",
-        "subtitle": "Rules, graphs, solver, drills"
+        "subtitle": "Graphs and step-by-step math"
       },
       "geography": {
         "topic": "Comparing trail gradients",
@@ -212,7 +212,7 @@
         ],
         "correct": 0,
         "name": "Biology Handbook: Study Guide",
-        "subtitle": "Cells, genetics and flashcards"
+        "subtitle": "Cell models and genetics"
       },
       "geometry": {
         "topic": "Area of a circle, sector and segment",
@@ -241,7 +241,7 @@
         ],
         "correct": 1,
         "name": "Algebra Handbook",
-        "subtitle": "Maths formulas & step solver"
+        "subtitle": "Graphs and step-by-step maths"
       },
       "geography": {
         "topic": "Comparing trail gradients",
@@ -360,7 +360,7 @@
         ],
         "correct": 0,
         "name": "Biology Handbook: Study Guide",
-        "subtitle": "Cells, genetics and flashcards"
+        "subtitle": "Cell models and fieldwork"
       },
       "geometry": {
         "topic": "Area of a circle, sector and segment",
@@ -389,7 +389,7 @@
         ],
         "correct": 1,
         "name": "Algebra Handbook",
-        "subtitle": "Maths formulas, graphs, solver"
+        "subtitle": "Graphs and step-by-step maths"
       },
       "geography": {
         "topic": "Comparing trail gradients",
@@ -508,7 +508,7 @@
         ],
         "correct": 0,
         "name": "Biology Handbook: Study Guide",
-        "subtitle": "Cells, genetics and flashcards"
+        "subtitle": "Cell models and genetics"
       },
       "geometry": {
         "topic": "Area of a circle, sector and segment",
@@ -537,7 +537,7 @@
         ],
         "correct": 1,
         "name": "Algebra Handbook",
-        "subtitle": "Math formulas, graphs, solver"
+        "subtitle": "Graphs and step-by-step math"
       },
       "geography": {
         "topic": "Comparing trail gradients",
@@ -656,7 +656,7 @@
         ],
         "correct": 0,
         "name": "Биология: справочник",
-        "subtitle": "Клетка, генетика, экология"
+        "subtitle": "Микроскоп, сердце и генетика"
       },
       "geometry": {
         "topic": "Площадь круга, сектора и сегмента",
@@ -685,7 +685,7 @@
         ],
         "correct": 1,
         "name": "Алгебра: справочник",
-        "subtitle": "Правила, графики, решатель"
+        "subtitle": "Графики и решения по шагам"
       },
       "geography": {
         "topic": "Уклон двух троп",
@@ -804,7 +804,7 @@
         ],
         "correct": 0,
         "name": "الأحياء: دليل مرجعي",
-        "subtitle": "الخلية والوراثة والبيئة"
+        "subtitle": "نماذج الخلايا والوراثة"
       },
       "geometry": {
         "topic": "مساحة الدائرة والقطاع والقطعة الدائرية",
@@ -833,7 +833,7 @@
         ],
         "correct": 1,
         "name": "الجبر: دليل مرجعي",
-        "subtitle": "قواعد ورسوم وحلّال"
+        "subtitle": "رسوم بيانية وحلول بالخطوات"
       },
       "geography": {
         "topic": "مقارنة انحدار مسارين",
@@ -952,7 +952,7 @@
         ],
         "correct": 0,
         "name": "জীববিজ্ঞান: সহায়িকা",
-        "subtitle": "কোষ, বংশগতি ও ফ্ল্যাশকার্ড"
+        "subtitle": "কোষের মডেল ও বংশগতি"
       },
       "geometry": {
         "topic": "একটি বৃত্ত, বৃত্তখণ্ডের এবং চাপের ক্ষেত্রফল",
@@ -981,7 +981,7 @@
         ],
         "correct": 1,
         "name": "বীজগণিত: সহায়িকা",
-        "subtitle": "সূত্র, সমীকরণ, লেখচিত্র"
+        "subtitle": "লেখচিত্র ও ধাপে ধাপে সমাধান"
       },
       "geography": {
         "topic": "দুটি পথের ঢাল তুলনা",
@@ -1100,7 +1100,7 @@
         ],
         "correct": 0,
         "name": "Biologia: manual i fitxes",
-        "subtitle": "Cèl·lules, targetes i genètica"
+        "subtitle": "Cèl·lules, models i genètica"
       },
       "geometry": {
         "topic": "Àrea del cercle, del sector i del segment",
@@ -1129,7 +1129,7 @@
         ],
         "correct": 1,
         "name": "Àlgebra: manual",
-        "subtitle": "Fórmules, equacions, gràfiques"
+        "subtitle": "Gràfiques i solucions guiades"
       },
       "geography": {
         "topic": "El pendent de dos senders",
@@ -1248,7 +1248,7 @@
         ],
         "correct": 0,
         "name": "Biologie: příručka a testy",
-        "subtitle": "Kartičky, testy a genetika"
+        "subtitle": "Modely buněk a genetika"
       },
       "geometry": {
         "topic": "Obsah kruhu, kruhového výseče a kruhového segmentu",
@@ -1277,7 +1277,7 @@
         ],
         "correct": 1,
         "name": "Algebra: příručka",
-        "subtitle": "Vzorce, rovnice, grafy"
+        "subtitle": "Grafy a postupy řešení"
       },
       "geography": {
         "topic": "Sklon dvou stezek",
@@ -1395,8 +1395,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Celler, genetik, økologi"
+        "name": "Biologihåndbogen: Pro",
+        "subtitle": "Cellemodeller og genetik"
       },
       "geometry": {
         "topic": "Areal af en cirkel, sektor og linjestykke",
@@ -1425,7 +1425,7 @@
         ],
         "correct": 1,
         "name": "Algebra: opslagsbog",
-        "subtitle": "Regler, grafer, løser, øvelser"
+        "subtitle": "Grafer og trinvise løsninger"
       },
       "geography": {
         "topic": "To stiers hældning",
@@ -1543,8 +1543,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Zelle, Genetik, Ökologie"
+        "name": "Biologie-Handbuch: Pro",
+        "subtitle": "Zellmodelle und Genetik"
       },
       "geometry": {
         "topic": "Flächeninhalt von Kreis, Sektor und Segment",
@@ -1573,7 +1573,7 @@
         ],
         "correct": 1,
         "name": "Algebra: Nachschlagewerk",
-        "subtitle": "Regeln, Graphen, Löser, Üben"
+        "subtitle": "Graphen und Rechenwege"
       },
       "geography": {
         "topic": "Zwei Wege im Steigungsvergleich",
@@ -1692,7 +1692,7 @@
         ],
         "correct": 0,
         "name": "Βιολογία: εγχειρίδιο και κουίζ",
-        "subtitle": "Κάρτες, κύτταρα και γενετική"
+        "subtitle": "Μοντέλα κυττάρων και γενετική"
       },
       "geometry": {
         "topic": "Εμβαδόν κύκλου, τομέα και τμήματος",
@@ -1721,7 +1721,7 @@
         ],
         "correct": 1,
         "name": "Άλγεβρα: Εγχειρίδιο",
-        "subtitle": "Τύποι, εξισώσεις, γραφήματα"
+        "subtitle": "Γραφήματα και λύσεις με βήματα"
       },
       "geography": {
         "topic": "Η κλίση δύο μονοπατιών",
@@ -1840,7 +1840,7 @@
         ],
         "correct": 0,
         "name": "Biología: guía",
-        "subtitle": "Célula, genética, ecología"
+        "subtitle": "Modelos celulares y genética"
       },
       "geometry": {
         "topic": "Área del círculo, del sector y del segmento circular",
@@ -1869,7 +1869,7 @@
         ],
         "correct": 1,
         "name": "Álgebra: manual",
-        "subtitle": "Reglas, gráficas, solucionador"
+        "subtitle": "Gráficas y ejercicios guiados"
       },
       "geography": {
         "topic": "La pendiente de dos senderos",
@@ -1988,7 +1988,7 @@
         ],
         "correct": 0,
         "name": "Biología: guía de estudio",
-        "subtitle": "Células, genética y examen"
+        "subtitle": "Células, modelos y genética"
       },
       "geometry": {
         "topic": "Área del círculo, del sector y del segmento circular",
@@ -2017,7 +2017,7 @@
         ],
         "correct": 1,
         "name": "Álgebra: manual",
-        "subtitle": "Fórmulas, ecuaciones, gráficas"
+        "subtitle": "Gráficas y ejercicios guiados"
       },
       "geography": {
         "topic": "La pendiente de dos senderos",
@@ -2136,7 +2136,7 @@
         ],
         "correct": 0,
         "name": "Biologia: käsikirja ja kortit",
-        "subtitle": "Solut, kortit ja genetiikka"
+        "subtitle": "Solumallit ja perinnöllisyys"
       },
       "geometry": {
         "topic": "Ympyrän pinta-ala sektorin ja segmentin pinta-ala",
@@ -2165,7 +2165,7 @@
         ],
         "correct": 1,
         "name": "Algebra: käsikirja",
-        "subtitle": "Kaavat, yhtälöt, kuvaajat"
+        "subtitle": "Kuvaajat ja ratkaisuvaiheet"
       },
       "geography": {
         "topic": "Kahden polun kaltevuus",
@@ -2284,7 +2284,7 @@
         ],
         "correct": 0,
         "name": "Biologie : mémento",
-        "subtitle": "Cellule, génétique, écologie"
+        "subtitle": "Cellules, génétique et modèles"
       },
       "geometry": {
         "topic": "Aire du disque, du secteur et du segment",
@@ -2313,7 +2313,7 @@
         ],
         "correct": 1,
         "name": "Algèbre : mémento",
-        "subtitle": "Règles, graphiques, solveur"
+        "subtitle": "Courbes et calculs expliqués"
       },
       "geography": {
         "topic": "Comparer la pente de deux sentiers",
@@ -2432,7 +2432,7 @@
         ],
         "correct": 0,
         "name": "Biologie : mémento et fiches",
-        "subtitle": "Cellules, génétique et quiz"
+        "subtitle": "Modèles cellulaires et ADN"
       },
       "geometry": {
         "topic": "Aire du disque, du secteur et du segment",
@@ -2461,7 +2461,7 @@
         ],
         "correct": 1,
         "name": "Algèbre : mémento",
-        "subtitle": "Formules, équations, graphes"
+        "subtitle": "Courbes et calculs expliqués"
       },
       "geography": {
         "topic": "Comparer la pente de deux sentiers",
@@ -2580,7 +2580,7 @@
         ],
         "correct": 0,
         "name": "જીવવિજ્ઞાન: માર્ગદર્શિકા",
-        "subtitle": "કોષ, જનીનવિજ્ઞાન, ફ્લેશકાર્ડ"
+        "subtitle": "કોષના મૉડલ અને જનીનશાસ્ત્ર"
       },
       "geometry": {
         "topic": "વર્તુળ ક્ષેત્રફળ ચાપ અને સેગમેન્ટનું ક્ષેત્રફળ",
@@ -2609,7 +2609,7 @@
         ],
         "correct": 1,
         "name": "બીજગણિત: સંદર્ભ પુસ્તિકા",
-        "subtitle": "સૂત્રો, સમીકરણો, આલેખો"
+        "subtitle": "આલેખ અને પગથિયાંવાર ઉકેલ"
       },
       "geography": {
         "topic": "બે કેડીઓના ઢાળની સરખામણી",
@@ -2728,7 +2728,7 @@
         ],
         "correct": 0,
         "name": "ביולוגיה: מדריך",
-        "subtitle": "תאים, כרטיסיות וגנטיקה"
+        "subtitle": "מודלים של תאים וגנטיקה"
       },
       "geometry": {
         "topic": "שטח של מעגל, קטע מעגלי וקטע",
@@ -2757,7 +2757,7 @@
         ],
         "correct": 1,
         "name": "אלגברה: מדריך",
-        "subtitle": "נוסחאות, משוואות וגרפים"
+        "subtitle": "גרפים ופתרונות בשלבים"
       },
       "geography": {
         "topic": "השוואת השיפוע של שני שבילים",
@@ -2876,7 +2876,7 @@
         ],
         "correct": 0,
         "name": "जीव विज्ञान: संदर्भ",
-        "subtitle": "कोशिका, वंशागति, पारिस्थितिकी"
+        "subtitle": "कोशिका मॉडल और आनुवंशिकी"
       },
       "geometry": {
         "topic": "वृत्त, त्रिज्यखंड और वृत्तखंड का क्षेत्रफल",
@@ -2905,7 +2905,7 @@
         ],
         "correct": 1,
         "name": "बीजगणित: संदर्भ पुस्तिका",
-        "subtitle": "नियम, ग्राफ, हल करने वाला"
+        "subtitle": "ग्राफ़ और चरणबद्ध हल"
       },
       "geography": {
         "topic": "दो पगडंडियों की ढाल की तुलना",
@@ -3024,7 +3024,7 @@
         ],
         "correct": 0,
         "name": "Biologija: priručnik i testovi",
-        "subtitle": "Kartice, testovi i genetika"
+        "subtitle": "Modeli stanica i genetika"
       },
       "geometry": {
         "topic": "Površina kruga sektora i segmenta",
@@ -3053,7 +3053,7 @@
         ],
         "correct": 1,
         "name": "Algebra: priručnik",
-        "subtitle": "Formule, jednadžbe, grafovi"
+        "subtitle": "Grafovi i rješenja po koracima"
       },
       "geography": {
         "topic": "Nagib dviju staza",
@@ -3172,7 +3172,7 @@
         ],
         "correct": 0,
         "name": "Biológia: kézikönyv és kvíz",
-        "subtitle": "Genetika, sejt, tanulókártya"
+        "subtitle": "Sejtmodellek és genetika"
       },
       "geometry": {
         "topic": "Kör területének számítása szektor és körkivágás esetén",
@@ -3201,7 +3201,7 @@
         ],
         "correct": 1,
         "name": "Algebra: kézikönyv",
-        "subtitle": "Képletek, egyenletek, grafikon"
+        "subtitle": "Grafikonok és megoldások"
       },
       "geography": {
         "topic": "Két ösvény meredeksége",
@@ -3320,7 +3320,7 @@
         ],
         "correct": 0,
         "name": "Biologi: buku saku dan soal",
-        "subtitle": "Genetika, sel, kartu belajar"
+        "subtitle": "Model sel dan genetika"
       },
       "geometry": {
         "topic": "Luas lingkaran, juring, dan tembereng",
@@ -3349,7 +3349,7 @@
         ],
         "correct": 1,
         "name": "Aljabar: Buku Panduan",
-        "subtitle": "Rumus, persamaan, grafik"
+        "subtitle": "Grafik dan solusi bertahap"
       },
       "geography": {
         "topic": "Membandingkan kemiringan dua jalur",
@@ -3467,8 +3467,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Cellule, genetica, ecologia"
+        "name": "Manuale di biologia: Pro",
+        "subtitle": "Modelli cellulari e genetica"
       },
       "geometry": {
         "topic": "Area del cerchio, del settore e del segmento circolare",
@@ -3497,7 +3497,7 @@
         ],
         "correct": 1,
         "name": "Algebra: prontuario",
-        "subtitle": "Regole, grafici, risolutore"
+        "subtitle": "Grafici e soluzioni guidate"
       },
       "geography": {
         "topic": "Confrontare la pendenza di due sentieri",
@@ -3615,8 +3615,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "細胞・遺伝・生態を総まとめ"
+        "name": "生物学ハンドブック Pro",
+        "subtitle": "細胞モデルと遺伝のしくみ"
       },
       "geometry": {
         "topic": "円・扇形・弓形の面積",
@@ -3645,7 +3645,7 @@
         ],
         "correct": 1,
         "name": "代数ハンドブック",
-        "subtitle": "公式・グラフ・ソルバー・練習"
+        "subtitle": "グラフと途中式でわかる解き方"
       },
       "geography": {
         "topic": "二つの登山道の勾配を比べる",
@@ -3764,7 +3764,7 @@
         ],
         "correct": 0,
         "name": "ಜೀವಶಾಸ್ತ್ರ: ಕೈಪಿಡಿ",
-        "subtitle": "ಜೀವಕೋಶ, ತಳಿಶಾಸ್ತ್ರ, ಅಭ್ಯಾಸ"
+        "subtitle": "ಜೀವಕೋಶ ಮಾದರಿ ಮತ್ತು ತಳಿಶಾಸ್ತ್ರ"
       },
       "geometry": {
         "topic": "ವೃತ್ತದ ವಿಸ್ತೀರ್ಣ ವಲಯ ಮತ್ತು ವಿಭಾಗದ ವಿಸ್ತೀರ್ಣ",
@@ -3793,7 +3793,7 @@
         ],
         "correct": 1,
         "name": "ಬೀಜಗಣಿತ: ಕೈಪಿಡಿ",
-        "subtitle": "ಸೂತ್ರಗಳು, ಸಮೀಕರಣಗಳು"
+        "subtitle": "ಗ್ರಾಫ್ ಮತ್ತು ಹಂತವಾರು ಪರಿಹಾರ"
       },
       "geography": {
         "topic": "ಎರಡು ಕಾಲುದಾರಿಗಳ ಇಳಿಜಾರಿನ ಹೋಲಿಕೆ",
@@ -3911,8 +3911,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "세포, 유전학, 생태학"
+        "name": "생물학 핸드북 Pro",
+        "subtitle": "세포 모형과 유전 학습"
       },
       "geometry": {
         "topic": "원, 부채꼴, 활꼴의 넓이",
@@ -3941,7 +3941,7 @@
         ],
         "correct": 1,
         "name": "대수 핸드북",
-        "subtitle": "공식, 그래프, 풀이, 연습"
+        "subtitle": "그래프와 단계별 풀이"
       },
       "geography": {
         "topic": "두 등산로의 경사 비교",
@@ -4060,7 +4060,7 @@
         ],
         "correct": 0,
         "name": "ജീവശാസ്ത്രം: കൈപ്പുസ്തകം",
-        "subtitle": "കോശം, ജനിതകം, ഫ്ലാഷ്‌കാർഡ്"
+        "subtitle": "കോശമാതൃകകളും ജനിതകശാസ്ത്രവും"
       },
       "geometry": {
         "topic": "ഒരു വൃത്തം, അതിന്റെ ഒരു ഭാഗം, ഒരു വൃത്തഖണ്ഡം എന്നിവയുടെ പരപ്പളവ്",
@@ -4089,7 +4089,7 @@
         ],
         "correct": 1,
         "name": "ബീജഗണിതം: കൈപ്പുസ്തകം",
-        "subtitle": "സൂത്രവാക്യങ്ങൾ, ഗ്രാഫുകൾ"
+        "subtitle": "ഗ്രാഫും ഘട്ടംഘട്ടമായ പരിഹാരവും"
       },
       "geography": {
         "topic": "രണ്ട് നടപ്പാതകളുടെ ചരിവ് താരതമ്യം ചെയ്യാം",
@@ -4208,7 +4208,7 @@
         ],
         "correct": 0,
         "name": "जीवशास्त्र: पुस्तिका",
-        "subtitle": "पेशी, आनुवंशिकी, फ्लॅशकार्ड"
+        "subtitle": "पेशींचे मॉडेल व आनुवंशिकी"
       },
       "geometry": {
         "topic": "वर्तुळाचे क्षेत्रफळ त्रिज्याखंड आणि चापाकृती भागाचे क्षेत्रफळ",
@@ -4237,7 +4237,7 @@
         ],
         "correct": 1,
         "name": "बीजगणित: संदर्भ पुस्तिका",
-        "subtitle": "सूत्रे, समीकरणे, आलेख"
+        "subtitle": "आलेख आणि सोडवण्याचे टप्पे"
       },
       "geography": {
         "topic": "दोन पायवाटांच्या चढाची तुलना",
@@ -4356,7 +4356,7 @@
         ],
         "correct": 0,
         "name": "Biologi: buku panduan",
-        "subtitle": "Nota, kad imbas dan genetik"
+        "subtitle": "Model sel dan genetik"
       },
       "geometry": {
         "topic": "Luas bulatan, sektor dan segmen",
@@ -4385,7 +4385,7 @@
         ],
         "correct": 1,
         "name": "Algebra: Buku Panduan",
-        "subtitle": "Rumus, persamaan, graf"
+        "subtitle": "Graf dan langkah pengiraan"
       },
       "geography": {
         "topic": "Membandingkan kecerunan dua denai",
@@ -4503,8 +4503,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Celler, genetikk, økologi"
+        "name": "Biologihåndboka: Pro",
+        "subtitle": "Cellemodeller og genetikk"
       },
       "geometry": {
         "topic": "Areal av en sirkel, sektor og linjestykke",
@@ -4533,7 +4533,7 @@
         ],
         "correct": 1,
         "name": "Algebra: oppslagsbok",
-        "subtitle": "Regler, grafer, løser, øving"
+        "subtitle": "Grafer og trinnvise løsninger"
       },
       "geography": {
         "topic": "Stigningen på to stier",
@@ -4651,8 +4651,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Cel, genetica, ecologie"
+        "name": "Biologiehandboek: Pro",
+        "subtitle": "Celmodellen en genetica"
       },
       "geometry": {
         "topic": "Oppervlakte van een cirkel, sector en segment",
@@ -4681,7 +4681,7 @@
         ],
         "correct": 1,
         "name": "Algebra: naslagwerk",
-        "subtitle": "Regels, grafieken, oplosser"
+        "subtitle": "Grafieken en uitwerkingen"
       },
       "geography": {
         "topic": "De helling van twee paden",
@@ -4800,7 +4800,7 @@
         ],
         "correct": 0,
         "name": "ଜୀବବିଜ୍ଞାନ: ସହାୟିକା",
-        "subtitle": "ଜୀବକୋଷ, ଜିନତତ୍ତ୍ୱ, ଫ୍ଲାସକାର୍ଡ"
+        "subtitle": "କୋଷ ମଡେଲ ଓ ବଂଶଗତି"
       },
       "geometry": {
         "topic": "ଏକ ବୃତ୍ତ, ଚପର ଏବଂ ବିଭାଜ୍ୟର କ୍ଷେତ୍ରଫଳ",
@@ -4829,7 +4829,7 @@
         ],
         "correct": 1,
         "name": "ବୀଜଗଣିତ: ସହାୟିକା",
-        "subtitle": "ସୂତ୍ର, ସମୀକରଣ, ଗ୍ରାଫ୍"
+        "subtitle": "ଲେଖଚିତ୍ର ଓ ସମାଧାନର ସୋପାନ"
       },
       "geography": {
         "topic": "ଦୁଇଟି ପଥର ଢାଲ ତୁଳନା",
@@ -4948,7 +4948,7 @@
         ],
         "correct": 0,
         "name": "ਜੀਵ ਵਿਗਿਆਨ: ਹੈਂਡਬੁੱਕ",
-        "subtitle": "ਸੈੱਲ, ਜੈਨੇਟਿਕਸ, ਫਲੈਸ਼ਕਾਰਡ"
+        "subtitle": "ਸੈੱਲ ਮਾਡਲ ਅਤੇ ਵਿਰਾਸਤ"
       },
       "geometry": {
         "topic": "ਵਰਤੁਲ, ਖੰਡ ਅਤੇ ਚਾਪ ਦਾ ਖੇਤਰਫਲ",
@@ -4977,7 +4977,7 @@
         ],
         "correct": 1,
         "name": "ਬੀਜਗਣਿਤ: ਹੈਂਡਬੁੱਕ",
-        "subtitle": "ਫ਼ਾਰਮੂਲੇ, ਸਮੀਕਰਨ, ਗ੍ਰਾਫ਼"
+        "subtitle": "ਗ੍ਰਾਫ ਅਤੇ ਕਦਮਵਾਰ ਹੱਲ"
       },
       "geography": {
         "topic": "ਦੋ ਪਗਡੰਡੀਆਂ ਦੀ ਢਲਾਣ ਦੀ ਤੁਲਨਾ",
@@ -5096,7 +5096,7 @@
         ],
         "correct": 0,
         "name": "Biologia: kompendium i testy",
-        "subtitle": "Fiszki, testy i genetyka"
+        "subtitle": "Modele komórek i genetyka"
       },
       "geometry": {
         "topic": "Pole koła, wycinka i odcinka koła",
@@ -5125,7 +5125,7 @@
         ],
         "correct": 1,
         "name": "Algebra: kompendium",
-        "subtitle": "Wzory, równania, wykresy"
+        "subtitle": "Wykresy i rozwiązania zadań"
       },
       "geography": {
         "topic": "Nachylenie dwóch szlaków",
@@ -5243,8 +5243,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Células, genética, ecologia"
+        "name": "Manual de Biologia: Pro",
+        "subtitle": "Modelos de células e genética"
       },
       "geometry": {
         "topic": "Área do círculo, do setor e do segmento",
@@ -5273,7 +5273,7 @@
         ],
         "correct": 1,
         "name": "Álgebra: guia de referência",
-        "subtitle": "Regras, gráficos, resolvedor"
+        "subtitle": "Gráficos e soluções por etapas"
       },
       "geography": {
         "topic": "Comparando a inclinação de duas trilhas",
@@ -5392,7 +5392,7 @@
         ],
         "correct": 0,
         "name": "Biologia: manual e resumos",
-        "subtitle": "Células, genética e exercícios"
+        "subtitle": "Células, modelos e genética"
       },
       "geometry": {
         "topic": "Área do círculo, do setor e do segmento",
@@ -5421,7 +5421,7 @@
         ],
         "correct": 1,
         "name": "Álgebra: guia",
-        "subtitle": "Fórmulas, equações e gráficos"
+        "subtitle": "Gráficos e soluções por etapas"
       },
       "geography": {
         "topic": "Comparar o declive de dois trilhos",
@@ -5540,7 +5540,7 @@
         ],
         "correct": 0,
         "name": "Biologie: ghid și teste",
-        "subtitle": "Genetică, celule și fișe"
+        "subtitle": "Modele celulare și genetică"
       },
       "geometry": {
         "topic": "Aria discului, a sectorului și a segmentului",
@@ -5569,7 +5569,7 @@
         ],
         "correct": 1,
         "name": "Algebră: îndrumar",
-        "subtitle": "Formule, ecuații, grafice"
+        "subtitle": "Grafice și rezolvări pe etape"
       },
       "geography": {
         "topic": "Panta a două poteci",
@@ -5688,7 +5688,7 @@
         ],
         "correct": 0,
         "name": "Biológia: príručka a testy",
-        "subtitle": "Kartičky, testy a genetika"
+        "subtitle": "Modely buniek a genetika"
       },
       "geometry": {
         "topic": "Plocha kruhu, výseče a segmentu",
@@ -5717,7 +5717,7 @@
         ],
         "correct": 1,
         "name": "Algebra: príručka",
-        "subtitle": "Vzorce, rovnice, grafy"
+        "subtitle": "Grafy a postupy riešenia"
       },
       "geography": {
         "topic": "Sklon dvoch chodníkov",
@@ -5836,7 +5836,7 @@
         ],
         "correct": 0,
         "name": "Biologija: priročnik in vaje",
-        "subtitle": "Kartice, vaje in genetika"
+        "subtitle": "Modeli celic in genetika"
       },
       "geometry": {
         "topic": "Ploščina kroga, izseka in segmenta",
@@ -5865,7 +5865,7 @@
         ],
         "correct": 1,
         "name": "Algebra: priročnik",
-        "subtitle": "Formule, enačbe, grafi"
+        "subtitle": "Grafi in reševanje po korakih"
       },
       "geography": {
         "topic": "Naklon dveh poti",
@@ -5983,8 +5983,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Cellen, genetik, ekologi"
+        "name": "Biologihandboken: Pro",
+        "subtitle": "Cellmodeller och genetik"
       },
       "geometry": {
         "topic": "Area av en cirkel, sektor och sträcka.",
@@ -6013,7 +6013,7 @@
         ],
         "correct": 1,
         "name": "Algebra: uppslagsbok",
-        "subtitle": "Regler, grafer, lösare, öva"
+        "subtitle": "Grafer och stegvisa lösningar"
       },
       "geography": {
         "topic": "Två stigars lutning",
@@ -6132,7 +6132,7 @@
         ],
         "correct": 0,
         "name": "உயிரியல்: கையேடு",
-        "subtitle": "செல், மரபியல், ஃபிளாஷ் கார்டு"
+        "subtitle": "செல் மாதிரிகளும் மரபியலும்"
       },
       "geometry": {
         "topic": "வட்டத்தின் பரப்பளவு, வட்டத்துண்டு மற்றும் வில்வெளியின் பரப்பளவு",
@@ -6161,7 +6161,7 @@
         ],
         "correct": 1,
         "name": "இயற்கணிதம்: கையேடு",
-        "subtitle": "சூத்திரங்கள், சமன்பாடுகள்"
+        "subtitle": "வரைபடங்களும் தீர்வுப் படிகளும்"
       },
       "geography": {
         "topic": "இரு பாதைகளின் சாய்வை ஒப்பிடுதல்",
@@ -6280,7 +6280,7 @@
         ],
         "correct": 0,
         "name": "జీవశాస్త్రం: కరదీపిక",
-        "subtitle": "కణం, జన్యుశాస్త్రం, అభ్యాసం"
+        "subtitle": "కణ నమూనాలు, జన్యుశాస్త్రం"
       },
       "geometry": {
         "topic": "వృత్తం యొక్క వైశాల్యం, వృత్తాకార భాగం మరియు వృత్తాకార ఖండం యొక్క వైశాల్యం",
@@ -6309,7 +6309,7 @@
         ],
         "correct": 1,
         "name": "బీజగణితం: కరదీపిక",
-        "subtitle": "సూత్రాలు, సమీకరణాలు, గ్రాఫ్‌లు"
+        "subtitle": "గ్రాఫ్‌లు, దశలవారీ పరిష్కారాలు"
       },
       "geography": {
         "topic": "రెండు కాలిబాటల వాలును పోల్చడం",
@@ -6428,7 +6428,7 @@
         ],
         "correct": 0,
         "name": "ชีววิทยา: คู่มือ",
-        "subtitle": "เซลล์ พันธุกรรม นิเวศวิทยา"
+        "subtitle": "แบบจำลองเซลล์และพันธุศาสตร์"
       },
       "geometry": {
         "topic": "พื้นที่ของวงกลม เซกเตอร์ และเซกเมนต์",
@@ -6457,7 +6457,7 @@
         ],
         "correct": 1,
         "name": "พีชคณิต: คู่มือ",
-        "subtitle": "กฎ กราฟ ตัวแก้โจทย์"
+        "subtitle": "กราฟและวิธีทำทีละขั้น"
       },
       "geography": {
         "topic": "เปรียบเทียบความชันของสองเส้นทาง",
@@ -6575,8 +6575,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Hücre, genetik, ekoloji"
+        "name": "Biyoloji El Kitabı: Pro",
+        "subtitle": "Hücre modelleri ve genetik"
       },
       "geometry": {
         "topic": "Bir çemberin, sektörün ve doğru parçasının alanı",
@@ -6605,7 +6605,7 @@
         ],
         "correct": 1,
         "name": "Cebir: başvuru kitabı",
-        "subtitle": "Kurallar, grafikler, çözücü"
+        "subtitle": "Grafikler ve adım adım çözüm"
       },
       "geography": {
         "topic": "İki patikanın eğimi",
@@ -6724,7 +6724,7 @@
         ],
         "correct": 0,
         "name": "Біологія: довідник і картки",
-        "subtitle": "Тести, картки і генетика"
+        "subtitle": "Моделі клітин і генетика"
       },
       "geometry": {
         "topic": "Площа кола, сектора та сегмента",
@@ -6753,7 +6753,7 @@
         ],
         "correct": 1,
         "name": "Алгебра: довідник",
-        "subtitle": "Формули, рівняння, графіки"
+        "subtitle": "Графіки та покрокові розв’язки"
       },
       "geography": {
         "topic": "Ухил двох стежок",
@@ -6872,7 +6872,7 @@
         ],
         "correct": 0,
         "name": "حیاتیات: رہنما",
-        "subtitle": "خلیہ، جینیات، فلیش کارڈز"
+        "subtitle": "خلیوں کے ماڈل اور جینیات"
       },
       "geometry": {
         "topic": "دائرے، شعبے اور حصّے کا رقبہ",
@@ -6901,7 +6901,7 @@
         ],
         "correct": 1,
         "name": "الجبرا: رہنما کتاب",
-        "subtitle": "فارمولے، مساوات، گراف"
+        "subtitle": "گراف اور مرحلہ وار حل"
       },
       "geography": {
         "topic": "دو پگڈنڈیوں کی ڈھلوان کا موازنہ",
@@ -7019,8 +7019,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "Tế bào, di truyền, sinh thái"
+        "name": "Cẩm nang Sinh học: Pro",
+        "subtitle": "Mô hình tế bào và di truyền"
       },
       "geometry": {
         "topic": "Diện tích của hình tròn, hình quạt và hình cung.",
@@ -7049,7 +7049,7 @@
         ],
         "correct": 1,
         "name": "Đại số: sổ tay tra cứu",
-        "subtitle": "Quy tắc, đồ thị, bộ giải"
+        "subtitle": "Đồ thị và lời giải từng bước"
       },
       "geography": {
         "topic": "So sánh độ dốc của hai đường mòn",
@@ -7168,8 +7168,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "细胞、遗传、生态"
+        "name": "生物学手册 Pro",
+        "subtitle": "探索细胞模型与遗传规律"
       },
       "geometry": {
         "topic": "圆、扇形和弓形的面积",
@@ -7198,7 +7198,7 @@
         ],
         "correct": 1,
         "name": "代数手册",
-        "subtitle": "公式、图像、求解器、练习"
+        "subtitle": "函数图像与分步解题"
       },
       "geography": {
         "topic": "比较两条山路的坡度",
@@ -7317,8 +7317,8 @@
           "540 g"
         ],
         "correct": 0,
-        "name": "Biology Handbook: Pro",
-        "subtitle": "細胞、遺傳、生態一應俱全"
+        "name": "生物學手冊 Pro",
+        "subtitle": "探索細胞模型與遺傳規律"
       },
       "geometry": {
         "topic": "圓、扇形和弓形的面積",
@@ -7347,7 +7347,7 @@
         ],
         "correct": 1,
         "name": "代數手冊",
-        "subtitle": "公式、圖形、求解器、練習"
+        "subtitle": "函數圖形與逐步解題"
       },
       "geography": {
         "topic": "比較兩條山徑的坡度",
