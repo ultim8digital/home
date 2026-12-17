@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ultim8digital.github.io/home/atlas-of-oblivion/sitemap.xml

@@ -88,6 +88,24 @@
     }
   },
   {
+    "id": "atlas-of-oblivion",
+    "category": "everyday",
+    "color": "#101e24",
+    "website": "https://ultim8digital.github.io/home/atlas-of-oblivion/",
+    "name": {
+      "en": "Atlas of Oblivion: IQ TD",
+      "ru": "Атлас Забвения"
+    },
+    "tag": {
+      "en": "Coming soon",
+      "ru": "Скоро в App Store"
+    },
+    "description": {
+      "en": "At the first bend, lightning can jump between enemies. At the last, ice can buy your hero another shot. Pick a tower, watch the wave and change your plan before the next attack.",
+      "ru": "На первом повороте разряд Искры перескакивает с одного врага на другого. У выхода Лёд даёт герою время на ещё один выстрел. Смотри, где враги прорываются, и меняй оборону перед новой волной."
+    }
+  },
+  {
     "id": "anypractice",
     "category": "learning",
     "color": "#e2f0e8",

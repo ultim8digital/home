@@ -55,6 +55,10 @@
     "economics": {
       "name": "Economics Handbook",
       "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion: IQ TD",
+      "description": "At the first bend, lightning can jump between enemies. At the last, ice can buy your hero another shot. Pick a tower, watch the wave and change your plan before the next attack."
     }
   },
   "en-GB": {
@@ -113,6 +117,10 @@
     "economics": {
       "name": "Economics Handbook",
       "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion: IQ TD",
+      "description": "A lightning tower can strike several enemies at the first bend. Ice at the final turn gives your hero time for another shot. Find the gap in your defence before the next wave."
     }
   },
   "en-AU": {
@@ -171,6 +179,10 @@
     "economics": {
       "name": "Economics Handbook",
       "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion: IQ TD",
+      "description": "Lightning jumps from foe to foe at the first bend. At the last bend, ice can buy your hero one more shot. Watch where the wave breaks through and shore up your defence."
     }
   },
   "en-CA": {
@@ -229,6 +241,10 @@
     "economics": {
       "name": "Economics Handbook",
       "description": "The oven is available for 24 hours. A pie takes 4 hours and a loaf takes 2. Choose how many pies to bake. How much bread can you still make?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion: IQ TD",
+      "description": "Start with lightning to hit several enemies around a bend, or use ice to give your hero time for one last shot. Watch where the wave breaks through and change your defence."
     }
   },
   "ru": {
@@ -287,6 +303,10 @@
     "economics": {
       "name": "Справочник по экономике",
       "description": "Печь свободна 24 часа. На пирог уходит 4 часа, на буханку хлеба — 2. Выберите, сколько испечь пирогов. На сколько буханок хватит оставшегося времени?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Атлас Забвения",
+      "description": "На первом повороте разряд Искры перескакивает с одного врага на другого. У выхода Лёд даёт герою время на ещё один выстрел. Смотри, где враги прорываются, и меняй оборону перед новой волной."
     }
   },
   "ar": {
@@ -345,6 +365,10 @@
     "economics": {
       "name": "دليل علم الاقتصاد",
       "description": "الفرن متاح لمدة 24 ساعة. تحتاج الفطيرة إلى 4 ساعات والرغيف إلى ساعتين. اختر عدد الفطائر. كم رغيفًا يمكنك خبزه في الوقت المتبقي؟"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "عند المنعطف الأول ينتقل البرق من عدو إلى آخر. وعند الأخير يمنح الجليد بطلك وقتًا لإطلاق ضربة أخرى. راقب من أين يتسلل الأعداء وعزز دفاعك هناك."
     }
   },
   "bn": {
@@ -403,6 +427,10 @@
     "economics": {
       "name": "অর্থনীতির সহায়িকা",
       "description": "ওভেনটি 24 ঘণ্টা ব্যবহার করা যায়। একটি পাই বানাতে 4 ঘণ্টা আর একটি পাউরুটি বানাতে 2 ঘণ্টা লাগে। পাইয়ের সংখ্যা বেছে নিন। বাকি সময়ে কতটি পাউরুটি বানানো যাবে?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "প্রথম বাঁকে বিদ্যুৎ এক শত্রু থেকে আরেক শত্রুর গায়ে ছড়িয়ে পড়ে। শেষ বাঁকে বরফ তোমার বীরকে আরও একবার আঘাত করার সময় দেয়। শত্রুরা কোথা দিয়ে ঢুকছে দেখে সেখানে প্রতিরক্ষা মজবুত করো।"
     }
   },
   "ca": {
@@ -461,6 +489,10 @@
     "economics": {
       "name": "Manual d’economia",
       "description": "El forn està disponible durant 24 hores. Un pastís tarda 4 hores a coure’s i una barra de pa, 2. Tria quants pastissos vols fer. Per a quantes barres queda temps?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Al primer revolt, el llamp salta d’un enemic a l’altre. A l’últim, el gel dona a l’heroi temps per fer un altre tret. Observa per on passen els enemics i ajusta la defensa."
     }
   },
   "cs": {
@@ -519,6 +551,10 @@
     "economics": {
       "name": "Příručka ekonomie",
       "description": "Pec je k dispozici 24 hodin. Koláč se peče 4 hodiny a bochník chleba 2 hodiny. Zvolte počet koláčů. Na kolik bochníků ještě zbude čas?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "V první zatáčce přeskakuje blesk mezi nepřáteli. V poslední dá led hrdinovi čas na další výstřel. Sleduj, kudy nepřátelé pronikají, a posil tam obranu."
     }
   },
   "da": {
@@ -577,6 +613,10 @@
     "economics": {
       "name": "Håndbog i økonomi",
       "description": "Ovnen er ledig i 24 timer. En tærte tager 4 timer og et brød tager 2. Vælg antallet af tærter. Hvor mange brød er der stadig tid til at bage?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "I det første sving springer lynet fra fjende til fjende. I det sidste giver isen din helt tid til endnu et skud. Se, hvor fjenderne slipper igennem, og tilpas forsvaret."
     }
   },
   "de": {
@@ -635,6 +675,10 @@
     "economics": {
       "name": "Handbuch der Ökonomie",
       "description": "Der Ofen steht 24 Stunden zur Verfügung. Ein Kuchen braucht 4 Stunden, ein Brot 2. Wähle die Anzahl der Kuchen. Für wie viele Brote reicht die Zeit noch?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "An der ersten Kurve springt ein Blitz von Gegner zu Gegner. An der letzten verschafft Eis deinem Helden Zeit für einen weiteren Schuss. Beobachte die Welle und verstärke die Stelle, an der Feinde durchkommen."
     }
   },
   "el": {
@@ -693,6 +737,10 @@
     "economics": {
       "name": "Εγχειρίδιο οικονομικών",
       "description": "Ο φούρνος είναι διαθέσιμος για 24 ώρες. Μια πίτα χρειάζεται 4 ώρες και μια φραντζόλα ψωμί 2 ώρες. Διαλέξτε πόσες πίτες θα ψήσετε. Για πόσες φραντζόλες μένει χρόνος;"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Στην πρώτη στροφή ο κεραυνός περνά από εχθρό σε εχθρό. Στην τελευταία ο πάγος δίνει στον ήρωά σου χρόνο για άλλη μια βολή. Δες πού περνούν οι εχθροί και ενίσχυσε την άμυνα."
     }
   },
   "es": {
@@ -751,6 +799,10 @@
     "economics": {
       "name": "Manual de economía",
       "description": "El horno está disponible durante 24 horas. Una tarta tarda 4 horas y una barra de pan, 2. Elige cuántas tartas preparar. ¿Para cuántas barras queda tiempo?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "En la primera curva, un rayo salta de enemigo en enemigo. En la última, el hielo da tiempo a tu héroe para disparar de nuevo. Observa dónde se cuelan los enemigos y ajusta tu defensa."
     }
   },
   "es-419": {
@@ -809,6 +861,10 @@
     "economics": {
       "name": "Manual de economía",
       "description": "El horno está disponible durante 24 horas. Una tarta tarda 4 horas y un pan, 2. Elige cuántas tartas preparar. ¿Para cuántos panes queda tiempo?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "En la primera curva, el rayo salta entre enemigos. En la última, el hielo le da a tu héroe tiempo para otro disparo. Observa por dónde pasan los enemigos y cambia tu estrategia."
     }
   },
   "fi": {
@@ -867,6 +923,10 @@
     "economics": {
       "name": "Taloustieteen käsikirja",
       "description": "Uuni on käytössä 24 tuntia. Piirakan paistaminen vie 4 tuntia ja leivän 2 tuntia. Valitse piirakoiden määrä. Kuinka monta leipää ehdit vielä paistaa?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Ensimmäisessä mutkassa salama hyppää vihollisesta toiseen. Viimeisessä jää antaa sankarille aikaa vielä yhteen laukaukseen. Tarkkaile, mistä viholliset pääsevät läpi, ja vahvista puolustusta."
     }
   },
   "fr": {
@@ -925,6 +985,10 @@
     "economics": {
       "name": "Manuel d’économie",
       "description": "Le four est disponible pendant 24 heures. Il faut 4 heures pour cuire une tarte et 2 heures pour un pain. Choisissez le nombre de tartes. Combien de pains pouvez-vous encore cuire ?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Au premier virage, la foudre passe d’un ennemi à l’autre. Au dernier, la glace offre à ton héros le temps de tirer une fois de plus. Repère les brèches et adapte ta défense avant la vague suivante."
     }
   },
   "fr-CA": {
@@ -983,6 +1047,10 @@
     "economics": {
       "name": "Manuel d’économie",
       "description": "Le four est disponible pendant 24 heures. Il faut 4 heures pour cuire une tarte et 2 heures pour un pain. Choisissez le nombre de tartes. Combien de pains pouvez-vous encore cuire ?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Au premier virage, la foudre bondit d’un ennemi à l’autre. Au dernier, la glace donne à ton héros le temps de tirer une autre fois. Observe la vague et ajuste ta défense là où les ennemis passent."
     }
   },
   "gu": {
@@ -1041,6 +1109,10 @@
     "economics": {
       "name": "અર્થશાસ્ત્ર માર્ગદર્શિકા",
       "description": "ઓવન 24 કલાક માટે ઉપલબ્ધ છે. એક પાઈ પકાવવામાં 4 કલાક અને એક બ્રેડ પકાવવામાં 2 કલાક લાગે છે. પાઈની સંખ્યા પસંદ કરો. બાકીના સમયમાં કેટલી બ્રેડ પકાવી શકાશે?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "પહેલા વળાંક પર વીજળી એક દુશ્મનથી બીજા સુધી પહોંચે છે. છેલ્લા વળાંક પર બરફ તમારા નાયકને વધુ એક વાર હુમલો કરવાનો સમય આપે છે. દુશ્મન ક્યાંથી પસાર થાય છે તે જોઈને ત્યાંનો બચાવ મજબૂત કરો."
     }
   },
   "he": {
@@ -1099,6 +1171,10 @@
     "economics": {
       "name": "המדריך לכלכלה",
       "description": "התנור זמין למשך 24 שעות. אפיית פאי נמשכת 4 שעות ואפיית כיכר לחם נמשכת שעתיים. בחרו כמה עוגות פאי לאפות. לכמה כיכרות יישאר זמן?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "בעיקול הראשון הברק מדלג בין האויבים. באחרון הקרח נותן לגיבור זמן לעוד ירייה. כדאי לראות איפה האויבים עוברים ולחזק שם את ההגנה."
     }
   },
   "hi": {
@@ -1157,6 +1233,10 @@
     "economics": {
       "name": "अर्थशास्त्र की पुस्तिका",
       "description": "ओवन 24 घंटे उपलब्ध है। एक पाई बनाने में 4 घंटे और एक पावरोटी बनाने में 2 घंटे लगते हैं। पाई की संख्या चुनें। बचे समय में कितनी पावरोटियाँ बनेंगी?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "पहले मोड़ पर बिजली एक दुश्मन से दूसरे तक पहुँचती है। आखिरी मोड़ पर बर्फ़ आपके नायक को एक और वार का समय देती है। देखें कि दुश्मन कहाँ से निकल रहे हैं और अगली लहर से पहले वहाँ की रक्षा मज़बूत करें।"
     }
   },
   "hr": {
@@ -1215,6 +1295,10 @@
     "economics": {
       "name": "Priručnik iz ekonomije",
       "description": "Pećnica je dostupna 24 sata. Za pitu trebaju 4 sata, a za štrucu kruha 2 sata. Odaberite broj pita. Za koliko štruca još ostaje vremena?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Na prvom zavoju munja skače s neprijatelja na neprijatelja. Na zadnjem led junaku daje vremena za još jedan hitac. Prati gdje se neprijatelji probijaju i prilagodi obranu."
     }
   },
   "hu": {
@@ -1273,6 +1357,10 @@
     "economics": {
       "name": "Közgazdasági kézikönyv",
       "description": "A sütő 24 órán át használható. Egy pite sütése 4 óra, egy kenyéré 2 óra. Válaszd ki, hány pitét sütsz. Hány kenyérre marad idő?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Az első kanyarban a villám egyik ellenségről a másikra ugrik. Az utolsóban a jég időt ad a hősödnek még egy lövésre. Figyeld, hol törnek át, és erősítsd meg a védelmet."
     }
   },
   "id": {
@@ -1331,6 +1419,10 @@
     "economics": {
       "name": "Buku Saku Ekonomi",
       "description": "Oven dapat digunakan selama 24 jam. Satu pai perlu 4 jam dan satu roti perlu 2 jam. Pilih jumlah pai. Berapa roti yang masih bisa dipanggang?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Di tikungan pertama, petir menyambar dari satu musuh ke musuh lain. Di tikungan terakhir, es memberi pahlawanmu waktu untuk menembak sekali lagi. Amati titik yang ditembus musuh dan perkuat pertahananmu."
     }
   },
   "it": {
@@ -1389,6 +1481,10 @@
     "economics": {
       "name": "Manuale di economia",
       "description": "Il forno è disponibile per 24 ore. Una torta richiede 4 ore e una pagnotta 2. Scegli quante torte cuocere. Per quante pagnotte resta tempo?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Alla prima curva il fulmine salta da un nemico all’altro. All’ultima il ghiaccio concede al tuo eroe il tempo per un altro colpo. Osserva l’ondata e rinforza i punti in cui i nemici riescono a passare."
     }
   },
   "ja": {
@@ -1447,6 +1543,10 @@
     "economics": {
       "name": "経済学ハンドブック",
       "description": "オーブンを使えるのは24時間です。パイ1個に4時間、パン1斤に2時間かかります。焼くパイの数を選ぶと、残りの時間でパンを何斤焼けるでしょうか。"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "最初のカーブでは雷が敵から敵へと走り、最後のカーブでは氷が英雄の次の一撃までの時間を稼ぎます。敵がすり抜けた場所を見極め、次のウェーブに備えましょう。"
     }
   },
   "kn": {
@@ -1505,6 +1605,10 @@
     "economics": {
       "name": "ಅರ್ಥಶಾಸ್ತ್ರ ಕೈಪಿಡಿ",
       "description": "ಒಲೆ 24 ಗಂಟೆ ಲಭ್ಯವಿದೆ. ಒಂದು ಪೈ ತಯಾರಿಸಲು 4 ಗಂಟೆ ಮತ್ತು ಒಂದು ಬ್ರೆಡ್ ತಯಾರಿಸಲು 2 ಗಂಟೆ ಬೇಕು. ಪೈಗಳ ಸಂಖ್ಯೆಯನ್ನು ಆರಿಸಿ. ಉಳಿದ ಸಮಯದಲ್ಲಿ ಎಷ್ಟು ಬ್ರೆಡ್ ತಯಾರಿಸಬಹುದು?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "ಮೊದಲ ತಿರುವಿನಲ್ಲಿ ಮಿಂಚು ಒಬ್ಬ ಶತ್ರುವಿನಿಂದ ಮತ್ತೊಬ್ಬನಿಗೆ ಹಾರುತ್ತದೆ. ಕೊನೆಯ ತಿರುವಿನಲ್ಲಿ ಮಂಜು ನಿಮ್ಮ ವೀರನಿಗೆ ಮತ್ತೊಂದು ಹೊಡೆತಕ್ಕೆ ಸಮಯ ಕೊಡುತ್ತದೆ. ಶತ್ರುಗಳು ಎಲ್ಲಿ ನುಗ್ಗುತ್ತಾರೆಂದು ಗಮನಿಸಿ ರಕ್ಷಣೆ ಬಲಪಡಿಸಿ."
     }
   },
   "ko": {
@@ -1563,6 +1667,10 @@
     "economics": {
       "name": "경제학 핸드북",
       "description": "오븐을 24시간 쓸 수 있습니다. 파이 한 개를 굽는 데 4시간, 식빵 한 덩이를 굽는 데 2시간이 걸립니다. 파이 수를 골라 보세요. 남은 시간에 식빵을 몇 덩이 구울 수 있을까요?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "첫 번째 굽이에서는 번개가 적 사이를 뛰어넘습니다. 마지막 굽이에서는 얼음이 영웅에게 한 번 더 공격할 시간을 벌어 줍니다. 적이 돌파하는 지점을 보고 방어선을 조정하세요."
     }
   },
   "ml": {
@@ -1621,6 +1729,10 @@
     "economics": {
       "name": "സാമ്പത്തികശാസ്ത്ര കൈപ്പുസ്തകം",
       "description": "ഓവൻ 24 മണിക്കൂർ ഉപയോഗിക്കാം. ഒരു പൈ ചുടാൻ 4 മണിക്കൂറും ഒരു റൊട്ടി ചുടാൻ 2 മണിക്കൂറും വേണം. എത്ര പൈ ചുടണമെന്ന് തിരഞ്ഞെടുക്കുക. ബാക്കി സമയത്ത് എത്ര റൊട്ടി ചുടാം?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "ആദ്യ വളവിൽ മിന്നൽ ഒരു ശത്രുവിൽ നിന്ന് അടുത്തതിലേക്കു പായും. അവസാന വളവിൽ മഞ്ഞ് നിങ്ങളുടെ വീരന് ഒരു വെടി കൂടി വയ്ക്കാൻ സമയം നൽകും. ശത്രുക്കൾ എവിടെയാണ് കടക്കുന്നതെന്ന് നോക്കി അവിടെ പ്രതിരോധം ശക്തമാക്കൂ."
     }
   },
   "mr": {
@@ -1679,6 +1791,10 @@
     "economics": {
       "name": "अर्थशास्त्र मार्गदर्शिका",
       "description": "ओव्हन 24 तास उपलब्ध आहे. एक पाय भाजायला 4 तास आणि पावाची एक लादी भाजायला 2 तास लागतात. पायची संख्या निवडा. उरलेल्या वेळेत पावाच्या किती लाद्या भाजता येतील?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "पहिल्या वळणावर वीज एका शत्रूकडून दुसऱ्याकडे झेपावते. शेवटच्या वळणावर बर्फामुळे नायकाला आणखी एका वारासाठी वेळ मिळतो. शत्रू कुठून निसटतात ते पाहा आणि तिथला बचाव मजबूत करा."
     }
   },
   "ms": {
@@ -1737,6 +1853,10 @@
     "economics": {
       "name": "Buku Panduan Ekonomi",
       "description": "Ketuhar boleh digunakan selama 24 jam. Sebiji pai mengambil masa 4 jam dan sebuku roti mengambil masa 2 jam. Pilih bilangan pai. Berapa buku roti lagi yang sempat dibakar?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Di selekoh pertama, kilat menyambar dari satu musuh ke musuh lain. Di selekoh terakhir, ais memberi wira masa untuk satu lagi tembakan. Perhatikan tempat musuh berjaya lolos dan kukuhkan pertahanan anda."
     }
   },
   "nb": {
@@ -1795,6 +1915,10 @@
     "economics": {
       "name": "Håndbok i økonomi",
       "description": "Ovnen er ledig i 24 timer. En pai tar 4 timer og et brød tar 2. Velg hvor mange paier du vil bake. Hvor mange brød er det fortsatt tid til?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "I første sving hopper lynet fra fiende til fiende. I den siste gir isen helten tid til et ekstra skudd. Se hvor fiendene bryter gjennom, og styrk forsvaret der."
     }
   },
   "nl": {
@@ -1853,6 +1977,10 @@
     "economics": {
       "name": "Handboek economie",
       "description": "De oven is 24 uur beschikbaar. Een taart bakken kost 4 uur en een brood 2 uur. Kies het aantal taarten. Hoeveel broden passen nog in de resterende tijd?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "In de eerste bocht springt de bliksem van vijand naar vijand. In de laatste geeft ijs je held tijd voor een extra schot. Kijk waar vijanden doorbreken en pas je verdediging aan."
     }
   },
   "or": {
@@ -1911,6 +2039,10 @@
     "economics": {
       "name": "ଅର୍ଥନୀତି ହସ୍ତପୁସ୍ତିକା",
       "description": "ଓଭେନ୍ 24 ଘଣ୍ଟା ପାଇଁ ଉପଲବ୍ଧ। ଗୋଟିଏ ପାଇ ପାଇଁ 4 ଘଣ୍ଟା ଓ ଗୋଟିଏ ପାଉଁରୁଟି ପାଇଁ 2 ଘଣ୍ଟା ଲାଗେ। ପାଇ ସଂଖ୍ୟା ବାଛନ୍ତୁ। ବାକି ସମୟରେ କେତୋଟି ପାଉଁରୁଟି ତିଆରି କରିହେବ?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "ପ୍ରଥମ ବୁଲାଣିରେ ବିଜୁଳି ଗୋଟିଏ ଶତ୍ରୁରୁ ଅନ୍ୟ ଶତ୍ରୁ ପାଖକୁ ଯାଏ। ଶେଷ ବୁଲାଣିରେ ବରଫ ତୁମ ବୀରକୁ ଆଉ ଥରେ ଆକ୍ରମଣ କରିବାକୁ ସମୟ ଦିଏ। ଶତ୍ରୁ କେଉଁଠି ଖସିଯାଉଛି ଦେଖି ସେଠାରେ ସୁରକ୍ଷା ବଢ଼ାଅ।"
     }
   },
   "pa": {
@@ -1969,6 +2101,10 @@
     "economics": {
       "name": "ਅਰਥਸ਼ਾਸਤਰ ਦੀ ਹੱਥਪੁਸਤਕ",
       "description": "ਓਵਨ 24 ਘੰਟੇ ਲਈ ਉਪਲਬਧ ਹੈ। ਇੱਕ ਪਾਈ ਪਕਾਉਣ ਵਿੱਚ 4 ਘੰਟੇ ਅਤੇ ਇੱਕ ਬਰੈੱਡ ਪਕਾਉਣ ਵਿੱਚ 2 ਘੰਟੇ ਲੱਗਦੇ ਹਨ। ਪਾਈਆਂ ਦੀ ਗਿਣਤੀ ਚੁਣੋ। ਬਾਕੀ ਸਮੇਂ ਵਿੱਚ ਕਿੰਨੀਆਂ ਬਰੈੱਡਾਂ ਪੱਕ ਸਕਦੀਆਂ ਹਨ?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "ਪਹਿਲੇ ਮੋੜ ’ਤੇ ਬਿਜਲੀ ਇੱਕ ਦੁਸ਼ਮਣ ਤੋਂ ਦੂਜੇ ਤੱਕ ਜਾਂਦੀ ਹੈ। ਆਖ਼ਰੀ ਮੋੜ ’ਤੇ ਬਰਫ਼ ਤੁਹਾਡੇ ਨਾਇਕ ਨੂੰ ਇੱਕ ਹੋਰ ਵਾਰ ਲਈ ਸਮਾਂ ਦਿੰਦੀ ਹੈ। ਵੇਖੋ ਦੁਸ਼ਮਣ ਕਿੱਥੋਂ ਲੰਘਦੇ ਹਨ ਤੇ ਉੱਥੇ ਬਚਾਅ ਮਜ਼ਬੂਤ ਕਰੋ।"
     }
   },
   "pl": {
@@ -2027,6 +2163,10 @@
     "economics": {
       "name": "Podręcznik ekonomii",
       "description": "Piec jest dostępny przez 24 godziny. Upieczenie tarty zajmuje 4 godziny, a bochenka chleba 2 godziny. Wybierz liczbę tart. Na ile bochenków wystarczy pozostały czas?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Na pierwszym zakręcie błyskawica przeskakuje między wrogami. Na ostatnim lód daje bohaterowi czas na kolejny strzał. Obserwuj, gdzie przedzierają się wrogowie, i wzmocnij obronę."
     }
   },
   "pt-BR": {
@@ -2085,6 +2225,10 @@
     "economics": {
       "name": "Manual de economia",
       "description": "O forno está disponível por 24 horas. Uma torta leva 4 horas para assar e um pão leva 2. Escolha quantas tortas fazer. Quantos pães ainda dá para assar?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Na primeira curva, o raio salta de um inimigo para outro. Na última, o gelo dá ao herói tempo para mais um disparo. Observe por onde os inimigos passam e ajuste a defesa."
     }
   },
   "pt-PT": {
@@ -2143,6 +2287,10 @@
     "economics": {
       "name": "Manual de economia",
       "description": "O forno está disponível durante 24 horas. Uma tarte demora 4 horas a cozer e um pão demora 2. Escolha o número de tartes. Quantos pães ainda pode cozer?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Na primeira curva, o raio salta de inimigo em inimigo. Na última, o gelo dá ao teu herói tempo para mais um disparo. Descobre por onde passam os inimigos e ajusta a tua defesa."
     }
   },
   "ro": {
@@ -2201,6 +2349,10 @@
     "economics": {
       "name": "Ghid de economie",
       "description": "Cuptorul este disponibil 24 de ore. O plăcintă se coace în 4 ore, iar o pâine în 2 ore. Alege numărul de plăcinte. Câte pâini mai poți coace?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "La primul viraj, fulgerul sare de la un inamic la altul. La ultimul, gheața îi dă eroului timp să mai tragă o dată. Urmărește pe unde trec inamicii și schimbă apărarea."
     }
   },
   "sk": {
@@ -2259,6 +2411,10 @@
     "economics": {
       "name": "Príručka ekonómie",
       "description": "Pec je k dispozícii 24 hodín. Koláč sa pečie 4 hodiny a bochník chleba 2 hodiny. Vyberte počet koláčov. Na koľko bochníkov ešte zostane čas?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "V prvej zákrute preskakuje blesk medzi nepriateľmi. V poslednej dá ľad hrdinovi čas na ďalší výstrel. Sleduj, kadiaľ nepriatelia prenikajú, a posilni obranu."
     }
   },
   "sl": {
@@ -2317,6 +2473,10 @@
     "economics": {
       "name": "Priročnik za ekonomijo",
       "description": "Peč je na voljo 24 ur. Pita se peče 4 ure, hlebec kruha pa 2 uri. Izberite število pit. Za koliko hlebcev še ostane časa?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "V prvem ovinku strela skače med sovražniki. V zadnjem da led junaku čas za še en strel. Opazuj, kje se sovražniki prebijejo, in okrepi obrambo."
     }
   },
   "sv": {
@@ -2375,6 +2535,10 @@
     "economics": {
       "name": "Handbok i ekonomi",
       "description": "Ugnen är tillgänglig i 24 timmar. En paj tar 4 timmar och en limpa tar 2. Välj hur många pajer du vill baka. Hur många limpor hinner du också baka?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "I första kurvan hoppar blixten mellan fienderna. I den sista ger isen din hjälte tid för ett skott till. Se var fienderna tar sig igenom och stärk försvaret där."
     }
   },
   "ta": {
@@ -2433,6 +2597,10 @@
     "economics": {
       "name": "பொருளாதாரக் கையேடு",
       "description": "அடுப்பை 24 மணி நேரம் பயன்படுத்தலாம். ஒரு பை வகைப் பலகாரம் சுட 4 மணி நேரமும் ஒரு ரொட்டி சுட 2 மணி நேரமும் தேவை. எத்தனை பைகள் சுடுவது என்று தேர்ந்தெடுங்கள். மீதமுள்ள நேரத்தில் எத்தனை ரொட்டிகள் சுடலாம்?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "முதல் வளைவில் மின்னல் ஓர் எதிரியிடமிருந்து மற்றவருக்குத் தாவும். கடைசி வளைவில் பனி உங்கள் வீரருக்கு மேலும் ஒருமுறை தாக்க நேரம் தரும். எதிரிகள் எங்கு நுழைகிறார்கள் என்று பார்த்துப் பாதுகாப்பை வலுப்படுத்துங்கள்."
     }
   },
   "te": {
@@ -2491,6 +2659,10 @@
     "economics": {
       "name": "అర్థశాస్త్ర కరదీపిక",
       "description": "ఓవెన్‌ను 24 గంటలు వాడవచ్చు. ఒక పై వండటానికి 4 గంటలు, ఒక బ్రెడ్ వండటానికి 2 గంటలు పడుతుంది. ఎన్ని పైలు చేయాలో ఎంచుకోండి. మిగిలిన సమయంలో ఎన్ని బ్రెడ్లు చేయవచ్చు?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "మొదటి మలుపులో మెరుపు ఒక శత్రువు నుంచి మరొకరికి పాకుతుంది. చివరి మలుపులో మంచు మీ వీరుడికి మరోసారి దాడి చేసే సమయం ఇస్తుంది. శత్రువులు ఎక్కడ దాటుతున్నారో చూసి రక్షణను బలోపేతం చేయండి."
     }
   },
   "th": {
@@ -2549,6 +2721,10 @@
     "economics": {
       "name": "คู่มือเศรษฐศาสตร์",
       "description": "เตาอบใช้งานได้ 24 ชั่วโมง พายหนึ่งชิ้นใช้เวลา 4 ชั่วโมง ขนมปังหนึ่งแถวใช้เวลา 2 ชั่วโมง ลองเลือกจำนวนพาย แล้วดูว่ายังอบขนมปังได้กี่แถว"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "ที่โค้งแรก สายฟ้าชิ่งจากศัตรูตัวหนึ่งไปอีกตัว ที่โค้งสุดท้าย น้ำแข็งช่วยให้วีรชนมีเวลายิงเพิ่มอีกครั้ง สังเกตว่าศัตรูฝ่าแนวรับตรงไหนแล้วปรับแผนให้ทันระลอกถัดไป"
     }
   },
   "tr": {
@@ -2607,6 +2783,10 @@
     "economics": {
       "name": "Ekonomi El Kitabı",
       "description": "Fırın 24 saat kullanılabilir. Bir turta 4 saatte, bir somun ekmek 2 saatte pişer. Turta sayısını seçin. Kalan sürede kaç somun pişirebilirsiniz?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "İlk virajda yıldırım düşmanlar arasında sıçrar. Son virajda buz, kahramanına bir kez daha ateş edecek zamanı kazandırır. Düşmanların nereden geçtiğini izle ve savunmanı güçlendir."
     }
   },
   "uk": {
@@ -2665,6 +2845,10 @@
     "economics": {
       "name": "Довідник з економіки",
       "description": "Піч доступна 24 години. На пиріг потрібно 4 години, а на хлібину — 2. Виберіть кількість пирогів. Скільки хлібин можна спекти за решту часу?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "На першому повороті блискавка перестрибує між ворогами. На останньому лід дає героєві час на ще один постріл. Простеж, де проривається хвиля, і зміни оборону."
     }
   },
   "ur": {
@@ -2723,6 +2907,10 @@
     "economics": {
       "name": "معاشیات کی رہنما کتاب",
       "description": "اوون 24 گھنٹے دستیاب ہے۔ ایک پائی پکانے میں 4 گھنٹے اور ایک ڈبل روٹی پکانے میں 2 گھنٹے لگتے ہیں۔ پائی کی تعداد چنیں۔ باقی وقت میں کتنی ڈبل روٹیاں پک سکتی ہیں؟"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "پہلے موڑ پر بجلی ایک دشمن سے دوسرے تک جاتی ہے۔ آخری موڑ پر برف آپ کے ہیرو کو ایک اور وار کا وقت دیتی ہے۔ دیکھیں دشمن کہاں سے گزر رہے ہیں اور وہاں دفاع مضبوط کریں۔"
     }
   },
   "vi": {
@@ -2781,6 +2969,10 @@
     "economics": {
       "name": "Sổ tay kinh tế học",
       "description": "Lò nướng có thể hoạt động trong 24 giờ. Một chiếc bánh pie cần 4 giờ, một ổ bánh mì cần 2 giờ. Hãy chọn số bánh pie. Thời gian còn lại đủ nướng bao nhiêu ổ bánh mì?"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "Ở khúc cua đầu, tia sét truyền từ kẻ địch này sang kẻ địch khác. Ở khúc cua cuối, băng giúp anh hùng có thời gian bắn thêm một lần. Hãy tìm chỗ địch lọt qua và củng cố phòng tuyến."
     }
   },
   "zh-Hans": {
@@ -2839,6 +3031,10 @@
     "economics": {
       "name": "经济学手册",
       "description": "烤箱可以使用24小时。烤一个派需要4小时，烤一条面包需要2小时。选择要烤的派的数量，看看剩下的时间还能烤多少条面包。"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "在第一个弯道，闪电能在敌人之间跳跃。在最后一个弯道，寒冰能让英雄多射一箭。看清敌人从哪里突破，在下一波来临前调整防线。"
     }
   },
   "zh-Hant": {
@@ -2897,6 +3093,10 @@
     "economics": {
       "name": "經濟學手冊",
       "description": "烤箱可以使用24小時。烤一個派需要4小時，烤一條麵包需要2小時。選擇要烤幾個派，看看剩下的時間還能烤幾條麵包。"
+    },
+    "atlas-of-oblivion": {
+      "name": "Atlas of Oblivion",
+      "description": "在第一個彎道，閃電能在敵人之間跳躍。到了最後一個彎道，寒冰能讓英雄多射一箭。看清敵人從哪裡突破，在下一波來臨前調整防線。"
     }
   }
 }

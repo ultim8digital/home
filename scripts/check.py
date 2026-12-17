@@ -151,6 +151,9 @@ def check():
     apps = json.loads((ROOT / "src/apps.json").read_text())
     apps = [app for app in apps if app.get("listed", True)]
     app_ids = {a["id"] for a in apps}
+    regions = json.loads((ROOT / "src/atlas-routes.json").read_text())
+    atlas_base = BASE + "atlas-of-oblivion/"
+    assert len(set(regions.values())) == len(regions) == len(locales)
     expected = {l["hreflang"]: BASE + l["path"] for l in locales}
     expected["x-default"] = BASE
     for locale in locales:
@@ -170,6 +173,7 @@ def check():
         assert {a["lang"]: urljoin(BASE + locale["path"], a["href"]) for a in menu} == {l["code"]: BASE + l["path"] for l in locales}
         cards = [a for a in page.find("a") if a.get("class") == "app-card"]
         assert {a["href"] for a in cards} == {
+            atlas_base + regions[locale["code"]] + "/" if app["id"] == "atlas-of-oblivion" else
             app.get("website", f'https://ultim8digital.github.io/{app["id"]}/') + locale["path"]
             + ("index.html" if app["id"] == "anypractice" else "") for app in apps
         }
@@ -296,13 +300,32 @@ def check():
         for url in group_urls:
             economics[url] = variants
     assert set(economics) == {el.text for el in ET.parse(ROOT / "docs/economics/sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
-    assert len(sitemap) == len(locales) * 11
+    atlas = {}
+    route = ROOT / "docs/atlas-of-oblivion"
+    for suffix in ("", "support/", "privacy/"):
+        group = {code: atlas_base + code + "/" + suffix for code in regions.values()}
+        group["x-default"] = atlas_base + suffix
+        for code in regions.values():
+            page = Page()
+            path = route / code / suffix / "index.html"
+            page.feed(path.read_text())
+            assert page.find("link", rel="canonical")[0]["href"] == group[code], path
+            alternates = {a["hreflang"]: a["href"] for a in page.find("link", rel="alternate") if "hreflang" in a}
+            assert alternates == group, path
+            atlas[group[code]] = group
+    assert set(atlas) == {el.text for el in ET.parse(route / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+    invitation = Page()
+    invitation.feed((route / "join/index.html").read_text())
+    assert "noindex" in invitation.find("meta", name="robots")[0]["content"]
+    assert len(sitemap) == len(locales) * 14
     locations = [e.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text for e in sitemap]
     assert len(locations) == len(set(locations))
-    assert set(locations) == set(expected.values()) | set(computer_science) | set(economics) | {v for group in app_expected.values() for v in group.values()}
+    assert set(locations) == set(expected.values()) | set(computer_science) | set(economics) | set(atlas) | {v for group in app_expected.values() for v in group.values()}
     for entry in sitemap:
         location = entry.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text
         alternate_expected = app_expected[location.rsplit("/", 1)[-1].removesuffix(".html")] if location.startswith(APP_BASE) else computer_science.get(location, expected)
+        if location in atlas:
+            alternate_expected = atlas[location]
         if location in economics:
             alternate_expected = economics[location]
         links = entry.findall("{http://www.w3.org/1999/xhtml}link")

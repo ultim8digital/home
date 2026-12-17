@@ -310,3 +310,49 @@ html[lang="ru"] .hero-art { align-self: center; }
   :root { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* The Atlas artwork is decorative. Keep the localized text on the opaque side. */
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] {
+  grid-column: 1 / -1;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(23px, 3vw, 42px);
+  background: #0c1921;
+  color: #fff3cf;
+  border-color: #304049;
+}
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 58%;
+  background: linear-gradient(to right,#0c1921,rgba(12,25,33,.38) 20%,transparent 40%),url('atlas-dawn.webp') center/cover no-repeat;
+}
+[dir="rtl"] .apps-grid .app-card[data-app-id="atlas-of-oblivion"]::after {
+  background-image: linear-gradient(to left,#0c1921,rgba(12,25,33,.38) 20%,transparent 40%),url('atlas-dawn.webp');
+}
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] > * { width: 44%; max-width: 560px; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-card-top { justify-content: start; align-items: center; gap: 18px; margin-bottom: 18px; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-icon { width:58px; height:58px; border-radius:14px; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] h3 { color: #fff5d9; text-wrap:balance; overflow-wrap:anywhere; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-description { color: #deeaef; line-height:1.5; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-card-bottom { justify-content:start; gap:16px; color:#ffda88; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-tag { color:#ffd890; opacity:1; }
+.apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-card-arrow { color:#ffda88; border-color:#967749; }
+@media (max-width:800px) {
+  .apps-grid .app-card[data-app-id="atlas-of-oblivion"] {padding-top:clamp(125px,43vw,280px)}
+  .apps-grid .app-card[data-app-id="atlas-of-oblivion"] > * {width:100%;max-width:100%}
+  .apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-card-top {margin-top:-22px}
+  .apps-grid .app-card[data-app-id="atlas-of-oblivion"] .app-tag { background-color:#0c1921; padding:7px 11px; border-radius:8px }
+  .apps-grid .app-card[data-app-id="atlas-of-oblivion"]::after,
+  [dir="rtl"] .apps-grid .app-card[data-app-id="atlas-of-oblivion"]::after {
+    inset:0 0 auto;
+    width:100%;
+    height:clamp(125px,43vw,280px);
+    background-image:linear-gradient(to top,#0c1921,transparent 38%),url('atlas-dawn.webp')
+  }
+}

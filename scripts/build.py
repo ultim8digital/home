@@ -22,6 +22,9 @@ def escape(value):
     return html.escape(str(value), quote=True)
 
 
+ATLAS_CODES = json.loads((SOURCE / "atlas-routes.json").read_text(encoding="utf-8"))
+
+
 def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     cards = []
     practice_orbit = ""
@@ -31,6 +34,8 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     introduced = False
     for app in apps:
         website = app.get("website", "https://ultim8digital.github.io/{}/".format(app["id"])) + locale["path"]
+        if app["id"] == "atlas-of-oblivion":
+            website = app["website"] + ATLAS_CODES[language] + "/"
         if app["category"] == "learning":
             if not introduced:
                 cards.append('<div class="learn-intro" id="learn">'
@@ -291,6 +296,19 @@ def build():
         for locale in locales:
             url = section + locale["path"] + suffix
             sitemap += "  <url><loc>" + url + "</loc>" + alternates + "</url>\n"
+    section = BASE_URL + "atlas-of-oblivion/"
+    atlas = SOURCE / "atlas-of-oblivion"
+    if set(ATLAS_CODES) != {l["code"] for l in locales} or len(set(ATLAS_CODES.values())) != len(locales):
+        raise ValueError("Missing Atlas localization")
+    editions = [{"path": code + "/", "hreflang": code} for code in ATLAS_CODES.values()]
+    for suffix in ["", "support/", "privacy/"]:
+        alternates = make_alternates(editions, xml=True, base=section, suffix=suffix)
+        for locale in editions:
+            url = section + locale["path"] + suffix
+            if not (atlas / locale["path"] / suffix / "index.html").is_file():
+                raise ValueError("Missing " + url)
+            sitemap += "  <url><loc>" + url + "</loc>" + alternates + "</url>\n"
+    shutil.copytree(atlas, OUTPUT / "atlas-of-oblivion", dirs_exist_ok=True)
     sitemap += '</urlset>\n'
     (OUTPUT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
 
