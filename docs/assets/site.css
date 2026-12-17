@@ -77,15 +77,18 @@ h1 { margin-top: 24px; font-size: clamp(58px, 6.7vw, 90px); font-weight: 600; le
 .orbit-icon { position: absolute; width: 15.5%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 24%; box-shadow: 0 14px 22px -12px #20322450, 0 1px 2px #20322414; }
 .orbit-1 { left: 18%; top: 8.5%; transform: rotate(-13deg); }
 .orbit-2 { right: 18%; top: 8.5%; transform: rotate(13deg); }
-.orbit-3 { left: 4%; top: 35%; transform: rotate(-14deg); }
-.orbit-4 { right: 4%; top: 35%; transform: rotate(12deg); }
-.orbit-5 { left: 8.5%; bottom: 23%; transform: rotate(8deg); }
-.orbit-6 { right: 29.5%; bottom: 5%; transform: rotate(-8deg); }
+.orbit-3 { left: 4%; top: 31%; transform: rotate(-14deg); }
+.orbit-4 { right: 4%; top: 31%; transform: rotate(12deg); }
+.orbit-5 { left: 4%; bottom: 31%; transform: rotate(8deg); }
+.orbit-6 { right: 18%; bottom: 8.5%; transform: rotate(-8deg); }
 .orbit-7 { left: 42.25%; top: 4%; transform: rotate(-5deg); }
-.orbit-8 { left: 29.5%; bottom: 5%; transform: rotate(5deg); }
-.orbit-9 { right: 8.5%; bottom: 23%; transform: rotate(-6deg); }
-.orbit-9 img { display: block; width: 100%; height: auto; border-radius: inherit; }
-.orbit-9:focus-visible { outline: 3px solid var(--pine); outline-offset: 4px; }
+.orbit-8 { left: 18%; bottom: 8.5%; transform: rotate(5deg); }
+.orbit-9 { right: 4%; bottom: 31%; transform: rotate(-6deg); }
+.orbit-10 { left: 42.25%; bottom: 4%; transform: rotate(4deg); }
+.hero-art a:focus-visible { outline: 3px solid var(--pine); outline-offset: 4px; }
+@media (hover: hover) {
+  .hero-art a:hover { filter: brightness(1.08); }
+}
 
 .manifesto-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .strip-inner { min-height: 92px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }

@@ -181,7 +181,19 @@ def check():
         assert len(cards) == len(app_ids)
         assert f'<span class="small-count">{len(apps)}</span>' in raw
         assert page.find("a", **{"data-app-id": "anypractice"})[0]["href"] == APP_BASE + locale["path"] + "index.html"
-        assert page.find("a", **{"class": "orbit-icon orbit-8", "href": "#try-anypractice"})
+        # Every icon around the studio mark must be reachable without JavaScript.
+        studio, = page.find("a", **{"class": "studio-tile"})
+        assert studio["href"] == "#apps" and studio["aria-labelledby"] in page.ids
+        circle = [a for a in page.find("a") if "orbit-icon" in a.get("class", "").split()]
+        assert len(circle) == 10 and all(a.get("aria-label", "").strip() for a in circle)
+        assert not [i for i in page.find("img") if "orbit-icon" in i.get("class", "").split()]
+        for position, key in {1: "unlocky", 5: "im-bored", 7: "heartwood", 10: "atlas-of-oblivion"}.items():
+            link, = page.find("a", **{"class": f"orbit-icon orbit-{position}"})
+            card, = page.find("a", **{"data-app-id": key})
+            assert link["href"] == card["href"] and link["aria-label"] == card["aria-label"]
+        for position, key in {2: "periodic-table", 3: "geography", 4: "biology", 6: "geometry", 8: "anypractice"}.items():
+            link, = page.find("a", **{"class": f"orbit-icon orbit-{position}"})
+            assert link["href"] == f"#try-{key}" and link["href"][1:] in page.ids
         assert page.find("a", href="#learn")
         samples = CATALOG[locale["code"]]["cards"]
         assert list(samples) == [a["id"] for a in apps if a["category"] == "learning"]

@@ -27,7 +27,8 @@ ATLAS_CODES = json.loads((SOURCE / "atlas-routes.json").read_text(encoding="utf-
 
 def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     cards = []
-    practice_orbit = ""
+    orbit_slots = {"unlocky": 1, "im-bored": 5, "heartwood": 7, "atlas-of-oblivion": 10}
+    orbit_links = {}
     language = locale["code"]
     samples = learning.CATALOG[language]
     download = json.loads((SOURCE / "anypractice/downloads.json").read_text())[language]["label"]
@@ -47,7 +48,7 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
             cards.append(learning.card(app, locale, prefix, copy, website, tags[app["id"]], download))
             if app["id"] == "computer-science":
                 label = escape(samples["cards"][app["id"]]["name"] + " — " + practice["practice"])
-                practice_orbit = (
+                orbit_links["orbit_9"] = (
                     f'<a class="orbit-icon orbit-9" href="{escape(website)}#practice" aria-label="{label}">'
                     f'<img src="{prefix}assets/icons/computer-science.jpg" width="100" height="100" alt=""></a>'
                 )
@@ -55,6 +56,15 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
         content = ({key: app[key][language] for key in ["name", "description"]}
                    if language in ["en", "ru"] else localized[language][app["id"]])
         name = escape(content["name"])
+        if app["id"] in orbit_slots:
+            slot = orbit_slots[app["id"]]
+            icon = escape(app.get("icon", app["id"]))
+            priority = ' fetchpriority="high"' if slot == 1 else ""
+            orbit_links[f"orbit_{slot}"] = (
+                f'<a class="orbit-icon orbit-{slot}" href="{escape(website)}" '
+                f'aria-label="{escape(copy["visit_label"])} {name}">'
+                f'<img src="{prefix}assets/icons/{icon}.jpg" width="100" height="100" alt=""{priority}></a>'
+            )
         card = (
             '<a class="app-card" data-reveal data-app-category="{category}" data-app-id="{id}" '
             'style="--app-color:{color}" href="{url}" '
@@ -80,7 +90,7 @@ def make_cards(apps, locale, prefix, copy, localized, tags, practice):
             )
         )
         cards.append(card)
-    return "\n".join(cards), practice_orbit
+    return "\n".join(cards), orbit_links
 
 
 def make_story(locale, prefix, copy):
@@ -226,7 +236,7 @@ def build():
         samples = learning.CATALOG[language]
         structured_data = [structured_data, learning.collection_schema(locale)]
         chapters, scenes = make_story(locale, prefix, copy)
-        cards, practice_orbit = make_cards(listed, locale, prefix, copy, localized, tags, practice_copy[language])
+        cards, orbit_links = make_cards(listed, locale, prefix, copy, localized, tags, practice_copy[language])
         values.update({
             "lang": language,
             "direction": locale["dir"],
@@ -244,7 +254,7 @@ def build():
             "learning_js_version": hashlib.sha256((SOURCE / "assets/learning.js").read_bytes()).hexdigest()[:10],
             **{"sample_" + key.replace("-", "_"): escape(info["name"] + " — " + info["topic"])
                for key, info in samples["cards"].items()},
-            "practice_orbit": practice_orbit,
+            **orbit_links,
             "story_chapters": chapters,
             "story_scenes": scenes,
             "motion_css_version": hashlib.sha256((SOURCE / "assets/motion.css").read_bytes()).hexdigest()[:10],
