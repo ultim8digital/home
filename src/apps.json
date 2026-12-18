@@ -252,6 +252,7 @@
   },
   {
     "id": "economics",
+    "listed": false,
     "category": "learning",
     "color": "#e4efe9",
     "website": "https://ultim8digital.github.io/home/economics/",

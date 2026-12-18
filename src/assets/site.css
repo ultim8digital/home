@@ -74,18 +74,20 @@ h1 { margin-top: 24px; font-size: clamp(58px, 6.7vw, 90px); font-weight: 600; le
 .studio-tile svg { width: 60%; }
 .studio-tile > span { text-align: center; color: #f6f7ed; font-size: clamp(14px, 1.8vw, 24px); font-weight: 600; line-height: 1; letter-spacing: -.5px; }
 .studio-tile > span > span { display: block; margin-top: 7px; font-size: .4em; font-weight: 400; letter-spacing: 4px; }
-.orbit-icon { position: absolute; width: 15.5%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 24%; box-shadow: 0 14px 22px -12px #20322450, 0 1px 2px #20322414; }
-.orbit-1 { left: 9.5%; top: 9%; transform: rotate(-13deg); }
-.orbit-2 { right: 9.5%; top: 9%; transform: rotate(13deg); }
-.orbit-3 { left: 4%; top: 31%; transform: rotate(-14deg); }
-.orbit-4 { right: 4%; top: 31%; transform: rotate(12deg); }
-.orbit-5 { left: 4%; bottom: 31%; transform: rotate(8deg); }
-.orbit-6 { right: 18%; bottom: 8.5%; transform: rotate(-8deg); }
-.orbit-7 { right: 31.25%; top: 4.5%; transform: rotate(-5deg); }
-.orbit-8 { left: 18%; bottom: 8.5%; transform: rotate(5deg); }
-.orbit-9 { right: 4%; bottom: 31%; transform: rotate(-6deg); }
-.orbit-10 { left: 42.25%; bottom: 4%; transform: rotate(4deg); }
-.orbit-11 { left: 31.25%; top: 4.5%; transform: rotate(6deg); }
+.orbit-icon { position: absolute; width: 15%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 24%; box-shadow: 0 14px 22px -12px #20322450, 0 1px 2px #20322414; }
+.orbit-1 { left: 11%; top: 4%; transform: rotate(-10deg); }
+.orbit-2 { right: 11%; top: 4%; transform: rotate(10deg); }
+.orbit-3 { left: 4.75%; top: 23.25%; transform: rotate(-11deg); }
+.orbit-4 { right: 4.75%; top: 23.25%; transform: rotate(10deg); }
+.orbit-5 { left: 4.75%; bottom: 23.25%; transform: rotate(8deg); }
+.orbit-6 { right: 19%; bottom: 4%; transform: rotate(-8deg); }
+.orbit-7 { right: 31.5%; top: 3%; transform: rotate(-5deg); }
+.orbit-8 { left: 19%; bottom: 4%; transform: rotate(5deg); }
+.orbit-9 { right: 4.75%; bottom: 23.25%; transform: rotate(-6deg); }
+.orbit-10 { left: 42.5%; bottom: 3%; transform: rotate(4deg); }
+.orbit-11 { left: 31.5%; top: 3%; transform: rotate(6deg); }
+.orbit-12 { left: 3%; top: 42.5%; transform: rotate(5deg); }
+.orbit-13 { right: 3%; top: 42.5%; transform: rotate(-5deg); }
 .hero-art a:focus-visible { outline: 3px solid var(--pine); outline-offset: 4px; }
 @media (hover: hover) {
   .hero-art a:hover { filter: brightness(1.08); }
@@ -104,6 +106,21 @@ h2 { font-size: clamp(34px, 3.8vw, 49px); line-height: 1.12; font-weight: 500; l
 .section-description { margin-top: 17px; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .collection-mark { font-size: 65px; font-weight: 300; color: #567443; }
 .apps-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 18px; margin-top: 35px; }
+/* Keep linked lesson titles below the sticky navigation when it wraps. */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .apps-grid > .try-card { scroll-margin-block-start: 24px; }
+}
+@media (max-width: 440px) {
+  html:is(:lang(ml), :lang(ta)) .apps-grid > .try-card { scroll-margin-block-start: 48px; }
+}
+/* Balance the final pair when the number of listed lessons changes. */
+@media (min-width: 991px) {
+  .apps-grid > .try-card:nth-of-type(3n+1):nth-last-child(2),
+  .apps-grid > .try-card:nth-of-type(3n+2):last-child { grid-column: span 6; }
+}
+@media (min-width: 651px) and (max-width: 990px) {
+  .apps-grid > .try-card:nth-of-type(even):last-child { grid-column: span 6; }
+}
 .app-card { position: relative; display: flex; flex-direction: column; grid-column: span 4; min-width: 0; min-height: 280px; padding: 27px; border: 1px solid #e0e3d9; border-radius: 19px; background: #fafbf6; transition: transform .2s, border-color .2s, box-shadow .2s; }
 .card-with-practice { grid-column: span 4; display: flex; flex-direction: column; min-width: 0; border: 1px solid #e0e3d9; border-radius: 19px; background: #fafbf6; }
 .card-with-practice .app-card { flex: 1; min-height: 0; border: 0; border-end-start-radius: 0; border-end-end-radius: 0; }
@@ -134,22 +151,10 @@ h2 { font-size: clamp(34px, 3.8vw, 49px); line-height: 1.12; font-weight: 500; l
 .principles dt { font-size: 13px; font-weight: 600; }
 .principles dd { margin: 6px 0 0; font-size: 12px; color: var(--muted); line-height: 1.6; }
 
-.contact-section { background: var(--pine); color: #f2f5e9; padding-top: 83px; padding-bottom: 79px; }
-.contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 70px; }
-.contact-copy { flex: 1; }
-.contact-copy .eyebrow { color: #c6d7af; }
-.contact-copy h2 { margin-top: 20px; font-size: clamp(38px, 4.6vw, 61px); font-weight: 400; letter-spacing: -2.3px; }
-.contact-copy > p:not(.eyebrow) { max-width: 440px; margin-top: 22px; color: #c7d2bf; font-size: 14px; line-height: 1.8; }
-.contact-email { display: inline-flex; align-items: center; gap: 27px; min-height: 52px; margin-top: 29px; border-bottom: 1px solid #9cae8b; font-size: clamp(19px, 2.7vw, 29px); letter-spacing: -.9px; }
-.contact-email:hover { color: var(--lime); border-bottom-color: var(--lime); }
-.contact-email span { font-size: 26px; }
-.github-link { display: flex; width: fit-content; align-items: center; gap: 14px; min-height: 44px; margin-top: 17px; font-size: 11px; color: #c7d2bf; }
-.github-link:hover { color: white; }
-.contact-flower { flex-shrink: 0; width: 220px; height: 220px; margin-right: 28px; color: var(--lime); transform: rotate(12deg); }
-.contact-section :focus-visible { outline-color: var(--lime); }
-.site-footer { padding: 37px 0; }
+.site-footer { padding: 37px 0; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-.footer-brand { font-size: 18px; font-weight: 600; letter-spacing: -.8px; }
+.footer-brand { display: inline-block; white-space: nowrap; font-size: clamp(15px, 4.75vw, 18px); font-weight: 600; letter-spacing: -.6px; }
+.footer-brand:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .footer-inner > div p { margin-top: 7px; color: var(--muted); font-size: 10px; line-height: 1.6; }
 .copyright { color: var(--muted); font-size: 10px; line-height: 1.8; }
 .back-to-top { display: inline-flex; align-items: center; gap: 16px; min-height: 44px; font-size: 11px; }
@@ -184,7 +189,6 @@ html[lang="ru"] .hero-art { align-self: center; }
   .app-tag { font-size: 9px; }
   .studio-section { gap: 44px; }
   .studio-art { min-height: 500px; padding: 35px; }
-  .contact-flower { width: 180px; height: 180px; margin-right: 0; }
   html[lang="ru"] h1 { font-size: clamp(47px, 5.9vw, 66px); letter-spacing: -3px; }
 }
 
@@ -217,8 +221,6 @@ html[lang="ru"] .hero-art { align-self: center; }
   .studio-art { min-height: 480px; padding: 25px; }
   .studio-copy h2 { font-size: 32px; letter-spacing: -1.5px; }
   .studio-description { font-size: 13px; }
-  .contact-inner { gap: 30px; }
-  .contact-flower { width: 130px; height: 130px; }
   html[lang="ru"] h1 { font-size: 47px; letter-spacing: -2.8px; }
 }
 
@@ -275,19 +277,9 @@ html[lang="ru"] .hero-art { align-self: center; }
   .principles > div { padding: 17px 0; }
   .principles dt { font-size: 13px; }
   .principles dd { font-size: 12px; }
-  .contact-section { padding-top: 46px; padding-bottom: 41px; }
-  .contact-inner { gap: 0; position: relative; }
-  .contact-copy { position: relative; z-index: 1; }
-  .contact-copy h2 { font-size: 37px; letter-spacing: -1.7px; }
-  .contact-copy > p:not(.eyebrow) { max-width: 340px; font-size: 13px; margin-top: 20px; }
-  .contact-email { max-width: 100%; gap: 14px; margin-top: 24px; font-size: clamp(17px, 5.25vw, 25px); letter-spacing: -.6px; }
-  .contact-email span { font-size: 22px; }
-  .contact-flower { display: none; }
-  .github-link { margin-top: 14px; }
   .site-footer { padding-top: 29px; padding-bottom: 24px; }
   .footer-inner { display: grid; grid-template-columns: 1fr auto; align-items: flex-start; gap: 23px 12px; }
   .footer-inner > div { grid-column: 1 / -1; }
-  .footer-brand { font-size: 18px; }
   .copyright { font-size: 9px; }
   .back-to-top { font-size: 10px; gap: 11px; margin-top: -8px; }
   html[lang="ru"] h1 { font-size: clamp(47px, 11.6vw, 70px); letter-spacing: -3px; }

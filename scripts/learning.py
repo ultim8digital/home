@@ -109,9 +109,13 @@ def study_example(code, download):
     )
 
 
-def collection_schema(locale):
+def collection_schema(locale, listed):
     entries = []
-    for key, sample in CATALOG[locale["code"]]["cards"].items():
+    for app in listed:
+        if app["category"] != "learning":
+            continue
+        key = app["id"]
+        sample = CATALOG[locale["code"]]["cards"][key]
         route = (HOME if key in ("anypractice", "computer-science", "economics")
                  else "https://ultim8digital.github.io/") + key + "/" + locale["path"]
         if key == "anypractice":

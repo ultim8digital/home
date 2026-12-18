@@ -68,6 +68,6 @@ def load_copy(source, locale, apps):
     # The social image is the studio's English wordmark, not translated artwork.
     copy["social_alt"] = "Ultimate Digital"
     for key in copy:
-        if key.startswith(("hero_line_", "strip_")) or key.endswith("_title"):
+        if key.startswith(("hero_line_", "strip_")) or key.endswith("_title") or key in ("footer_note", "copyright"):
             copy[key] = heading_text(copy[key])
     return copy, tags

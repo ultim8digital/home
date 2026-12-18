@@ -231,10 +231,9 @@ def build():
             "url": BASE_URL,
             "logo": BASE_URL + "assets/favicon.svg",
             "email": "ultim8digital@gmail.com",
-            "sameAs": ["https://github.com/ultim8digital"],
         }
         samples = learning.CATALOG[language]
-        structured_data = [structured_data, learning.collection_schema(locale)]
+        structured_data = [structured_data, learning.collection_schema(locale, listed)]
         chapters, scenes = make_story(locale, prefix, copy)
         cards, orbit_links = make_cards(listed, locale, prefix, copy, localized, tags, practice_copy[language])
         values.update({

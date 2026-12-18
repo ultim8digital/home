@@ -1,11 +1,10 @@
 /* Motion enhances a complete static document; it never gates access to content. */
 .hero-line { display: block; }
 .hero-art { container-type: inline-size; }
-.hero-art .orbit-icon { --float-step: 1.6cqw; }
+.hero-art .orbit-icon { --float-step: 1cqw; }
 .brand-gear { transform-box: view-box; transform-origin: center; }
 .studio-tile .brand-gear { --gear-duration: 24s; }
 .studio-illustration .brand-gear { --gear-duration: 32s; --gear-turn: -1turn; }
-.contact-flower .brand-gear { --gear-duration: 28s; }
 .header-utilities { display: flex; align-items: center; gap: 10px; }
 .motion-toggle { display: grid; place-items: center; flex-shrink: 0; width: 36px; height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); background: transparent; }
 .motion-toggle:hover { background: #e8eddf; }
@@ -78,6 +77,8 @@
   .orbit-8 { --float-delay: -4.8s; --float-duration: 10.8s; --float-x: -.1; }
   .orbit-10 { --float-delay: -5.7s; --float-duration: 10.4s; --float-x: -.25; }
   .orbit-11 { --float-delay: -1.9s; --float-duration: 9.2s; --float-x: -.15; }
+  .orbit-12 { --float-delay: -2.5s; --float-duration: 10.1s; --float-x: .25; }
+  .orbit-13 { --float-delay: -3.8s; --float-duration: 9.5s; --float-x: -.25; }
   .motion-enabled .hero-art .orbit-icon:is(:hover, :focus-visible, :active) { animation-play-state: paused; }
   .motion-enabled .button { transition: background .2s, transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s; }
   .motion-enabled .button:hover { box-shadow: 0 10px 22px -13px #173c2999; }
@@ -87,7 +88,6 @@
   @supports (animation-timeline: scroll()) {
     .motion-enabled.native-scroll .page-progress { animation: page-read 1s linear both; animation-timeline: scroll(root block); }
     .motion-enabled.native-scroll .studio-illustration { animation: studio-turn 1s linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
-    .motion-enabled.native-scroll .contact-flower { animation: contact-turn 1s linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
   }
   @media (hover: hover) and (pointer: fine) {
     .motion-enabled .app-card { transform: perspective(1000px) rotateX(var(--card-rx, 0deg)) rotateY(var(--card-ry, 0deg)) translateY(var(--card-rise, 0px)); transition: transform .35s ease-out, border-color .2s, box-shadow .2s; }
@@ -107,7 +107,6 @@
 @keyframes orbit-turn { from { rotate: -5deg; } to { rotate: 16deg; } }
 @keyframes page-read { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes studio-turn { from { rotate: -17deg; scale: .92; } to { rotate: 22deg; scale: 1.03; } }
-@keyframes contact-turn { from { rotate: -12deg; } to { rotate: 35deg; } }
 
 ::view-transition-old(root) { animation-duration: .22s; }
 ::view-transition-new(root) { animation-duration: .32s; }
@@ -157,6 +156,6 @@ html:not(.motion-enabled)::view-transition-group(*), html:not(.motion-enabled)::
   .chapter-label { font-size: 7px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero-art, .orbit-icon, .orbit-lines, .studio-illustration, .contact-flower, .brand-gear { translate: none !important; rotate: none !important; scale: none !important; }
+  .hero-art, .orbit-icon, .orbit-lines, .studio-illustration, .brand-gear { translate: none !important; rotate: none !important; scale: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

@@ -149,6 +149,7 @@ def check_headings(path):
 def check():
     locales = json.loads((ROOT / "src/locales.json").read_text())
     apps = json.loads((ROOT / "src/apps.json").read_text())
+    hidden = {app["id"] for app in apps if not app.get("listed", True)}
     apps = [app for app in apps if app.get("listed", True)]
     app_ids = {a["id"] for a in apps}
     regions = json.loads((ROOT / "src/atlas-routes.json").read_text())
@@ -185,23 +186,36 @@ def check():
         studio, = page.find("a", **{"class": "studio-tile"})
         assert studio["href"] == "#apps" and studio["aria-labelledby"] in page.ids
         circle = [a for a in page.find("a") if "orbit-icon" in a.get("class", "").split()]
-        assert len(circle) == 11 and all(a.get("aria-label", "").strip() for a in circle)
+        assert len(circle) == 13 and all(a.get("aria-label", "").strip() for a in circle)
         assert not [i for i in page.find("img") if "orbit-icon" in i.get("class", "").split()]
         for position, key in {1: "unlocky", 5: "im-bored", 7: "heartwood", 10: "atlas-of-oblivion", 11: "runbase"}.items():
             link, = page.find("a", **{"class": f"orbit-icon orbit-{position}"})
             card, = page.find("a", **{"data-app-id": key})
             assert link["href"] == card["href"] and link["aria-label"] == card["aria-label"]
-        for position, key in {2: "periodic-table", 3: "geography", 4: "biology", 6: "geometry", 8: "anypractice"}.items():
+        catalog = CATALOG[locale["code"]]["cards"]
+        samples = {key: sample for key, sample in catalog.items() if key not in hidden}
+        for key in hidden:
+            assert f"try-{key}" not in page.ids and f"#try-{key}" not in raw
+            assert not page.find("article", **{"data-sample": key})
+            assert BASE + key + "/" not in raw
+        practice_icons = {
+            2: "periodic-table", 3: "geography", 4: "biology", 6: "geometry",
+            8: "anypractice", 12: "algebra", 13: "physics",
+        }
+        for position, key in practice_icons.items():
             link, = page.find("a", **{"class": f"orbit-icon orbit-{position}"})
             assert link["href"] == f"#try-{key}" and link["href"][1:] in page.ids
+            assert link["aria-label"] == samples[key]["name"] + " — " + samples[key]["topic"]
+            tag, image = page.nodes[page.nodes.index(("a", link)) + 1]
+            assert tag == "img" and image["src"] == ("../" if locale["path"] else "") + f"assets/icons/{key}.jpg"
         assert page.find("a", href="#learn")
-        samples = CATALOG[locale["code"]]["cards"]
         assert list(samples) == [a["id"] for a in apps if a["category"] == "learning"]
         links = [a for a in page.find("a") if urlsplit(a.get("href","")).netloc == "apps.apple.com"]
         released = {a["id"]: a["storeId"] for a in apps if a.get("storeId")}
+        assert set(practice_icons.values()) == set(released), (path, "missing or extra practice icon")
         assert len(links) == len(released) == 7
         assert len(set(released.values())) == len(released)
-        assert set(samples) - set(released) == {"economics","computer-science"}
+        assert set(samples) - set(released) == {"economics", "computer-science"} - hidden
         assert "�" not in raw
         for key, sample in samples.items():
             assert page.find("article", id="try-" + key)
@@ -243,7 +257,17 @@ def check():
         assert len(page.find("img", src=("../" if locale["path"] else "") + image_key)) == 2
         assert page.find("a", href="#try-periodic-table", **{"class": "chapter-link try-chapter"})
         assert len(page.find("button")) == 1, "Catalog must have no filtering controls"
-        assert page.find("a", **{"class": "contact-email"})[0]["dir"] == "ltr"
+        # Writing to the studio stays available from both the navigation and the footer.
+        mailbox = "ultim8digital@gmail.com"
+        mail = "mailto:" + mailbox
+        assert org["email"] == mailbox and len(page.find("a", href=mail)) == 2
+        address, = page.find("a", **{"class": "footer-brand"})
+        assert address["href"] == mail and address["dir"] == "ltr" and address["id"] == "contact"
+        assert '>' + mailbox.upper() + '</a>' in raw
+        assert "contact-section" not in raw and "github.com/" not in raw and "github-link" not in raw
+        footer = raw.split('<footer class="site-footer">')[1].split("</footer>")[0]
+        assert "© 2026 ULTIMATE DIGITAL</bdi>" in footer
+        assert not re.search(r"[.。．।۔｡]\s*</(?:bdi|p)>", footer), path
         assert page.find("meta", **{"property": "og:locale"})[0]["content"] == locale["og_locale"]
         check_references(page, path, BASE + locale["path"])
         if locale.get("copy", locale["code"]) != "en":
