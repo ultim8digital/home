@@ -112,17 +112,17 @@
       },
       "computer-science": {
         "name": "Computer Science Handbook",
-        "topic": "Undo the latest",
-        "question": "A circle was drawn, then a square. Which does the undo stack remove first?",
-        "path": "#practice-v-stack",
+        "topic": "Two bit flips",
+        "question": "The bits worth 8 and 2 are on. Turn off 2 and turn on 4. What number do you get?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Square",
-          "Circle",
-          "A random action"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Square",
-        "why": "The first Undo reverses the square’s drawing action, leaving the circle. Press Undo again and the circle disappears too."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Add the place values of the bits that are on."
       },
       "economics": {
         "name": "Economics Handbook",
@@ -260,17 +260,17 @@
       },
       "computer-science": {
         "name": "Computer Science Handbook",
-        "topic": "Undo the latest",
-        "question": "A circle was drawn, then a square. Which does the undo stack remove first?",
-        "path": "#practice-v-stack",
+        "topic": "Two bit flips",
+        "question": "The bits worth 8 and 2 are on. Turn off 2 and turn on 4. What number do you get?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Square",
-          "Circle",
-          "A random action"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Square",
-        "why": "The first Undo reverses the square’s drawing action, leaving the circle. Press Undo again and the circle disappears too."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Add the place values of the bits that are on."
       },
       "economics": {
         "name": "Economics Handbook",
@@ -408,17 +408,17 @@
       },
       "computer-science": {
         "name": "Computer Science Handbook",
-        "topic": "Undo the latest",
-        "question": "A circle was drawn, then a square. Which does the undo stack remove first?",
-        "path": "#practice-v-stack",
+        "topic": "Two bit flips",
+        "question": "The bits worth 8 and 2 are on. Turn off 2 and turn on 4. What number do you get?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Square",
-          "Circle",
-          "A random action"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Square",
-        "why": "The first Undo reverses the square’s drawing action, leaving the circle. Press Undo again and the circle disappears too."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Add the place values of the bits that are on."
       },
       "economics": {
         "name": "Economics Handbook",
@@ -556,17 +556,17 @@
       },
       "computer-science": {
         "name": "Computer Science Handbook",
-        "topic": "Undo the latest",
-        "question": "A circle was drawn, then a square. Which does the undo stack remove first?",
-        "path": "#practice-v-stack",
+        "topic": "Two bit flips",
+        "question": "The bits worth 8 and 2 are on. Turn off 2 and turn on 4. What number do you get?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Square",
-          "Circle",
-          "A random action"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Square",
-        "why": "The first Undo reverses the square’s drawing action, leaving the circle. Press Undo again and the circle disappears too."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Add the place values of the bits that are on."
       },
       "economics": {
         "name": "Economics Handbook",
@@ -704,17 +704,17 @@
       },
       "computer-science": {
         "name": "Справочник по информатике",
-        "topic": "Отмена последнего",
-        "question": "Нарисовали круг, потом квадрат. Какую фигуру уберёт первая отмена действия?",
-        "path": "#practice-v-stack",
+        "topic": "Два переключения",
+        "question": "Включены биты с весами 8 и 2. Выключи 2 и включи 4. Какое число получится?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Квадрат",
-          "Круг",
-          "Случайное действие"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Квадрат",
-        "why": "Первое нажатие «Отменить» убирает квадрат с рисунка. Круг остаётся. Если нажать ещё раз, исчезнет и круг."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Сложи веса включённых битов."
       },
       "economics": {
         "name": "Справочник по экономике",
@@ -852,17 +852,17 @@
       },
       "computer-science": {
         "name": "دليل علوم الحاسوب",
-        "topic": "التراجع عن الأحدث",
-        "question": "تم رسم دائرة ثم مربع. ما الذي يقوم التراجع عن المكدس بإزالته أولاً؟",
-        "path": "#practice-v-stack",
+        "topic": "تبديل بتّين",
+        "question": "البتّان اللذان وزناهما 8 و2 مفعّلان. عطّل البتّ ذا الوزن 2 وفعّل البتّ ذا الوزن 4. ما العدد الناتج؟",
+        "path": "#practice-next-bits",
         "choices": [
-          "مربع",
-          "الدائرة",
-          "عمل عشوائي"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "مربع",
-        "why": "عند التراجع مرة واحدة يختفي المربع وتبقى الدائرة. وإذا تراجعت مرة ثانية تختفي الدائرة أيضًا."
+        "correct": 1,
+        "answer": "⁦8 + 4 = 12⁩",
+        "why": "اجمع أوزان البتّات المفعّلة فقط."
       },
       "economics": {
         "name": "دليل علم الاقتصاد",
@@ -1000,17 +1000,17 @@
       },
       "computer-science": {
         "name": "কম্পিউটার বিজ্ঞানের সহায়িকা",
-        "topic": "সর্বশেষটি পূর্বাবস্থায় ফেরান",
-        "question": "প্রথমে একটি বৃত্ত আঁকা হয়েছিল, তারপর একটি বর্গ। Undo স্ট্যাক প্রথমে কোনটি সরাবে?",
-        "path": "#practice-v-stack",
+        "topic": "দুটি বিট বদলাও",
+        "question": "8 ও 2 মানের বিট চালু আছে। 2 মানের বিট বন্ধ করে 4 মানের বিট চালু করো। কোন সংখ্যা পাবে?",
+        "path": "#practice-next-bits",
         "choices": [
-          "বর্গাকার",
-          "বৃত্ত",
-          "একটি এলোমেলো কাজ"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "বর্গাকার",
-        "why": "একবার কাজ বাতিল করলে বর্গক্ষেত্রটি মুছে যায়, বৃত্তটি থেকে যায়। আবার বাতিল করলে বৃত্তটিও মুছে যায়।"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "শুধু চালু থাকা বিটগুলোর মান যোগ করো।"
       },
       "economics": {
         "name": "অর্থনীতির সহায়িকা",
@@ -1148,17 +1148,17 @@
       },
       "computer-science": {
         "name": "Manual d’informàtica",
-        "topic": "Desfés l’última acció",
-        "question": "S'ha dibuixat un cercle i després un quadrat. Quin elimina primer la pila de desfer?",
-        "path": "#practice-v-stack",
+        "topic": "Canvia dos bits",
+        "question": "Els bits de pes 8 i 2 estan activats. Desactiva el de pes 2 i activa el de pes 4. Quin nombre obtens?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Quadrat",
-          "Cercle",
-          "Una acció aleatòria"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Quadrat",
-        "why": "Si desfàs una acció, el quadrat desapareix i el cercle es manté. Si en desfàs una altra, també desapareix el cercle."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Suma només els pesos dels bits activats."
       },
       "economics": {
         "name": "Manual d’economia",
@@ -1296,17 +1296,17 @@
       },
       "computer-science": {
         "name": "Příručka informatiky",
-        "topic": "Vrátit poslední změnu",
-        "question": "Byl nakreslen kruh a potom čtverec. Který z nich zásobník vrácení zpět odstraní jako první?",
-        "path": "#practice-v-stack",
+        "topic": "Přepnutí dvou bitů",
+        "question": "Bity s váhami 8 a 2 jsou zapnuté. Vypni bit s váhou 2 a zapni bit s váhou 4. Jaké číslo dostaneš?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Čtverec",
-          "Kružnice",
-          "Náhodná akce"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Čtverec",
-        "why": "Prvním krokem zpět zmizí čtverec a kružnice zůstane. Druhým krokem zpět zmizí i kružnice."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Sečti váhy zapnutých bitů."
       },
       "economics": {
         "name": "Příručka ekonomie",
@@ -1444,17 +1444,17 @@
       },
       "computer-science": {
         "name": "Håndbog i datalogi",
-        "topic": "Fortryd det seneste",
-        "question": "En cirkel blev tegnet, derefter en firkant. Hvilken fjerner fortryd-stakken først?",
-        "path": "#practice-v-stack",
+        "topic": "Skift to bit",
+        "question": "Bittene med værdierne 8 og 2 er slået til. Slå 2 fra, og slå 4 til. Hvilket tal får du?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Firkant",
-          "Cirkel",
-          "En tilfældig handling"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Firkant",
-        "why": "Første gang du fortryder, forsvinder firkanten, og cirklen bliver stående. Næste gang forsvinder cirklen."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Læg kun værdierne af de bit sammen, der er slået til."
       },
       "economics": {
         "name": "Håndbog i økonomi",
@@ -1592,17 +1592,17 @@
       },
       "computer-science": {
         "name": "Informatik-Handbuch",
-        "topic": "Rückgängig machen der neuesten",
-        "question": "Ein Kreis wurde gezeichnet, dann ein Quadrat. Was wird beim Rückgängig-Stapel zuerst entfernt?",
-        "path": "#practice-v-stack",
+        "topic": "Zwei Bits umschalten",
+        "question": "Die Bits mit den Werten 8 und 2 sind gesetzt. Schalte die 2 aus und die 4 ein. Welche Zahl ergibt sich?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Quadrat",
-          "Kreis",
-          "Eine zufällige Aktion"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Quadrat",
-        "why": "Beim ersten Rückgängigmachen verschwindet das Quadrat, der Kreis bleibt. Beim zweiten Rückgängigmachen verschwindet auch der Kreis."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Addiere die Stellenwerte der gesetzten Bits."
       },
       "economics": {
         "name": "Handbuch der Ökonomie",
@@ -1740,17 +1740,17 @@
       },
       "computer-science": {
         "name": "Εγχειρίδιο πληροφορικής",
-        "topic": "Αναίρεση της τελευταίας ενέργειας",
-        "question": "Σχεδιάστηκε ένας κύκλος και μετά ένα τετράγωνο. Ποιο αφαιρεί πρώτο η στοίβα αναίρεσης;",
-        "path": "#practice-v-stack",
+        "topic": "Άλλαξε δύο bit",
+        "question": "Τα bit με βάρη 8 και 2 είναι ενεργά. Απενεργοποίησε το 2 και ενεργοποίησε το 4. Ποιος αριθμός προκύπτει;",
+        "path": "#practice-next-bits",
         "choices": [
-          "Τετράγωνο",
-          "Κύκλος",
-          "Μια τυχαία ενέργεια"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Τετράγωνο",
-        "why": "Με την πρώτη αναίρεση εξαφανίζεται το τετράγωνο και μένει ο κύκλος. Με τη δεύτερη εξαφανίζεται και ο κύκλος."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Άθροισε μόνο τα βάρη των ενεργών bit."
       },
       "economics": {
         "name": "Εγχειρίδιο οικονομικών",
@@ -1888,17 +1888,17 @@
       },
       "computer-science": {
         "name": "Manual de informática",
-        "topic": "Deshacer lo último",
-        "question": "Se dibujó un círculo, luego un cuadrado. ¿Cuál elimina primero la pila de deshacer?",
-        "path": "#practice-v-stack",
+        "topic": "Cambia dos bits",
+        "question": "Los bits de peso 8 y 2 están activados. Desactiva el de peso 2 y activa el de peso 4. ¿Qué número obtienes?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Cuadrado",
-          "Círculo",
-          "Una acción aleatoria"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Cuadrado",
-        "why": "Al deshacer una vez, desaparece el cuadrado y queda el círculo. Al deshacer otra vez, desaparece el círculo."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Suma solo los pesos de los bits activados."
       },
       "economics": {
         "name": "Manual de economía",
@@ -2036,17 +2036,17 @@
       },
       "computer-science": {
         "name": "Manual de computación",
-        "topic": "Deshacer lo último",
-        "question": "Se dibujó un círculo y luego un cuadrado. ¿Cuál elimina primero la pila de deshacer?",
-        "path": "#practice-v-stack",
+        "topic": "Cambia dos bits",
+        "question": "Los bits de peso 8 y 2 están activados. Desactiva el de peso 2 y activa el de peso 4. ¿Qué número obtienes?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Cuadrado",
-          "Círculo",
-          "Una acción aleatoria"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Cuadrado",
-        "why": "Al deshacer una vez, se borra el cuadrado y queda el círculo. Al deshacer una vez más, se borra el círculo."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Suma solo los pesos de los bits activados."
       },
       "economics": {
         "name": "Manual de economía",
@@ -2184,17 +2184,17 @@
       },
       "computer-science": {
         "name": "Tietojenkäsittelyn käsikirja",
-        "topic": "Kumoa viimeisin",
-        "question": "Piirrettiin ympyrä ja sitten neliö. Kumman kumoamispino poistaa ensin?",
-        "path": "#practice-v-stack",
+        "topic": "Vaihda kahden bitin tilaa",
+        "question": "Bitit, joiden painoarvot ovat 8 ja 2, ovat päällä. Kytke 2 pois ja 4 päälle. Minkä luvun saat?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Neliö",
-          "Ympyrä",
-          "Satunnainen toiminto"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Neliö",
-        "why": "Ensimmäinen kumoaminen poistaa neliön, ja ympyrä jää näkyviin. Toinen kumoaminen poistaa ympyrän."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Laske yhteen vain päällä olevien bittien painoarvot."
       },
       "economics": {
         "name": "Taloustieteen käsikirja",
@@ -2332,17 +2332,17 @@
       },
       "computer-science": {
         "name": "Manuel d’informatique",
-        "topic": "Annuler le plus récent",
-        "question": "Un cercle a été dessiné, puis un carré. Qu'est-ce que la pile d'annulation supprime en premier ?",
-        "path": "#practice-v-stack",
+        "topic": "Changer deux bits",
+        "question": "Les bits de poids 8 et 2 sont activés. Désactive celui de poids 2 et active celui de poids 4. Quel nombre obtiens-tu ?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Carré",
-          "Cercle",
-          "Une action aléatoire"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Carré",
-        "why": "Une première annulation efface le carré et laisse le cercle à l’écran. Une seconde efface le cercle."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Additionne uniquement les poids des bits activés."
       },
       "economics": {
         "name": "Manuel d’économie",
@@ -2480,17 +2480,17 @@
       },
       "computer-science": {
         "name": "Manuel d’informatique",
-        "topic": "Annuler la dernière action",
-        "question": "Un cercle a été dessiné, puis un carré. Lequel la pile d’annulation retire-t-elle en premier?",
-        "path": "#practice-v-stack",
+        "topic": "Changer deux bits",
+        "question": "Les bits de poids 8 et 2 sont activés. Désactive celui de poids 2 et active celui de poids 4. Quel nombre obtiens-tu ?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Carré",
-          "Cercle",
-          "Une action aléatoire"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Carré",
-        "why": "En annulant une fois, on efface le carré et on garde le cercle. En annulant une deuxième fois, on efface le cercle."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Additionne uniquement les poids des bits activés."
       },
       "economics": {
         "name": "Manuel d’économie",
@@ -2628,17 +2628,17 @@
       },
       "computer-science": {
         "name": "કમ્પ્યુટર વિજ્ઞાન માર્ગદર્શિકા",
-        "topic": "છેલ્લી ક્રિયા પૂર્વવત્ કરો",
-        "question": "પહેલાં વર્તુળ દોર્યું, પછી ચોરસ. અનડૂ સ્ટૅક પહેલાં કયું દૂર કરશે?",
-        "path": "#practice-v-stack",
+        "topic": "બે બિટ બદલો",
+        "question": "8 અને 2 મૂલ્યના બિટ ચાલુ છે. 2 મૂલ્યનો બિટ બંધ કરો અને 4 મૂલ્યનો બિટ ચાલુ કરો. કઈ સંખ્યા મળશે?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ચોરસ",
-          "વર્તુળ",
-          "રેન્ડમ ક્રિયા"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ચોરસ",
-        "why": "એક વાર ક્રિયા પાછી લેતાં ચોરસ દૂર થાય છે અને વર્તુળ રહે છે. ફરી ક્રિયા પાછી લો તો વર્તુળ પણ દૂર થાય છે."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "ફક્ત ચાલુ હોય તે બિટનાં મૂલ્યોનો સરવાળો કરો."
       },
       "economics": {
         "name": "અર્થશાસ્ત્ર માર્ગદર્શિકા",
@@ -2776,17 +2776,17 @@
       },
       "computer-science": {
         "name": "מדריך למדעי המחשב",
-        "topic": "ביטול הפעולה האחרונה",
-        "question": "צויר עיגול ואחריו ריבוע. מה מחסנית הביטול מסירה קודם?",
-        "path": "#practice-v-stack",
+        "topic": "שינוי שתי סיביות",
+        "question": "הסיביות שמשקלן 8 ו־2 פעילות. כבו את הסיבית שמשקלה 2 והפעילו את זו שמשקלה 4. איזה מספר יתקבל?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ריבוע",
-          "עיגול",
-          "פעולה אקראית"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ריבוע",
-        "why": "בביטול הראשון הריבוע נעלם והעיגול נשאר. בביטול נוסף גם העיגול נעלם."
+        "correct": 1,
+        "answer": "⁦8 + 4 = 12⁩",
+        "why": "חברו רק את המשקלים של הסיביות הפעילות."
       },
       "economics": {
         "name": "המדריך לכלכלה",
@@ -2924,17 +2924,17 @@
       },
       "computer-science": {
         "name": "कंप्यूटर विज्ञान मार्गदर्शिका",
-        "topic": "नवीनतम को पूर्ववत करें",
-        "question": "एक वृत्त खींचा गया, फिर एक वर्ग। पूर्ववत स्टैक सबसे पहले कौन सा हटाता है?",
-        "path": "#practice-v-stack",
+        "topic": "दो बिट बदलें",
+        "question": "8 और 2 के मान वाले बिट चालू हैं। 2 वाला बिट बंद करें और 4 वाला बिट चालू करें। कौन-सी संख्या बनेगी?",
+        "path": "#practice-next-bits",
         "choices": [
-          "वर्ग",
-          "वृत्त",
-          "एक यादृच्छिक कार्रवाई"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "वर्ग",
-        "why": "एक बार पिछली क्रिया वापस लेने पर वर्ग हट जाता है और वृत्त बना रहता है। दोबारा ऐसा करने पर वृत्त भी हट जाता है।"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "सिर्फ़ चालू बिटों के मान जोड़ें।"
       },
       "economics": {
         "name": "अर्थशास्त्र की पुस्तिका",
@@ -3072,17 +3072,17 @@
       },
       "computer-science": {
         "name": "Priručnik iz informatike",
-        "topic": "Poništi najnovije",
-        "question": "Nacrtan je krug, a zatim kvadrat. Koji će prvi ukloniti stog poništavanja?",
-        "path": "#practice-v-stack",
+        "topic": "Promijeni dva bita",
+        "question": "Uključeni su bitovi težina 8 i 2. Isključi bit težine 2 i uključi bit težine 4. Koji broj dobivaš?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Kvadrat",
-          "Krug",
-          "Nasumična radnja"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Kvadrat",
-        "why": "Prvim poništavanjem nestaje kvadrat, a krug ostaje. Drugim poništavanjem nestaje i krug."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Zbroji težine samo onih bitova koji su uključeni."
       },
       "economics": {
         "name": "Priručnik iz ekonomije",
@@ -3220,17 +3220,17 @@
       },
       "computer-science": {
         "name": "Informatikai kézikönyv",
-        "topic": "A legutóbbi visszavonása",
-        "question": "Egy kör után egy négyzetet rajzoltunk. Mit távolít el először a visszavonási verem?",
-        "path": "#practice-v-stack",
+        "topic": "Két bit átkapcsolása",
+        "question": "A 8-as és a 2-es helyi értékű bit be van kapcsolva. Kapcsold ki a 2-est, és kapcsold be a 4-est. Melyik számot kapod?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Négyzet",
-          "Kör",
-          "Véletlenszerű művelet"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Négyzet",
-        "why": "Az első visszavonáskor a négyzet eltűnik, a kör a helyén marad. A második visszavonáskor a kör is eltűnik."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Csak a bekapcsolt bitek helyi értékeit add össze."
       },
       "economics": {
         "name": "Közgazdasági kézikönyv",
@@ -3368,17 +3368,17 @@
       },
       "computer-science": {
         "name": "Panduan Ilmu Komputer",
-        "topic": "Batalkan yang terbaru",
-        "question": "Sebuah lingkaran digambar, lalu sebuah persegi. Mana yang lebih dulu dihapus oleh tumpukan undo?",
-        "path": "#practice-v-stack",
+        "topic": "Ubah dua bit",
+        "question": "Bit bernilai 8 dan 2 aktif. Matikan bit bernilai 2 dan nyalakan bit bernilai 4. Berapa hasilnya?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Persegi",
-          "Lingkaran",
-          "Tindakan acak"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Persegi",
-        "why": "Jika satu tindakan dibatalkan, persegi hilang dan lingkaran tetap terlihat. Jika satu tindakan lagi dibatalkan, lingkaran juga hilang."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Jumlahkan nilai bit yang aktif saja."
       },
       "economics": {
         "name": "Buku Saku Ekonomi",
@@ -3516,17 +3516,17 @@
       },
       "computer-science": {
         "name": "Manuale di informatica",
-        "topic": "Annulla l'ultima",
-        "question": "È stato disegnato un cerchio, poi un quadrato. Quale viene rimosso per primo dallo stack di annullamento?",
-        "path": "#practice-v-stack",
+        "topic": "Cambia due bit",
+        "question": "I bit di peso 8 e 2 sono attivi. Disattiva quello di peso 2 e attiva quello di peso 4. Che numero ottieni?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Quadrato",
-          "Cerchio",
-          "Un'azione casuale"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Quadrato",
-        "why": "Annullando una volta scompare il quadrato e resta il cerchio. Annullando una seconda volta scompare anche il cerchio."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Somma solo i pesi dei bit attivi."
       },
       "economics": {
         "name": "Manuale di economia",
@@ -3664,17 +3664,17 @@
       },
       "computer-science": {
         "name": "コンピュータ科学ハンドブック",
-        "topic": "直前の操作を元に戻す",
-        "question": "円が描画され、その後正方形が描画されました。元に戻すスタックはどれを最初に削除しますか?",
-        "path": "#practice-v-stack",
+        "topic": "2つのビットを切り替えよう",
+        "question": "8の位と2の位のビットがオンです。2の位をオフにして、4の位をオンにすると、いくつになりますか？",
+        "path": "#practice-next-bits",
         "choices": [
-          "正方形",
-          "円",
-          "ランダムなアクション"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "正方形",
-        "why": "一度元に戻すと正方形が消え、円は残ります。もう一度元に戻すと、円も消えます。"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "オンになっているビットの重みだけを足します。"
       },
       "economics": {
         "name": "経済学ハンドブック",
@@ -3812,17 +3812,17 @@
       },
       "computer-science": {
         "name": "ಗಣಕ ವಿಜ್ಞಾನ ಕೈಪಿಡಿ",
-        "topic": "ಇತ್ತೀಚಿನದನ್ನು ಹಿಂತೆಗೆದುಕೊಳ್ಳಿ",
-        "question": "ವೃತ್ತವನ್ನು ಚಿತ್ರಿಸಿದ ನಂತರ ಚೌಕವನ್ನು ಚಿತ್ರಿಸಲಾಯಿತು. undo stack ಮೊದಲು ಯಾವುದನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ?",
-        "path": "#practice-v-stack",
+        "topic": "ಎರಡು ಬಿಟ್‌ಗಳನ್ನು ಬದಲಿಸಿ",
+        "question": "8 ಮತ್ತು 2 ಮೌಲ್ಯದ ಬಿಟ್‌ಗಳು ಆನ್ ಆಗಿವೆ. 2 ಮೌಲ್ಯದ ಬಿಟ್ ಅನ್ನು ಆಫ್ ಮಾಡಿ, 4 ಮೌಲ್ಯದ ಬಿಟ್ ಅನ್ನು ಆನ್ ಮಾಡಿ. ಯಾವ ಸಂಖ್ಯೆ ಸಿಗುತ್ತದೆ?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ಚೌಕ",
-          "ವೃತ್ತ",
-          "ಯಾದೃಚ್ಛಿಕ ಕ್ರಿಯೆ"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ಚೌಕ",
-        "why": "ಒಮ್ಮೆ ರದ್ದುಗೊಳಿಸಿದಾಗ ಚೌಕ ಅಳಿಯುತ್ತದೆ ಮತ್ತು ವೃತ್ತ ಉಳಿಯುತ್ತದೆ. ಮತ್ತೊಮ್ಮೆ ರದ್ದುಗೊಳಿಸಿದಾಗ ವೃತ್ತವೂ ಅಳಿಯುತ್ತದೆ."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "ಆನ್ ಆಗಿರುವ ಬಿಟ್‌ಗಳ ಮೌಲ್ಯಗಳನ್ನು ಮಾತ್ರ ಸೇರಿಸಿ."
       },
       "economics": {
         "name": "ಅರ್ಥಶಾಸ್ತ್ರ ಕೈಪಿಡಿ",
@@ -3960,17 +3960,17 @@
       },
       "computer-science": {
         "name": "컴퓨터 과학 핸드북",
-        "topic": "가장 최근 작업 실행 취소",
-        "question": "원이 그려지고 정사각형이 그려졌습니다. 실행 취소 스택은 어느 것을 먼저 제거합니까?",
-        "path": "#practice-v-stack",
+        "topic": "두 비트 바꾸기",
+        "question": "자릿값이 8과 2인 비트가 켜져 있어요. 2를 끄고 4를 켜면 어떤 수가 될까요?",
+        "path": "#practice-next-bits",
         "choices": [
-          "정사각형",
-          "원",
-          "무작위 행동"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "정사각형",
-        "why": "한 번 실행 취소하면 정사각형이 사라지고 원은 남습니다. 한 번 더 실행 취소하면 원도 사라집니다."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "켜진 비트의 자릿값만 더해요."
       },
       "economics": {
         "name": "경제학 핸드북",
@@ -4108,17 +4108,17 @@
       },
       "computer-science": {
         "name": "കമ്പ്യൂട്ടർ ശാസ്ത്ര ഗൈഡ്",
-        "topic": "ഏറ്റവും ഒടുവിലത്തേത് പഴയപടിയാക്കുക",
-        "question": "ആദ്യം ഒരു വൃത്തവും പിന്നെ ഒരു ചതുരവും വരച്ചു. അൺഡോ സ്റ്റാക്ക് ആദ്യം ഏതാണ് നീക്കുക?",
-        "path": "#practice-v-stack",
+        "topic": "രണ്ട് ബിറ്റുകൾ മാറ്റാം",
+        "question": "8, 2 എന്നീ മൂല്യങ്ങളുള്ള ബിറ്റുകൾ ഓണാണ്. 2 ഉള്ള ബിറ്റ് ഓഫ് ചെയ്ത് 4 ഉള്ള ബിറ്റ് ഓൺ ചെയ്യൂ. ഏത് സംഖ്യ കിട്ടും?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ചതുരം",
-          "വൃത്തം",
-          "ഒരു യാദൃച്ഛിക പ്രവർത്തനം"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ചതുരം",
-        "why": "ഒരിക്കൽ പഴയപടിയാക്കുമ്പോൾ സമചതുരം മായും, വൃത്തം അവിടെത്തന്നെ തുടരും. ഒരിക്കൽക്കൂടി പഴയപടിയാക്കിയാൽ വൃത്തവും മായും."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "ഓണായ ബിറ്റുകളുടെ മൂല്യങ്ങൾ മാത്രം കൂട്ടുക."
       },
       "economics": {
         "name": "സാമ്പത്തികശാസ്ത്ര കൈപ്പുസ്തകം",
@@ -4256,17 +4256,17 @@
       },
       "computer-science": {
         "name": "संगणकशास्त्र मार्गदर्शिका",
-        "topic": "नवीनतम कृती पूर्ववत करा",
-        "question": "प्रथम वर्तुळ आणि नंतर चौकोन काढला. undo stack आधी कोणते काढेल?",
-        "path": "#practice-v-stack",
+        "topic": "दोन बिट बदला",
+        "question": "8 आणि 2 मूल्यांचे बिट चालू आहेत. 2 चा बिट बंद करा आणि 4 चा बिट चालू करा. कोणती संख्या मिळेल?",
+        "path": "#practice-next-bits",
         "choices": [
-          "चौरस",
-          "वर्तुळ",
-          "यादृच्छिक कृती"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "चौरस",
-        "why": "एकदा कृती पूर्ववत केल्यावर चौरस नाहीसा होतो आणि वर्तुळ राहते. पुन्हा कृती पूर्ववत केली तर वर्तुळही नाहीसे होते."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "फक्त चालू असलेल्या बिटांच्या मूल्यांची बेरीज करा."
       },
       "economics": {
         "name": "अर्थशास्त्र मार्गदर्शिका",
@@ -4404,17 +4404,17 @@
       },
       "computer-science": {
         "name": "Panduan Sains Komputer",
-        "topic": "Buat asal yang terkini",
-        "question": "Satu bulatan dilukis, kemudian satu segi empat sama. Yang manakah dipadamkan dahulu oleh tindanan buat asal?",
-        "path": "#practice-v-stack",
+        "topic": "Tukar dua bit",
+        "question": "Bit bernilai 8 dan 2 dihidupkan. Matikan bit bernilai 2 dan hidupkan bit bernilai 4. Apakah nombor yang terhasil?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Petak",
-          "Bulatan",
-          "Tindakan rawak"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Petak",
-        "why": "Apabila satu tindakan dibatalkan, segi empat sama hilang dan bulatan masih kelihatan. Jika satu lagi tindakan dibatalkan, bulatan juga hilang."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Jumlahkan nilai bit yang dihidupkan sahaja."
       },
       "economics": {
         "name": "Buku Panduan Ekonomi",
@@ -4552,17 +4552,17 @@
       },
       "computer-science": {
         "name": "Håndbok i informatikk",
-        "topic": "Angre siste",
-        "question": "Du tegner først en sirkel og deretter et kvadrat. Hvilken figur fjernes først når du angrer?",
-        "path": "#practice-v-stack",
+        "topic": "Slå av én bit og slå på en annen",
+        "question": "Bitene med verdiene 8 og 2 er på. Slå av 2 og slå på 4. Hvilket tall får du?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Kvadrat",
-          "Sirkel",
-          "En tilfeldig handling"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Kvadrat",
-        "why": "Første gang du angrer, forsvinner kvadratet, mens sirkelen blir stående. Angrer du en gang til, forsvinner sirkelen."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Legg sammen verdiene til bitene som er på."
       },
       "economics": {
         "name": "Håndbok i økonomi",
@@ -4700,17 +4700,17 @@
       },
       "computer-science": {
         "name": "Handboek informatica",
-        "topic": "Maak de laatste ongedaan",
-        "question": "Je tekent eerst een cirkel en daarna een vierkant. Welke vorm wordt als eerste verwijderd als je de laatste actie ongedaan maakt?",
-        "path": "#practice-v-stack",
+        "topic": "Twee bits omzetten",
+        "question": "De bits met de waarden 8 en 2 staan aan. Zet 2 uit en 4 aan. Welk getal krijg je?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Vierkant",
-          "Cirkel",
-          "Een willekeurige actie"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Vierkant",
-        "why": "Maak je één actie ongedaan, dan verdwijnt het vierkant en blijft de cirkel staan. Maak je ook de volgende actie ongedaan, dan verdwijnt de cirkel."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Tel alleen de waarden van de ingeschakelde bits op."
       },
       "economics": {
         "name": "Handboek economie",
@@ -4848,17 +4848,17 @@
       },
       "computer-science": {
         "name": "କମ୍ପ୍ୟୁଟର ବିଜ୍ଞାନ ହାତବହି",
-        "topic": "ସବୁଠାରୁ ନୂତନଟିକୁ ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
-        "question": "ଏକ ବୃତ୍ତ ଅଙ୍କାଗଲା, ତାପରେ ଏକ ବର୍ଗ। ଅଣ୍ଡୁ ଷ୍ଟାକ୍ ପ୍ରଥମେ କେଉଁଟି ହଟାଏ?",
-        "path": "#practice-v-stack",
+        "topic": "ଦୁଇଟି ବିଟ୍ ବଦଳାନ୍ତୁ",
+        "question": "8 ଓ 2 ମୂଲ୍ୟର ବିଟ୍ ଚାଲୁ ଅଛି। 2 ମୂଲ୍ୟର ବିଟ୍ ବନ୍ଦ କରି 4 ମୂଲ୍ୟର ବିଟ୍ ଚାଲୁ କରନ୍ତୁ। କେଉଁ ସଂଖ୍ୟା ମିଳିବ?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ବର୍ଗ",
-          "ବୃତ୍ତ",
-          "ଏକ ଅନିୟମିତ କାର୍ଯ୍ୟ"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ବର୍ଗ",
-        "why": "ଥରେ କାମକୁ ପଛକୁ ଫେରାଇଲେ ବର୍ଗଟି ଲିଭେ ଓ ବୃତ୍ତଟି ରହେ। ଆଉ ଥରେ ଫେରାଇଲେ ବୃତ୍ତଟି ମଧ୍ୟ ଲିଭେ।"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "କେବଳ ଚାଲୁ ଥିବା ବିଟ୍‌ଗୁଡ଼ିକର ମୂଲ୍ୟ ଯୋଗ କରନ୍ତୁ।"
       },
       "economics": {
         "name": "ଅର୍ଥନୀତି ହସ୍ତପୁସ୍ତିକା",
@@ -4996,17 +4996,17 @@
       },
       "computer-science": {
         "name": "ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ ਗਾਈਡ",
-        "topic": "ਸਭ ਤੋਂ ਤਾਜ਼ਾ ਕਾਰਵਾਈ ਵਾਪਸ ਕਰੋ",
-        "question": "ਇੱਕ ਚੱਕਰ ਬਣਾਇਆ ਗਿਆ, ਫਿਰ ਇੱਕ ਵਰਗ। ਅਨਡੂ ਸਟੈਕ ਪਹਿਲਾਂ ਕਿਹੜਾ ਹਟਾਉਂਦਾ ਹੈ?",
-        "path": "#practice-v-stack",
+        "topic": "ਦੋ ਬਿੱਟ ਬਦਲੋ",
+        "question": "8 ਅਤੇ 2 ਮੁੱਲ ਵਾਲੇ ਬਿੱਟ ਚਾਲੂ ਹਨ। 2 ਵਾਲਾ ਬਿੱਟ ਬੰਦ ਕਰੋ ਅਤੇ 4 ਵਾਲਾ ਬਿੱਟ ਚਾਲੂ ਕਰੋ। ਕਿਹੜੀ ਸੰਖਿਆ ਬਣੇਗੀ?",
+        "path": "#practice-next-bits",
         "choices": [
-          "ਵਰਗ",
-          "ਚੱਕਰ",
-          "ਇੱਕ ਬੇਤਰਤੀਬ ਕਾਰਵਾਈ"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "ਵਰਗ",
-        "why": "ਇੱਕ ਵਾਰ ਕਾਰਵਾਈ ਵਾਪਸ ਲੈਣ ਨਾਲ ਵਰਗ ਮਿਟਦਾ ਹੈ ਤੇ ਚੱਕਰ ਰਹਿ ਜਾਂਦਾ ਹੈ। ਦੂਜੀ ਵਾਰ ਚੱਕਰ ਵੀ ਮਿਟ ਜਾਂਦਾ ਹੈ।"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "ਸਿਰਫ਼ ਚਾਲੂ ਬਿੱਟਾਂ ਦੇ ਮੁੱਲ ਜੋੜੋ।"
       },
       "economics": {
         "name": "ਅਰਥਸ਼ਾਸਤਰ ਦੀ ਹੱਥਪੁਸਤਕ",
@@ -5144,17 +5144,17 @@
       },
       "computer-science": {
         "name": "Podręcznik informatyki",
-        "topic": "Cofnij ostatnią czynność",
-        "question": "Narysowano okrąg, a następnie kwadrat. Co najpierw usunie stos cofania?",
-        "path": "#practice-v-stack",
+        "topic": "Przełącz dwa bity",
+        "question": "Włączone są bity o wagach 8 i 2. Wyłącz bit o wadze 2 i włącz bit o wadze 4. Jaką liczbę otrzymasz?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Kwadrat",
-          "Koło",
-          "Losowe działanie"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Kwadrat",
-        "why": "Po pierwszym cofnięciu znika kwadrat, a koło zostaje. Po drugim cofnięciu znika również koło."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Dodaj wagi tylko tych bitów, które są włączone."
       },
       "economics": {
         "name": "Podręcznik ekonomii",
@@ -5292,17 +5292,17 @@
       },
       "computer-science": {
         "name": "Manual de computação",
-        "topic": "Desfazer o mais recente",
-        "question": "Um círculo foi desenhado e depois um quadrado. O que a pilha de desfazer remove primeiro?",
-        "path": "#practice-v-stack",
+        "topic": "Altere dois bits",
+        "question": "Os bits de peso 8 e 2 estão ligados. Desligue o de peso 2 e ligue o de peso 4. Qual é o número obtido?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Quadrado",
-          "Círculo",
-          "Uma ação aleatória"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Quadrado",
-        "why": "Ao desfazer uma vez, o quadrado desaparece e o círculo continua na tela. Ao desfazer de novo, o círculo também desaparece."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Some apenas os pesos dos bits ligados."
       },
       "economics": {
         "name": "Manual de economia",
@@ -5440,17 +5440,17 @@
       },
       "computer-science": {
         "name": "Manual de informática",
-        "topic": "Anular a última",
-        "question": "Foi desenhado um círculo e, depois, um quadrado. Qual é removido primeiro pela pilha de anulação?",
-        "path": "#practice-v-stack",
+        "topic": "Altera dois bits",
+        "question": "Os bits de peso 8 e 2 estão ligados. Desliga o de peso 2 e liga o de peso 4. Que número obténs?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Quadrado",
-          "Círculo",
-          "Uma ação aleatória"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Quadrado",
-        "why": "Ao anular uma vez, desaparece o quadrado e fica o círculo. Ao anular de novo, desaparece o círculo."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Soma apenas os pesos dos bits ligados."
       },
       "economics": {
         "name": "Manual de economia",
@@ -5588,17 +5588,17 @@
       },
       "computer-science": {
         "name": "Ghid de informatică",
-        "topic": "Anulează ultima acțiune",
-        "question": "A fost desenat un cerc, apoi un pătrat. Ce elimină mai întâi stiva de anulare?",
-        "path": "#practice-v-stack",
+        "topic": "Schimbă doi biți",
+        "question": "Biții cu ponderile 8 și 2 sunt activați. Dezactivează bitul cu ponderea 2 și activează-l pe cel cu ponderea 4. Ce număr obții?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Pătrat",
-          "Cerc",
-          "O acțiune aleatorie"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Pătrat",
-        "why": "La prima anulare dispare pătratul, iar cercul rămâne. La a doua anulare dispare și cercul."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Adună doar ponderile biților activați."
       },
       "economics": {
         "name": "Ghid de economie",
@@ -5736,17 +5736,17 @@
       },
       "computer-science": {
         "name": "Príručka informatiky",
-        "topic": "Vrátiť poslednú zmenu",
-        "question": "Nakreslil sa kruh a potom štvorec. Ktorý z nich zásobník vrátenia zmien odstráni ako prvý?",
-        "path": "#practice-v-stack",
+        "topic": "Prepni dva bity",
+        "question": "Bity s váhami 8 a 2 sú zapnuté. Vypni bit s váhou 2 a zapni bit s váhou 4. Aké číslo dostaneš?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Štvorec",
-          "Kruh",
-          "Náhodná akcia"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Štvorec",
-        "why": "Po prvom kroku späť zmizne štvorec a kruh zostane. Po druhom kroku späť zmizne aj kruh."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Sčítaj váhy zapnutých bitov."
       },
       "economics": {
         "name": "Príručka ekonómie",
@@ -5884,17 +5884,17 @@
       },
       "computer-science": {
         "name": "Priročnik za računalništvo",
-        "topic": "Razveljavi zadnje dejanje",
-        "question": "Najprej je bil narisan krog, nato kvadrat. Kaj sklad za razveljavitev odstrani najprej?",
-        "path": "#practice-v-stack",
+        "topic": "Preklopi dva bita",
+        "question": "Vklopljena sta bita z utežema 8 in 2. Izklopi bit z utežjo 2 in vklopi bit z utežjo 4. Katero število dobiš?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Kvadrat",
-          "Krog",
-          "Naključno dejanje"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Kvadrat",
-        "why": "Ob prvi razveljavitvi izgine kvadrat, krog pa ostane. Ob drugi razveljavitvi izgine še krog."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Seštej samo uteži vklopljenih bitov."
       },
       "economics": {
         "name": "Priročnik za ekonomijo",
@@ -6032,17 +6032,17 @@
       },
       "computer-science": {
         "name": "Handbok i datavetenskap",
-        "topic": "Ångra den senaste",
-        "question": "En cirkel ritades, sedan en kvadrat. Vilken tar bort ångrastacken först?",
-        "path": "#practice-v-stack",
+        "topic": "Växla två bitar",
+        "question": "Bitarna med värdena 8 och 2 är på. Stäng av 2 och slå på 4. Vilket tal får du?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Fyrkant",
-          "Cirkel",
-          "En slumpmässig åtgärd"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Fyrkant",
-        "why": "Första gången du ångrar försvinner fyrkanten och cirkeln är kvar. Ångrar du en gång till försvinner cirkeln."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Lägg bara ihop värdena för de bitar som är på."
       },
       "economics": {
         "name": "Handbok i ekonomi",
@@ -6180,17 +6180,17 @@
       },
       "computer-science": {
         "name": "கணினி அறிவியல் கையேடு",
-        "topic": "சமீபத்தியதைச் செயல்தவிர்",
-        "question": "ஒரு வட்டம் வரையப்பட்டது; அதன் பின் ஒரு சதுரம் வரையப்பட்டது. செயல்தவிர்ப்பு அடுக்கு முதலில் எதை நீக்கும்?",
-        "path": "#practice-v-stack",
+        "topic": "இரு பிட்களை மாற்று",
+        "question": "8 மற்றும் 2 மதிப்புள்ள பிட்கள் இயக்கத்தில் உள்ளன. 2 மதிப்புள்ள பிட்டை அணைத்து, 4 மதிப்புள்ள பிட்டை இயக்கு. எந்த எண் கிடைக்கும்?",
+        "path": "#practice-next-bits",
         "choices": [
-          "சதுரம்",
-          "வட்டம்",
-          "ஒரு சீரற்ற செயல்"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "சதுரம்",
-        "why": "ஒருமுறை செயல்தவிர்த்தால் சதுரம் மறையும், வட்டம் இருக்கும். மீண்டும் செயல்தவிர்த்தால் வட்டமும் மறையும்."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "இயக்கத்தில் உள்ள பிட்களின் மதிப்புகளை மட்டும் கூட்டு."
       },
       "economics": {
         "name": "பொருளாதாரக் கையேடு",
@@ -6328,17 +6328,17 @@
       },
       "computer-science": {
         "name": "కంప్యూటర్ సైన్స్ హ్యాండ్‌బుక్",
-        "topic": "చివరిదాన్ని రద్దు చేయండి",
-        "question": "ఒక వృత్తం గీసి, ఆ తర్వాత చతురస్రం గీశారు. అన్‌డూ స్టాక్‌లో ముందుగా దేనిని తొలగిస్తుంది?",
-        "path": "#practice-v-stack",
+        "topic": "రెండు బిట్‌లను మార్చండి",
+        "question": "8, 2 విలువలున్న బిట్‌లు ఆన్‌లో ఉన్నాయి. 2 విలువ గల బిట్‌ను ఆఫ్ చేసి, 4 విలువ గల బిట్‌ను ఆన్ చేయండి. ఏ సంఖ్య వస్తుంది?",
+        "path": "#practice-next-bits",
         "choices": [
-          "చతురస్రం",
-          "వృత్తం",
-          "యాదృచ్ఛిక చర్య"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "చతురస్రం",
-        "why": "ఒకసారి వెనక్కి తీసుకుంటే చతురస్రం చెరిగిపోతుంది, వృత్తం అలాగే ఉంటుంది. మరోసారి వెనక్కి తీసుకుంటే వృత్తం కూడా చెరిగిపోతుంది."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "ఆన్‌లో ఉన్న బిట్‌ల విలువలను మాత్రమే కలపండి."
       },
       "economics": {
         "name": "అర్థశాస్త్ర కరదీపిక",
@@ -6476,17 +6476,17 @@
       },
       "computer-science": {
         "name": "คู่มือวิทยาการคอมพิวเตอร์",
-        "topic": "เลิกทำล่าสุด",
-        "question": "วงกลมถูกวาด จากนั้นก็เป็นสี่เหลี่ยมจัตุรัส Undo Stack อันไหนจะถูกลบออกก่อน?",
-        "path": "#practice-v-stack",
+        "topic": "เปลี่ยนสถานะของบิตสองบิต",
+        "question": "บิตที่มีค่า 8 และ 2 เปิดอยู่ ปิดบิตที่มีค่า 2 แล้วเปิดบิตที่มีค่า 4 จะได้จำนวนเท่าไร",
+        "path": "#practice-next-bits",
         "choices": [
-          "สี่เหลี่ยมจัตุรัส",
-          "วงกลม",
-          "การกระทำแบบสุ่ม"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "สี่เหลี่ยมจัตุรัส",
-        "why": "เมื่อเลิกทำหนึ่งครั้ง สี่เหลี่ยมจัตุรัสจะหายไปและวงกลมจะยังอยู่ หากเลิกทำอีกครั้ง วงกลมก็จะหายไปด้วย"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "บวกเฉพาะค่าของบิตที่เปิดอยู่"
       },
       "economics": {
         "name": "คู่มือเศรษฐศาสตร์",
@@ -6624,17 +6624,17 @@
       },
       "computer-science": {
         "name": "Bilgisayar Bilimi El Kitabı",
-        "topic": "En sonuncuyu geri al",
-        "question": "Önce bir daire, sonra bir kare çizildi. Geri alma yığını ilk önce hangisini kaldırır?",
-        "path": "#practice-v-stack",
+        "topic": "İki biti değiştir",
+        "question": "Değeri 8 ve 2 olan bitler açık. 2 değerindeki biti kapat, 4 değerindeki biti aç. Hangi sayıyı elde edersin?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Kare",
-          "Çember",
-          "Rastgele bir eylem"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Kare",
-        "why": "İlk geri alma işleminde kare silinir, çember kalır. İkinci kez geri aldığınızda çember de silinir."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Yalnızca açık bitlerin değerlerini topla."
       },
       "economics": {
         "name": "Ekonomi El Kitabı",
@@ -6772,17 +6772,17 @@
       },
       "computer-science": {
         "name": "Довідник з інформатики",
-        "topic": "Скасувати останню дію",
-        "question": "Спочатку намалювали коло, потім квадрат. Що стек скасування прибере першим?",
-        "path": "#practice-v-stack",
+        "topic": "Два перемикання",
+        "question": "Увімкнено біти з вагами 8 і 2. Вимкни біт із вагою 2 й увімкни біт із вагою 4. Яке число отримаєш?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Квадрат",
-          "Коло",
-          "Випадкова дія"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Квадрат",
-        "why": "Після першого скасування зникає квадрат, а коло залишається. Після другого скасування зникає й коло."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Додай ваги лише ввімкнених бітів."
       },
       "economics": {
         "name": "Довідник з економіки",
@@ -6920,17 +6920,17 @@
       },
       "computer-science": {
         "name": "کمپیوٹر سائنس کی رہنما کتاب",
-        "topic": "تازہ ترین عمل واپس کریں",
-        "question": "ایک دائرہ بنایا گیا، پھر ایک مربع۔ واپس لینے والی اسٹیک پہلے کس کو ہٹاتی ہے؟",
-        "path": "#practice-v-stack",
+        "topic": "دو بٹ بدلیں",
+        "question": "8 اور 2 کی قدر والے بٹ آن ہیں۔ 2 والا بٹ آف کریں اور 4 والا بٹ آن کریں۔ کون سا عدد بنے گا؟",
+        "path": "#practice-next-bits",
         "choices": [
-          "مربع",
-          "دائرہ",
-          "ایک بے ترتیب عمل"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "مربع",
-        "why": "ایک بار عمل واپس لینے سے مربع مٹ جاتا ہے اور دائرہ باقی رہتا ہے۔ دوبارہ عمل واپس لیں تو دائرہ بھی مٹ جاتا ہے۔"
+        "correct": 1,
+        "answer": "⁦8 + 4 = 12⁩",
+        "why": "صرف ان بٹوں کی قدریں جمع کریں جو آن ہیں۔"
       },
       "economics": {
         "name": "معاشیات کی رہنما کتاب",
@@ -7068,17 +7068,17 @@
       },
       "computer-science": {
         "name": "Cẩm nang khoa học máy tính",
-        "topic": "Hoàn tác thao tác gần nhất",
-        "question": "Vẽ một hình tròn, sau đó là hình vuông. Ngăn xếp hoàn tác sẽ loại bỏ cái nào đầu tiên?",
-        "path": "#practice-v-stack",
+        "topic": "Đổi trạng thái hai bit",
+        "question": "Các bit có trọng số 8 và 2 đang bật. Hãy tắt bit có trọng số 2 và bật bit có trọng số 4. Bạn nhận được số nào?",
+        "path": "#practice-next-bits",
         "choices": [
-          "Hình vuông",
-          "Vòng tròn",
-          "Một hành động ngẫu nhiên"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "Hình vuông",
-        "why": "Hoàn tác một lần thì hình vuông biến mất, còn hình tròn vẫn nguyên. Hoàn tác lần nữa thì hình tròn cũng biến mất."
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "Chỉ cộng trọng số của các bit đang bật."
       },
       "economics": {
         "name": "Sổ tay kinh tế học",
@@ -7217,17 +7217,17 @@
       },
       "computer-science": {
         "name": "计算机科学手册",
-        "topic": "撤销最近一次",
-        "question": "先绘制一个圆,再绘制一个正方形。撤销栈首先删除哪个?",
-        "path": "#practice-v-stack",
+        "topic": "切换两个比特",
+        "question": "权值为 8 和 2 的位都是 1。把权值为 2 的位改成 0，把权值为 4 的位改成 1。得到的数是多少？",
+        "path": "#practice-next-bits",
         "choices": [
-          "正方形",
-          "圆形",
-          "一个随机操作"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "正方形",
-        "why": "撤销一次，正方形消失，圆还在。再撤销一次，圆也会消失。"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "只把值为 1 的各位的权值相加。"
       },
       "economics": {
         "name": "经济学手册",
@@ -7366,17 +7366,17 @@
       },
       "computer-science": {
         "name": "電腦科學手冊",
-        "topic": "復原最新操作",
-        "question": "繪製了一個圓形，然後繪製了一個正方形。撤銷堆棧首先移除哪個？",
-        "path": "#practice-v-stack",
+        "topic": "切換兩個位元",
+        "question": "權值為 8 和 2 的位元都是 1。把權值為 2 的位元設為 0，把權值為 4 的位元設為 1。得到的數是多少？",
+        "path": "#practice-next-bits",
         "choices": [
-          "正方形",
-          "圓形",
-          "一個隨機操作"
+          "8",
+          "12",
+          "14"
         ],
-        "correct": 0,
-        "answer": "正方形",
-        "why": "復原一次，正方形會消失，圓還在。再復原一次，圓也會消失。"
+        "correct": 1,
+        "answer": "8 + 4 = 12",
+        "why": "只加總值為 1 的位元所對應的權值。"
       },
       "economics": {
         "name": "經濟學手冊",

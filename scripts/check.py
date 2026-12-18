@@ -250,17 +250,21 @@ def check():
             orbit_link, = page.find("a", **{"class": "orbit-icon orbit-9"})
             exercise_link, = page.find("a", **{"class": "practice-link"})
             assert orbit_link["href"] == practice_url and orbit_link["aria-label"]
-            assert exercise_link["href"] == practice_url + "-v-stack"
+            assert exercise_link["href"] == practice_url + "-next-bits"
+            bits = samples["computer-science"]
+            assert bits["choices"] == ["8", "12", "14"] and bits["correct"] == 1
         chapters = [a for a in page.find("article") if a.get("class") == "story-chapter"]
         assert len(chapters) == 3
         image_key = json.loads((ROOT / "src/chemistry-previews.json").read_text())[locale["code"]]
         assert len(page.find("img", src=("../" if locale["path"] else "") + image_key)) == 2
         assert page.find("a", href="#try-periodic-table", **{"class": "chapter-link try-chapter"})
         assert len(page.find("button")) == 1, "Catalog must have no filtering controls"
-        # Writing to the studio stays available from both the navigation and the footer.
+        # Keep the contact link in the footer only.
         mailbox = "ultim8digital@gmail.com"
         mail = "mailto:" + mailbox
-        assert org["email"] == mailbox and len(page.find("a", href=mail)) == 2
+        assert org["email"] == mailbox and len(page.find("a", href=mail)) == 1
+        nav = raw.split('<nav class="main-nav"', 1)[1].split('</nav>', 1)[0]
+        assert re.findall(r'<a href="([^"]+)"', nav) == ["#apps", "#studio"], path
         address, = page.find("a", **{"class": "footer-brand"})
         assert address["href"] == mail and address["dir"] == "ltr" and address["id"] == "contact"
         assert '>' + mailbox.upper() + '</a>' in raw
@@ -294,12 +298,17 @@ def check():
             if suffix == "":
                 assert page.find("body")[0].get("data-store-state") == cs_store["state"], path
                 assert page.find("meta", name="apple-itunes-app", content="app-id=6841535204"), path
-                for anchor in ["practice", "practice-v-stack", "practice-curriculum-hex-color", "practice-curriculum-grid-boundary"]:
+                for anchor in ["practice", "practice-next-bits", "practice-curriculum-hex-color", "practice-curriculum-grid-boundary"]:
                     assert page.ids.count(anchor) == 1, (path, anchor)
                 assert len(page.find("details", **{"class": "practice-solution"})) == 3, path
                 assert sum("data-explanation" in attrs for attrs in page.find("ol")) == 3, path
                 hint_indices = [attrs["data-hint"] for attrs in page.find("template") if "data-hint" in attrs]
-                assert hint_indices == ["1", "2", "0", "1", "1", "2"], (path, hint_indices)
+                assert hint_indices == ["0", "2", "0", "1", "1", "2"], (path, hint_indices)
+                bits = CATALOG[locale["code"]]["cards"]["computer-science"]
+                assert page.find("article", id="practice-next-bits", **{"data-correct-index": str(bits["correct"])})
+                assert bits["topic"] in page.text and bits["question"] in page.text, path
+                assert page.find("div", **{"data-bits": "10", "dir": "ltr"})
+                assert "1100₂ = 8 + 4 = 12" in page.text, path
             if suffix == "" and cs_store["state"] == "public":
                 assert len(store_links) == 4 and all(a["href"] == cs_store["appStoreURL"] and
                                                      "data-cs-store-link" in a for a in store_links), path
