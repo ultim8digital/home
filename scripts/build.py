@@ -27,7 +27,7 @@ ATLAS_CODES = json.loads((SOURCE / "atlas-routes.json").read_text(encoding="utf-
 
 def make_cards(apps, locale, prefix, copy, localized, tags, practice):
     cards = []
-    orbit_slots = {"unlocky": 1, "im-bored": 5, "heartwood": 7, "atlas-of-oblivion": 10}
+    orbit_slots = {"unlocky": 1, "im-bored": 5, "heartwood": 7, "atlas-of-oblivion": 10, "runbase": 11}
     orbit_links = {}
     language = locale["code"]
     samples = learning.CATALOG[language]

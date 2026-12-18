@@ -185,9 +185,9 @@ def check():
         studio, = page.find("a", **{"class": "studio-tile"})
         assert studio["href"] == "#apps" and studio["aria-labelledby"] in page.ids
         circle = [a for a in page.find("a") if "orbit-icon" in a.get("class", "").split()]
-        assert len(circle) == 10 and all(a.get("aria-label", "").strip() for a in circle)
+        assert len(circle) == 11 and all(a.get("aria-label", "").strip() for a in circle)
         assert not [i for i in page.find("img") if "orbit-icon" in i.get("class", "").split()]
-        for position, key in {1: "unlocky", 5: "im-bored", 7: "heartwood", 10: "atlas-of-oblivion"}.items():
+        for position, key in {1: "unlocky", 5: "im-bored", 7: "heartwood", 10: "atlas-of-oblivion", 11: "runbase"}.items():
             link, = page.find("a", **{"class": f"orbit-icon orbit-{position}"})
             card, = page.find("a", **{"data-app-id": key})
             assert link["href"] == card["href"] and link["aria-label"] == card["aria-label"]

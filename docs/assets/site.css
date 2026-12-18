@@ -75,16 +75,17 @@ h1 { margin-top: 24px; font-size: clamp(58px, 6.7vw, 90px); font-weight: 600; le
 .studio-tile > span { text-align: center; color: #f6f7ed; font-size: clamp(14px, 1.8vw, 24px); font-weight: 600; line-height: 1; letter-spacing: -.5px; }
 .studio-tile > span > span { display: block; margin-top: 7px; font-size: .4em; font-weight: 400; letter-spacing: 4px; }
 .orbit-icon { position: absolute; width: 15.5%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 24%; box-shadow: 0 14px 22px -12px #20322450, 0 1px 2px #20322414; }
-.orbit-1 { left: 18%; top: 8.5%; transform: rotate(-13deg); }
-.orbit-2 { right: 18%; top: 8.5%; transform: rotate(13deg); }
+.orbit-1 { left: 9.5%; top: 9%; transform: rotate(-13deg); }
+.orbit-2 { right: 9.5%; top: 9%; transform: rotate(13deg); }
 .orbit-3 { left: 4%; top: 31%; transform: rotate(-14deg); }
 .orbit-4 { right: 4%; top: 31%; transform: rotate(12deg); }
 .orbit-5 { left: 4%; bottom: 31%; transform: rotate(8deg); }
 .orbit-6 { right: 18%; bottom: 8.5%; transform: rotate(-8deg); }
-.orbit-7 { left: 42.25%; top: 4%; transform: rotate(-5deg); }
+.orbit-7 { right: 31.25%; top: 4.5%; transform: rotate(-5deg); }
 .orbit-8 { left: 18%; bottom: 8.5%; transform: rotate(5deg); }
 .orbit-9 { right: 4%; bottom: 31%; transform: rotate(-6deg); }
 .orbit-10 { left: 42.25%; bottom: 4%; transform: rotate(4deg); }
+.orbit-11 { left: 31.25%; top: 4.5%; transform: rotate(6deg); }
 .hero-art a:focus-visible { outline: 3px solid var(--pine); outline-offset: 4px; }
 @media (hover: hover) {
   .hero-art a:hover { filter: brightness(1.08); }

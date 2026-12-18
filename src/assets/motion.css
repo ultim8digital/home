@@ -77,6 +77,7 @@
   .orbit-9 { --float-delay: -3.1s; --float-duration: 9.8s; --float-x: .25; }
   .orbit-8 { --float-delay: -4.8s; --float-duration: 10.8s; --float-x: -.1; }
   .orbit-10 { --float-delay: -5.7s; --float-duration: 10.4s; --float-x: -.25; }
+  .orbit-11 { --float-delay: -1.9s; --float-duration: 9.2s; --float-x: -.15; }
   .motion-enabled .hero-art .orbit-icon:is(:hover, :focus-visible, :active) { animation-play-state: paused; }
   .motion-enabled .button { transition: background .2s, transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s; }
   .motion-enabled .button:hover { box-shadow: 0 10px 22px -13px #173c2999; }
